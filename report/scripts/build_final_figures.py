@@ -271,10 +271,10 @@ def history():
 
 # figure file -> (figure number, function, inputs)
 SOURCES = {
-    "final_E_4_history.png": ("E.4", "history", ["data/processed/neso_daily_target.parquet"]),
+    "final_E_4_history.png": ("3.1", "history", ["data/processed/neso_daily_target.parquet"]),
     "final_2_1_butcher.png": ("2.1", "butcher", []),
-    "final_3_1_cutoff.png": ("3.1", "diagrams", []),
-    "final_3_2_workflow.png": ("3.2", "diagrams", []),
+    "final_3_1_cutoff.png": ("3.2", "diagrams", []),
+    "final_3_2_workflow.png": ("3.3", "diagrams", []),
     "final_4_1_training.png": ("4.1", "training", ["report/drafts/figures/training_window_metadata_2026-12-11.csv"]),
     "final_6_1_baselines.png": ("6.1", "baselines", ["results/266_nested_vs_baselines_tests.csv"]),
     "final_6_2_inputs.png": ("6.2", "inputs", ["results/274_leakage_premium_metrics.csv"]),
@@ -284,9 +284,9 @@ SOURCES = {
     "final_6_5_distributions.png": ("6.5", "distributions", ["results/277_protocol261_daily_dissertation_look.csv",
                                                              "results/265_nested_predictions.parquet"]),
     "final_D_1_murphy.png": ("D.1", "murphy", ["report/drafts/article_H_secondary_audit_20dec2026/murphy_elementary_components.csv"]),
-    "final_E_2_cashflows.png": ("E.2", "cashflows", ["data/raw/bm_cashflows/daily_unit_cashflows.csv",
+    "final_E_2_cashflows.png": ("E.1", "cashflows", ["data/raw/bm_cashflows/daily_unit_cashflows.csv",
                                                      "data/raw/elexon_bm_units_2026-12-19.csv"]),
-    "final_E_3_weekly.png": ("E.3", "weekly", ["results/265_nested_predictions.parquet"]),
+    "final_E_3_weekly.png": ("E.2", "weekly", ["results/265_nested_predictions.parquet"]),
 }
 
 
