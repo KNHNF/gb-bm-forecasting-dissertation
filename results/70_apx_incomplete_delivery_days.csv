@@ -1,0 +1,12 @@
+settlementDate,apx_period_count,apx_price_missing,expected_settlement_periods,status
+2022-04-30,47,0,48,incomplete_or_nonstandard
+2022-06-06,47,0,48,incomplete_or_nonstandard
+2022-09-23,45,0,48,incomplete_or_nonstandard
+2022-09-24,46,0,48,incomplete_or_nonstandard
+2023-05-26,47,0,48,incomplete_or_nonstandard
+2023-06-07,47,0,48,incomplete_or_nonstandard
+2023-07-31,47,0,48,incomplete_or_nonstandard
+2023-11-11,47,0,48,incomplete_or_nonstandard
+2023-12-12,47,0,48,incomplete_or_nonstandard
+2024-04-13,47,0,48,incomplete_or_nonstandard
+2026-06-30,3,0,48,incomplete_or_nonstandard

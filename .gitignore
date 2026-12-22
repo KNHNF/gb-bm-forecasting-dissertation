@@ -1,0 +1,98 @@
+data/raw/
+data/derived/
+data/external/
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.tmp
+mlruns/
+mlartifacts/
+.pytest_cache/
+.ruff_cache/
+.env
+.env.*
+!.env.example
+
+# Verification scratch, not artefact evidence
+pip-tmp/
+*_smoke*.parquet
+*_smoke*.csv
+*_control_deterministic.parquet
+*_control_deterministic.csv
+
+# Regenerated derived data. Keep the scripts, raw manifests and compact results.
+data/processed/*.parquet
+data/processed/**/*.parquet
+data/processed/predictions_*.parquet
+data/processed/ndf_day_ahead_demand.csv
+data/synthetic/*.parquet
+
+# Local third-party inputs and CMake build output. Archive separately.
+tools/epftoolbox_datasets/
+tools/epftoolbox_hyperparams/
+tools/cpp-bmrs-benchmark/build/
+
+# Local-only session files (never the marked artefact)
+HANDOFF.md
+DISSERTATION_STATUS.md
+DISSERTATION_STATUS.md.bak*
+EVALUATION_FIXES.md
+UNTRIED_METHODS_AND_DATASETS.md
+
+# Backups and Word working copies. The report is submitted on Blackboard, not as repo evidence.
+*.bak
+*.bak-*
+report/*.docx
+report/*.bak*
+report/drafts/
+report/appendices/
+report/study_sheets/
+report/scripts/*
+!report/scripts/build_results_figures.py
+!report/scripts/build_design_figures.py
+report/repro_pack_daily/
+report/freeze/*DRAFT*
+
+# Study dumps, prompts, and writing coaching
+docs/agent-skills/
+docs/*_DRAFT.md
+!docs/261_prospective_evaluation_protocol_v6_DRAFT.md
+
+# Portfolio and deploy extras, not the dissertation artefact
+docs/portfolio/
+docs/dashboard/
+docs/risk-dashboard/
+docs/artefact-deploy.md
+docs/aws-light-deploy-plan.md
+docs/dissertation-manual-workflow.md
+
+# Logs, local PDFs, practice trees
+logs/
+logs_*.txt
+literature/
+sql-drills/
+stage3/
+
+# National Gas SAP levels: licence not cleared for a public copy
+results/275_ridge_contributions.parquet
+
+# Server access, keys and daily-chain run logs (contain local paths and alert text)
+*.pem
+*.key
+id_ed25519*
+id_rsa*
+*.pub
+results/*_stdout.log
+results/*_stderr.log
+
+# Local editor files and Word locks
+.vscode/
+.idea/
+~$*.docx
+~$*.xlsx
+.~lock.*#
+
+# Local dissertation review log
+/GOTCHAS.md

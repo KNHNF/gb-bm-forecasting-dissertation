@@ -1,0 +1,2 @@
+benchmark,days_with_b5,days_all,backfill_share,median_vintage_age_days,mae_nested,mae_b5,mae_ratio,ratio_ci95_lo,ratio_ci95_hi,fixed_b_t,crit,mean_signed_error_b5_gbp
+B5,779,779,0.0,15.0,2707133.710642245,4320585.763350587,0.6265663636642823,0.5516050385237097,0.7091333459637869,5.234258492766444,3.686935636014373,1486574.7225137274

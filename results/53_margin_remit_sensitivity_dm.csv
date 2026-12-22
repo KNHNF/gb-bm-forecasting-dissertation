@@ -1,0 +1,2 @@
+comparison,dm_statistic,p_value,mean_absolute_loss_difference_gbp_per_day,n_days,newey_west_horizon
+baseline_vs_remit_planned_unavailability,-0.737966077600738,0.4605350632177392,-25946.60310410959,365,1

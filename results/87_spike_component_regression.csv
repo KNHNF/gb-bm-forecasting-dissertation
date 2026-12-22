@@ -1,0 +1,6 @@
+component,standardised_coef,share_of_explained_effect_pct
+Reducing largest loss cost,-0.12802412243704883,13.323463078105277
+Increasing system inertia cost,0.08182474009366247,8.515496007789727
+Voltage constraints cost,-0.1084811714143984,11.289629286231133
+Thermal constraints cost,0.6425622032048061,66.87141162787385
+(joint model R^2),0.4761407095347968,

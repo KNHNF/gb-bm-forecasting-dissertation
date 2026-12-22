@@ -1,0 +1,2 @@
+rows,start,end,sources,coverage_minimum,status
+366,2024-01-01,2024-12-31,"demand, margin, surplus, availability",1.0,pass

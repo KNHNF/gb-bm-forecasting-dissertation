@@ -1,0 +1,28 @@
+{
+  "files": {
+    "data/processed/predictions_lear_h48.parquet": "b32cfe97dd87d340db85de0ac824784d5bdad8d25044f5122a8c89c522e655e8",
+    "data/processed/predictions_lstm_h48_r1.parquet": "a4fc98818f433c70eadcbfd8386a2241a9df18a8111ad886726f1298a4598ebf",
+    "data/processed/predictions_xgb_h48.parquet": "5e419a7cbeceb28f534f1b81899d4acb50181d84f458124ad80cf733a20b52bb",
+    "results/08_model_comparison_h48.csv": "f14d190e0f837d80cc67c80c0b311c7b3dc67e0c718d669ff0de56bbe6586915",
+    "results/08_pairwise_dm_h48.csv": "f530bc5240167430cdd05cd32eb33ce7e950382d0891d5b61768b376ebecfc7e",
+    "results/234_clean_daily_development_predictions.parquet": "879ee6167235163bef00684d99d3f3269cb20ac95143df265f3b218766f9a17f",
+    "results/235_clean_daily_development_dm.csv": "ea9a0757f9844b2ddc9e97401c4f88c39f298b09864f76d56578734208ffc24c",
+    "results/235_clean_daily_development_metrics.csv": "4a5963599c9494a8a015a9d49bb6ad7c8d414f7650738e3f7ca3b21b83182486",
+    "results/263_dev_baseline_predictions.parquet": "8972f25541e962f5dc291cfb86a53b615323c33814dcd47823965e8eb6dbc711",
+    "results/265_nested_predictions.parquet": "97d809d6dea5b30363ed98152bd8f74f2e535ac42e53ed9136ff13bb8824c220",
+    "results/274_leakage_premium_metrics.csv": "ae38f5b441c6a1be2cc04d1d31c067b652b4604b297309e3e1b13bcaf11c2adb",
+    "results/274_leakage_premium_predictions.parquet": "cc11096b835a267fae9d6cb9a380f66955df7157e66dd8f55d812cc5558eb446",
+    "results/275_big_miss_driver_summary.csv": "e29a7a8a8af477114192131474edf2632ac7413616e52cfc5f31b5df230619a7",
+    "results/275_component_predictions.parquet": "5e36e3684131f3ddcd1219870241d20ab9c525cdd37a24ec44f3af85b6daf7b4",
+    "results/score_saved_predictions.json": "bbe6cf81830ae684b545e9edb60ea4c5c946bbe801e9337fe472391d2c65c775",
+    "scripts/score_saved_predictions.py": "c48778319008ae9c60949705658f9eb39af23f15c01216e8231ebbb5ee852240",
+    "src/08_model_comparison.py": "93e90c492e3aee13c0f78f8b2f756070d31e4fd452ce433ae4e2122b2929d0ad",
+    "src/235_clean_daily_development_comparison.py": "b967fa4f67456d20a3d05da90faa7c81be4a33a61d790bd20088a5c88e612965",
+    "src/274_leakage_premium_dev.py": "ef01fd2103efee4e72ddf55e2c4793975f2de90d1b53f4589401cf017e6ae6a8",
+    "src/275_component_predictability_dev.py": "72916a444cb7865dfc0a3b64d43dba1cfbdc7007850ae3fc936f9b0336ef4ca8"
+  },
+  "output": "results\\viva_numbers_development.csv",
+  "output_sha256": "a3517833e620420a3b3b87b309dfcb57c7831db60900c1f3c548202e5ca4edb6",
+  "row_count": 891,
+  "scope": "development_only"
+}

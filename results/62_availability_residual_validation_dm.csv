@@ -1,0 +1,2 @@
+comparison,dm_statistic,p_value,mean_absolute_loss_difference,n_days
+availability_xgb_vs_residual_corrected,1.319978061989381,0.1868423426261855,91990.44516904105,224

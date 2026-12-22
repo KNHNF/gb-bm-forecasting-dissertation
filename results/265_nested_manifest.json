@@ -1,0 +1,21 @@
+{
+  "script": "265_nested_selection_evaluation.py",
+  "matched_days": 779,
+  "mae": {
+    "nested": 2707133.710642245,
+    "ridge": 2636000.848032878,
+    "hgb": 2554731.1923678746,
+    "B1": 4689172.16366181,
+    "B2": 4670420.529555602,
+    "B3": 3162618.1778889643,
+    "B4": 3722771.6125490093
+  },
+  "chosen_counts": {
+    "ridge_wider": 13,
+    "hgb_wider_nodc": 6,
+    "hgb_wider": 5,
+    "calendar_mean": 2,
+    "ridge_wider_nodc": 2
+  },
+  "predictions_sha256": "97d809d6dea5b30363ed98152bd8f74f2e535ac42e53ed9136ff13bb8824c220"
+}

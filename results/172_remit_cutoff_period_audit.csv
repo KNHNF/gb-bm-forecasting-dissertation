@@ -1,0 +1,2 @@
+period_start_utc,cutoff_utc,cached_messages,active_notice_count,active_asset_count,same_asset_extra_notices,unavailable_mw_capped,cache_limit
+2024-10-19T12:00:00+00:00,2024-10-19T10:00:00+00:00,1012,51,37,14,12029.2,Messages published before the cached start date are not represented.

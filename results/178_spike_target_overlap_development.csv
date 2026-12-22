@@ -1,0 +1,9 @@
+target,stress_measure,joint_events,share_of_target_with_stress,jaccard
+proxy_spike_p90,high_abs_imbalance_p95,66,0.11320754716981132,0.03861907548273844
+proxy_spike_p90,high_accepted_volume_p95,442,0.758147512864494,0.24555555555555555
+proxy_spike_p95,high_abs_imbalance_p95,12,0.08053691275167785,0.009029345372460496
+proxy_spike_p95,high_accepted_volume_p95,125,0.8389261744966443,0.07427213309566251
+proxy_spike_p99,high_abs_imbalance_p95,1,0.05555555555555555,0.0008271298593879239
+proxy_spike_p99,high_accepted_volume_p95,14,0.7777777777777778,0.00841852074564041
+proxy_top_two_per_day,high_abs_imbalance_p95,100,0.04065040650406504,0.028153153153153154
+proxy_top_two_per_day,high_accepted_volume_p95,203,0.08252032520325203,0.05183861082737487

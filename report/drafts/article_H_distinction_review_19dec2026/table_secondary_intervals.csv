@@ -1,0 +1,13 @@
+forecast,benchmark,days,mae_gbp_m,mae_ratio,ci95_lo,ci95_hi,ratio_without_3_largest_forecast_loss_days,role
+ridge,B6,35,10.8445,0.7634,0.6977,0.9191,0.7529,primary (check)
+hgb,B6,35,9.5815,0.6745,0.5199,0.7863,0.6130,"secondary, no test"
+B2,B6,35,15.1182,1.0642,0.8626,1.8568,1.0934,"secondary, no test"
+B4c,B6,35,13.8832,0.9773,0.9155,1.0577,0.9724,"secondary, no test"
+ridge,B4,35,10.8445,0.7831,0.7121,0.9303,0.7618,primary (check)
+hgb,B4,35,9.5815,0.6919,0.5429,0.7829,0.6201,"secondary, no test"
+B2,B4,35,15.1182,1.0917,0.9028,1.8620,1.1062,"secondary, no test"
+B4c,B4,35,13.8832,1.0025,0.9985,1.0102,1.0024,"secondary, no test"
+ridge,B3,35,10.8445,0.8024,0.7578,0.8900,0.7928,primary (check)
+hgb,B3,35,9.5815,0.7089,0.5448,0.8114,0.6454,"secondary, no test"
+B2,B3,35,15.1182,1.1186,0.9043,1.8751,1.1513,"secondary, no test"
+B4c,B3,35,13.8832,1.0272,0.8948,1.1605,0.9958,"secondary, no test"

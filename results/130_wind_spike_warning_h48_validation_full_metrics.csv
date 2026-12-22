@@ -1,0 +1,2 @@
+n_periods,n_dates,n_spikes,average_precision_model,average_precision_seasonal,average_precision_lag48_cost,prevalence_baseline_average_precision,brier_score_model,alerts,true_positives,false_positives,false_negatives,precision_at_two_alerts_per_day,recall_at_two_alerts_per_day
+8634,180,567,0.2770294284501556,0.11289754618588826,0.21129330791760487,0.06567060458651841,0.05998993466794661,360,52,308,515,0.14444444444444443,0.09171075837742504

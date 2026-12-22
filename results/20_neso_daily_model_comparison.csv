@@ -1,0 +1,4 @@
+comparison,n_days,dm_statistic,p_value,mean_absolute_loss_difference,better_by_absolute_loss,bonferroni_alpha,statistically_significant
+ridge_daily_vs_xgb_daily,365,0.4956411672471066,0.620147602422271,40997.0042688988,xgb_daily,0.05,False
+ridge_daily_vs_lag1_daily,365,-7.486278267318162,7.085408959230857e-14,-1174282.2972221973,ridge_daily,0.05,True
+xgb_daily_vs_lag1_daily,365,-7.424834556447088,1.129209717388396e-13,-1215279.3014910957,xgb_daily,0.05,True

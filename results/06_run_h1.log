@@ -1,0 +1,42 @@
+Loaded 124611 rows, calib window 730 days
+Horizon h=1, 26 admissible features
+Test period: 2024-06-30 to 2026-06-29 (679 days)
+  50/679 days (1.78 s/day, ~19 min left)
+  100/679 days (1.80 s/day, ~17 min left)
+  150/679 days (1.90 s/day, ~17 min left)
+  200/679 days (1.88 s/day, ~15 min left)
+  250/679 days (1.86 s/day, ~13 min left)
+  300/679 days (1.96 s/day, ~12 min left)
+  350/679 days (2.01 s/day, ~11 min left)
+  400/679 days (1.99 s/day, ~9 min left)
+  450/679 days (1.96 s/day, ~7 min left)
+  500/679 days (1.93 s/day, ~6 min left)
+  550/679 days (1.91 s/day, ~4 min left)
+  600/679 days (1.86 s/day, ~2 min left)
+  650/679 days (1.84 s/day, ~1 min left)
+
+Saved 32456 predictions to data\processed\predictions_xgb_h1.parquet
+
+--- Spike-conditional MAE (top 9% of SPs, actual >= £351,281) ---
+  xgb          : £101,105
+  naive_lag1   : £83,374
+  naive_lag48  : £280,550
+  naive_lag336 : £312,061
+
+--- Out-of-sample metrics (h=1) ---
+  level        model           MAE          RMSE  rMAE_vs_naive_lag48
+ per_SP          xgb    41,618.924    69,355.300                0.338
+ per_SP   naive_lag1    40,552.457    74,294.358                0.330
+ per_SP  naive_lag48   123,015.949   176,726.403                1.000
+ per_SP naive_lag336   137,065.061   191,553.337                1.114
+per_day          xgb   468,333.621   738,414.110                0.137
+per_day   naive_lag1   106,142.124   152,243.272                0.031
+per_day  naive_lag48 3,408,628.724 4,680,249.877                1.000
+per_day naive_lag336 4,393,583.693 5,886,812.999                1.289
+
+--- Diebold-Mariano, per-SP (NW lag=1, n=32,456, Bonferroni alpha=0.0167) ---
+  negative DM / negative loss-diff = xgb better; p is near-zero at this n, judge on the effect size
+  xgb vs naive_lag1   : DM=   4.87  p=1.1e-06 (sig)  mean loss diff=£1,066/SP  (benchmark better)
+  xgb vs naive_lag48  : DM=-124.99  p=0.0e+00 (sig)  mean loss diff=£-81,397/SP  (xgb better)
+  xgb vs naive_lag336 : DM=-133.53  p=0.0e+00 (sig)  mean loss diff=£-95,446/SP  (xgb better)
+Saved metrics to results\06_xgb_metrics_h1.csv

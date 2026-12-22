@@ -1,0 +1,51 @@
+{
+  "status": "exploratory, one specification, run 21 December 2026 after outcomes; does not replace the frozen score",
+  "dates_with_added_labels": 20,
+  "first_changed_date": "2026-11-05",
+  "max_added_labels": 21,
+  "labels_7_to_20_october": "not added: no issued inputs for these dates in the scored sample",
+  "changed_dates": {
+    "ridge_issued": {
+      "mae": 11239739.420710193,
+      "bias": -9947040.181926442,
+      "actual_on_forecast_slope": 2.7478112065237994
+    },
+    "ridge_fresh": {
+      "mae": 10723916.74096823,
+      "bias": -8729688.214869048,
+      "actual_on_forecast_slope": 2.466410203944674
+    },
+    "hgb_issued": {
+      "mae": 10543677.70577075,
+      "bias": -8036592.007290484,
+      "actual_on_forecast_slope": 1.4343851772134617
+    },
+    "hgb_fresh": {
+      "mae": 10403609.537506638,
+      "bias": -7027765.42791452,
+      "actual_on_forecast_slope": 1.2446240850043073
+    }
+  },
+  "all_35_dates": {
+    "ridge_issued": {
+      "mae": 10844496.762277283,
+      "bias": -9199678.779369777,
+      "actual_on_forecast_slope": 2.5889394622134856
+    },
+    "ridge_fresh": {
+      "mae": 10549740.94528146,
+      "bias": -8504049.083908128,
+      "actual_on_forecast_slope": 2.5306985049476576
+    },
+    "hgb_issued": {
+      "mae": 9581461.200500341,
+      "bias": -6219202.729318455,
+      "actual_on_forecast_slope": 1.2790943769485883
+    },
+    "hgb_fresh": {
+      "mae": 9501422.247206561,
+      "bias": -5642730.3982464755,
+      "actual_on_forecast_slope": 1.2605557997166426
+    }
+  }
+}

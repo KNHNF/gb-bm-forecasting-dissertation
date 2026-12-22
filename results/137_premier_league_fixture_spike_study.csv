@@ -1,0 +1,3 @@
+group,n_settlement_periods,spike_count,spike_rate,mean_proxy_cost_gbp
+fixture_break_window,2719,303.0,0.11143802868701728,121596.93761840444
+same_period_weekday_control,2719,,0.0964649030560029,122733.52041202379

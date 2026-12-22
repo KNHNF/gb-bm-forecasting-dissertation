@@ -1,0 +1,8 @@
+{
+  "script": "263_dev_baseline_predictions.py",
+  "development_end": "2025-09-27",
+  "embargo_days": 15,
+  "rows": 779,
+  "matched_rows": 779,
+  "predictions_sha256": "8972f25541e962f5dc291cfb86a53b615323c33814dcd47823965e8eb6dbc711"
+}

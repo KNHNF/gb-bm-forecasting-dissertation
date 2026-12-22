@@ -1,0 +1,38 @@
+Loaded 124611 rows, calib window 365 days
+Horizon h=48, 12 admissible features
+Test period: 2024-06-30 to 2026-06-29 (679 days)
+  50/679 days (0.13 s/day, ~1 min left)
+  100/679 days (0.12 s/day, ~1 min left)
+  150/679 days (0.14 s/day, ~1 min left)
+  200/679 days (0.15 s/day, ~1 min left)
+  250/679 days (0.14 s/day, ~1 min left)
+  300/679 days (0.14 s/day, ~1 min left)
+  350/679 days (0.14 s/day, ~1 min left)
+  400/679 days (0.13 s/day, ~1 min left)
+  450/679 days (0.13 s/day, ~0 min left)
+  500/679 days (0.13 s/day, ~0 min left)
+  550/679 days (0.13 s/day, ~0 min left)
+  600/679 days (0.13 s/day, ~0 min left)
+  650/679 days (0.13 s/day, ~0 min left)
+
+Saved 32456 predictions to data\processed\predictions_lear_h48_c365.parquet
+
+--- Spike-conditional MAE (top 9% of SPs, actual >= £351,281) ---
+  lear         : £347,441
+  naive_lag48  : £280,550
+  naive_lag336 : £312,061
+
+--- Out-of-sample metrics (h=48) ---
+  level        model           MAE          RMSE  rMAE_vs_naive_lag48
+ per_SP         lear    97,214.700   145,937.695                0.790
+ per_SP  naive_lag48   123,015.949   176,726.403                1.000
+ per_SP naive_lag336   137,065.061   191,553.337                1.114
+per_day         lear 3,177,188.460 4,531,020.753                0.932
+per_day  naive_lag48 3,408,628.724 4,680,249.877                1.000
+per_day naive_lag336 4,393,583.693 5,886,812.999                1.289
+
+--- Diebold-Mariano, per-SP (NW lag=48, n=32,456, Bonferroni alpha=0.0250) ---
+  negative DM / negative loss-diff = lear better; p is near-zero at this n, judge on the effect size
+  lear vs naive_lag48  : DM= -13.62  p=2.9e-42 (sig)  mean loss diff=£-25,801/SP  (lear better)
+  lear vs naive_lag336 : DM= -15.63  p=4.4e-55 (sig)  mean loss diff=£-39,850/SP  (lear better)
+Saved metrics to results\05_lear_metrics_h48_c365.csv

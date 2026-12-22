@@ -1,0 +1,3 @@
+level,comparison,dm_statistic,p_value,mean_absolute_loss_difference,n,newey_west_horizon
+per_SP,baseline_vs_regime,1.188713664450784,0.23455236166940518,829.1924352281601,32454,48
+per_day,baseline_vs_regime,-0.8759793512689711,0.38104125922799803,-47044.46156102017,677,1

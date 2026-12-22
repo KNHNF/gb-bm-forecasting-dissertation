@@ -1,0 +1,3 @@
+model,confidence,calibration_days,radius_gbp,coverage,mean_interval_width_gbp,spike_day_coverage
+xgb_cqr_daily,0.8,365,1191016.3020000001,0.7424657534246575,7500657.5,0.21621621621621623
+xgb_cqr_daily,0.9,365,2645802.046,0.8767123287671232,10410228.0,0.5135135135135135

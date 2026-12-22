@@ -1,0 +1,30 @@
+{
+  "label": "Development, post-hoc descriptive",
+  "development_end": "2025-09-27",
+  "scored_days": 779,
+  "first_date": "2023-07-02",
+  "last_date": "2025-09-27",
+  "refits": 28,
+  "top_decile_threshold_gbp": 12907062.325600006,
+  "top_decile_share_of_total_abs_error": 0.18704326692573747,
+  "fixed_rule_hit_false_alarm": {
+    "ridge": [
+      0.34615384615384615,
+      0.03851640513552068
+    ],
+    "calmean": [
+      0.038461538461538464,
+      0.03138373751783167
+    ]
+  },
+  "max_abs_gap_ridge_vs_234_gbp": 0.0,
+  "max_abs_gap_calmean_vs_234_gbp": 0.0,
+  "max_abs_gap_additive_components_vs_total_gbp": 3.207474946975708e-05,
+  "max_abs_gap_contributions_vs_prediction_gbp": 7.450580596923828e-09,
+  "input_sha256": {
+    "features": "407b673d673b9f906ca6bcb212b6016209fb0a7434326f79180612740a536725",
+    "target": "d48c95b0c96b1ab3e2689e72bfc1d500f551e3c1f545a3811cb02464a2778a77",
+    "predictions_234": "879ee6167235163bef00684d99d3f3269cb20ac95143df265f3b218766f9a17f"
+  },
+  "script_sha256": "72916a444cb7865dfc0a3b64d43dba1cfbdc7007850ae3fc936f9b0336ef4ca8"
+}

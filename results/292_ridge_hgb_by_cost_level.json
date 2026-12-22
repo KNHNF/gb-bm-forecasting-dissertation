@@ -1,0 +1,101 @@
+{
+  "status": "exploratory, 21 December 2026; no refit, no selection; does not replace the frozen score",
+  "thresholds_gbp": {
+    "development": 12910000,
+    "live": 14610000
+  },
+  "development": {
+    "all": {
+      "days": 779,
+      "ridge": {
+        "mae_gbp_m": 2.636,
+        "signed_error_gbp_m": 0.5
+      },
+      "hgb": {
+        "mae_gbp_m": 2.555,
+        "signed_error_gbp_m": 0.765
+      },
+      "mean_s1": {
+        "mae_gbp_m": 2.446,
+        "signed_error_gbp_m": 0.633
+      }
+    },
+    "expensive": {
+      "days": 78,
+      "ridge": {
+        "mae_gbp_m": 4.924,
+        "signed_error_gbp_m": -4.675
+      },
+      "hgb": {
+        "mae_gbp_m": 4.328,
+        "signed_error_gbp_m": -3.479
+      },
+      "mean_s1": {
+        "mae_gbp_m": 4.469,
+        "signed_error_gbp_m": -4.077
+      }
+    },
+    "other": {
+      "days": 701,
+      "ridge": {
+        "mae_gbp_m": 2.381,
+        "signed_error_gbp_m": 1.075
+      },
+      "hgb": {
+        "mae_gbp_m": 2.357,
+        "signed_error_gbp_m": 1.238
+      },
+      "mean_s1": {
+        "mae_gbp_m": 2.221,
+        "signed_error_gbp_m": 1.157
+      }
+    }
+  },
+  "live": {
+    "all": {
+      "days": 35,
+      "ridge": {
+        "mae_gbp_m": 10.844,
+        "signed_error_gbp_m": -9.2
+      },
+      "hgb": {
+        "mae_gbp_m": 9.581,
+        "signed_error_gbp_m": -6.219
+      },
+      "mean_s1": {
+        "mae_gbp_m": 10.109,
+        "signed_error_gbp_m": -7.709
+      }
+    },
+    "expensive": {
+      "days": 18,
+      "ridge": {
+        "mae_gbp_m": 18.313,
+        "signed_error_gbp_m": -18.313
+      },
+      "hgb": {
+        "mae_gbp_m": 14.656,
+        "signed_error_gbp_m": -14.491
+      },
+      "mean_s1": {
+        "mae_gbp_m": 16.402,
+        "signed_error_gbp_m": -16.402
+      }
+    },
+    "other": {
+      "days": 17,
+      "ridge": {
+        "mae_gbp_m": 2.936,
+        "signed_error_gbp_m": 0.45
+      },
+      "hgb": {
+        "mae_gbp_m": 4.208,
+        "signed_error_gbp_m": 2.539
+      },
+      "mean_s1": {
+        "mae_gbp_m": 3.445,
+        "signed_error_gbp_m": 1.494
+      }
+    }
+  }
+}

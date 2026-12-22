@@ -1,0 +1,2 @@
+raw_rows,date_min,date_max,constraint_groups,exact_duplicate_rows,repeated_local_timestamp_rows_after_exact_dedup,repeated_local_timestamp_pairs_after_exact_dedup,holdout_days,holdout_days_covered
+704241,2023-01-01,2026-09-04,31,1392,88,44,365,364

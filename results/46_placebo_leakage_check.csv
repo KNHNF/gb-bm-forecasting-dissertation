@@ -1,0 +1,4 @@
+run,test_mae_gbp
+constant_mean_baseline,116229.76405181593
+real_labels,104010.01636808152
+shuffled_labels_placebo,109388.97794502178

@@ -1,0 +1,14 @@
+{
+  "delivery_date": "2026-12-22",
+  "cutoff_utc": "2026-12-22T00:00:00+00:00",
+  "snapshot_sha256": "a438c507643b0c2b4e12c0ddd1a86307b4b35797d6eb71bf3a952d1e8288f0d4",
+  "forecast_created_at_utc": "2026-12-21T23:49:08.807290+00:00",
+  "models": {
+    "ridge": 9652056.323778542,
+    "hist_gradient_boosting": 9577954.946094058
+  },
+  "training_rows": 1510,
+  "training_label_end": "2026-10-06",
+  "label_embargo_days": 15,
+  "scope": "prospective clean candidate, not an operator instruction"
+}

@@ -1,0 +1,2 @@
+raw_rows,d2_rows,first_target_date,last_target_date,days,min_lead_hours,d2_rows_failing_h48_start_rule,duplicate_d2_rows_by_full_feature_key,median_cardinal_points_per_day,days_with_missing_demand,days_failing_h48_start_rule
+365564,28178,2020-09-24,2026-09-10,2137,27.141944444444444,0,0,11.0,0,0

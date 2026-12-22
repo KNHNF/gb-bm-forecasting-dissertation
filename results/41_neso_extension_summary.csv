@@ -1,0 +1,5 @@
+experiment,sample_days,result,mae_gbp,rmse_gbp,mae_change_gbp,dm_p_value,status
+Fixed daily NESO baseline,365,XGBoost point forecast,2383278.971793835,3154655.383043348,0.0,,fixed reference
+Embedded wind and solar sensitivity,332,Embedded features versus baseline,2270279.871728916,3094872.1911701174,-71596.94645105423,0.2057392600444099,inconclusive
+Adaptive ensemble sensitivity,332,Ensemble versus embedded XGBoost,2244778.809369202,3049065.254547759,-25501.06235971384,0.487528061451993,inconclusive
+Day-ahead constraint-flow sensitivity,363,Constraint features versus baseline,1728951.6848524443,2430285.7981603146,-647951.5219633264,6.567949863800469e-12,statistically supported

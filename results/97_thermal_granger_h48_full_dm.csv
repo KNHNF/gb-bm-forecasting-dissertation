@@ -1,0 +1,3 @@
+level,comparison,dm_statistic,p_value,mean_absolute_loss_difference,n,newey_west_horizon
+per_SP,baseline_vs_thermal_granger,-2.9764185582470173,0.0029163653068321987,-2444.783844531749,32216,48
+per_day,baseline_vs_thermal_granger,-3.451423772854578,0.0005576372506239917,-199312.04712546835,674,1

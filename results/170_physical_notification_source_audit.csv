@@ -1,0 +1,2 @@
+endpoint,dataset,sample_settlement_date,sample_settlement_period,records,fields,retrieved_at_utc,has_delivery_interval,has_publication_timestamp,publication_fields,intraday_retrospective_status,reason
+https://data.elexon.co.uk/bmrs/api/v1/balancing/physical/all,PN,2026-10-13,24,2727,bmUnit;dataset;levelFrom;levelTo;nationalGridBmUnit;settlementDate;settlementPeriod;timeFrom;timeTo,2026-10-14T10:37:58.071480+00:00,True,False,,reject,"Returned timestamps describe notified delivery intervals, not when the PN revision was published."

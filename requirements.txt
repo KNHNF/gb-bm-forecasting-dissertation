@@ -1,0 +1,16 @@
+# Direct runtime dependencies for src/ and its Parquet IO, pinned from the repository venv.
+arcticdb==6.23.0
+holidays==0.93
+matplotlib==3.11.1
+mlflow==3.15.1
+numpy==2.4.6
+pandas==2.3.3
+pyarrow==24.0.0
+requests==2.32.5
+scikit-learn==1.6.1
+scipy==1.17.1
+shap==0.51.0
+streamlit==1.56.0
+torch==2.11.0
+xgboost==3.2.0
+pyproj==3.7.2

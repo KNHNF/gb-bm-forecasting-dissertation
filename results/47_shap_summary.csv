@@ -1,0 +1,13 @@
+feature,mean_abs_shap
+demand_mw_lag48,25073.533
+approx_cost_gbp_lag48,25014.691
+month,14347.537
+hour,13757.58
+wind_mw_lag48,12233.653
+systemBuyPrice_lag48,9908.603
+netImbalanceVolume_lag48,9718.49
+day_of_week,9503.139
+systemSellPrice_lag48,2408.9998
+season,2148.075
+is_weekend,1946.9407
+half_hour,230.82948

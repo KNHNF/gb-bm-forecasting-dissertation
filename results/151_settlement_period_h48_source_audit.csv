@@ -1,0 +1,4 @@
+source,path,rows,delivery_start,delivery_end,earliest_publish_time,latest_publish_time,h48_admissible_rows,h48_admissible_share,status
+dgws_wind_solar,/forecast/generation/wind-and-solar/day-ahead,435,2025-01-02,2025-01-05,2025-01-01T16:45:06+00:00,2025-01-04T16:45:06+00:00,0,0.0,"reject for h=48, retain for shorter-horizon audit"
+dag_aggregate_generation,/forecast/generation/day-ahead,145,2025-01-02,2025-01-05,2025-01-01T16:45:06+00:00,2025-01-04T16:45:06+00:00,0,0.0,"reject for h=48, retain for shorter-horizon audit"
+lolp_derated_margin,/forecast/system/loss-of-load,725,2025-01-02,2025-01-05,2025-01-01T12:05:54+00:00,2025-01-04T23:05:13+00:00,0,0.0,"reject for h=48, retain for shorter-horizon audit"

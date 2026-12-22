@@ -1,0 +1,8 @@
+synthetic_case,rows,delivery_dates,duplicate_date_period_keys
+autumn_clock_change_50_periods,50,1,0
+clean_reference,240,5,0
+duplicate_date_period_key,49,1,1
+missing_settlement_period,47,1,0
+missing_wind_pct,48,1,0
+spring_clock_change_46_periods,46,1,0
+target_spike,48,1,0

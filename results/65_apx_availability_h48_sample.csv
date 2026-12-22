@@ -1,0 +1,2 @@
+valid_delivery_dates,first_valid_date,last_valid_date,test_delivery_dates,price_feature,excluded_day_rule
+593,2024-09-12,2026-06-28,593,apx_day_ahead_price,retain only exact base/APX matches with 46 or 48 local settlement periods

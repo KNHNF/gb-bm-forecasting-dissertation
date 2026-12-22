@@ -1,0 +1,4 @@
+hypothesis,benchmark,development_gain_pct,power_n34_full_gain,power_n35_full_gain,power_n35_three_quarter_gain,power_n35_half_gain,size_n35_no_gain,gain_pct_for_50pct_power_n35,gain_pct_for_80pct_power_n35
+H1,B6,32.916,0.544,0.546,0.403,0.266,0.079,30.612,56.616
+H2,B4,27.282,0.368,0.376,0.280,0.180,0.072,35.466,69.023
+H3,B3,14.402,0.213,0.211,0.159,0.117,0.061,32.549,61.929

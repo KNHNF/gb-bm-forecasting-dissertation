@@ -1,0 +1,2 @@
+n_days,n_spikes,average_precision,brier_score,alerts_at_50pct,precision_at_50pct,recall_at_50pct,prevalence_baseline_average_precision,persistence_baseline_note
+180,70,0.37693645962931344,0.26491205186043093,0,0.0,0.0,0.3888888888888889,Compare against a lagged-risk rule before any final claim.

@@ -1,0 +1,20 @@
+arm,column,replacement,rows,rows_filled_with_clean_value,rows_changed,mean_abs_change,mean_abs_change_pct_of_clean
+B,wind_da_earliest_mw,windfor_latest,1162,0,1162,1074.3055077452668,17.670848607879027
+C,wind_da_earliest_mw,fuelhh_wind_mean_mw,1162,0,1162,2410.002391264543,37.89869038007366
+B,da_solar_mean_mw,dgws_latest_solar_mean,1162,0,1,0.10786312953678057,0.0035857716580608118
+C,da_solar_mean_mw,agws_solar_mean_mw,1162,30,1132,151.13172142022182,12.52795350536873
+B,da_solar_peak_mw,dgws_latest_solar_peak,1162,0,0,0.0,0.0
+C,da_solar_peak_mw,agws_solar_peak_mw,1162,30,1132,553.2693631669536,13.00664797133285
+B,da_wind_dgws_mean_mw,dgws_latest_wind_mean,1162,0,1,0.03525210936915423,0.0005665011728583866
+C,da_wind_dgws_mean_mw,agws_wind_mean_mw,1162,30,1132,3320.649632614863,33.97073831493631
+B,da_wind_dgws_peak_mw,dgws_latest_wind_peak,1162,0,0,0.0,0.0
+C,da_wind_dgws_peak_mw,agws_wind_peak_mw,1162,30,1132,3449.6901514629944,27.150697752536306
+B,ndf_mean_mw,ndf_latest_mean,1162,0,1161,187.8751627628526,0.7437835058824177
+C,ndf_mean_mw,indo_mean_mw,1162,0,1162,348.9751260506543,1.368526947365829
+B,ndf_peak_mw,ndf_latest_peak,1162,0,1071,341.6764199655766,1.079029012546789
+C,ndf_peak_mw,indo_peak_mw,1162,0,1161,526.0352839931153,1.6439896537330503
+B,ndf_min_mw,ndf_latest_min,1162,0,482,94.13769363166953,0.4948538455155764
+C,ndf_min_mw,indo_min_mw,1162,0,1161,335.7934595524957,1.7600658711018407
+B,dm1_ebocf_net_gbp,added feature,1162,0,1162,4849995.5152266845,
+B,dm1_disbsad_gbp,added feature,1162,0,1162,1691703.7332013769,
+B_neso_lag,dm1_neso_cost_gbp,added feature,1162,0,1157,6151394.174724287,

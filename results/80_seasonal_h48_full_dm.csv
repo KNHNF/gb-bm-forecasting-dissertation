@@ -1,0 +1,3 @@
+level,comparison,dm_statistic,p_value,mean_absolute_loss_difference,n,newey_west_horizon
+per_SP,baseline_vs_seasonal,-1.163234787902846,0.24473425574051955,-230.0504939331665,32456,48
+per_day,baseline_vs_seasonal,-0.7665163395890163,0.4433691333589179,-9895.082839029716,679,1

@@ -1,0 +1,38 @@
+Loaded 124611 rows, calib window 730 days
+Horizon h=48, 12 admissible features
+Test period: 2024-06-30 to 2026-06-29 (679 days)
+  50/679 days (1.99 s/day, ~21 min left)
+  100/679 days (2.65 s/day, ~26 min left)
+  150/679 days (2.15 s/day, ~19 min left)
+  200/679 days (1.91 s/day, ~15 min left)
+  250/679 days (1.87 s/day, ~13 min left)
+  300/679 days (1.81 s/day, ~11 min left)
+  350/679 days (1.81 s/day, ~10 min left)
+  400/679 days (1.74 s/day, ~8 min left)
+  450/679 days (1.66 s/day, ~6 min left)
+  500/679 days (1.60 s/day, ~5 min left)
+  550/679 days (1.61 s/day, ~3 min left)
+  600/679 days (1.59 s/day, ~2 min left)
+  650/679 days (1.55 s/day, ~1 min left)
+
+Saved 32456 predictions to data\processed\predictions_xgb_h48.parquet
+
+--- Spike-conditional MAE (top 9% of SPs, actual >= £351,281) ---
+  xgb          : £295,942
+  naive_lag48  : £280,550
+  naive_lag336 : £312,061
+
+--- Out-of-sample metrics (h=48) ---
+  level        model           MAE          RMSE  rMAE_vs_naive_lag48
+ per_SP          xgb    98,690.708   139,970.072                0.802
+ per_SP  naive_lag48   123,015.949   176,726.403                1.000
+ per_SP naive_lag336   137,065.061   191,553.337                1.114
+per_day          xgb 3,061,505.975 4,085,801.256                0.898
+per_day  naive_lag48 3,408,628.724 4,680,249.877                1.000
+per_day naive_lag336 4,393,583.693 5,886,812.999                1.289
+
+--- Diebold-Mariano, per-SP (NW lag=48, n=32,456, Bonferroni alpha=0.0250) ---
+  negative DM / negative loss-diff = xgb better; p is near-zero at this n, judge on the effect size
+  xgb vs naive_lag48  : DM= -13.56  p=6.9e-42 (sig)  mean loss diff=£-24,325/SP  (xgb better)
+  xgb vs naive_lag336 : DM= -15.94  p=3.2e-57 (sig)  mean loss diff=£-38,374/SP  (xgb better)
+Saved metrics to results\06_xgb_metrics_h48.csv

@@ -1,0 +1,9 @@
+feature_set,eligible_days,first_eligible_date,last_eligible_date,first_possible_forecast_date_after_365_train_days,maximum_possible_scored_days_after_365_train_days
+core,1334,2021-10-01,2025-09-27,2022-12-06,969
+core_plus_dc,1162,2022-04-22,2025-09-27,2023-06-02,797
+core_plus_interconnector,1334,2021-10-01,2025-09-27,2022-12-06,969
+core_plus_gas,1323,2021-10-13,2025-09-27,2022-12-18,958
+wider_without_dc,1323,2021-10-13,2025-09-27,2022-12-18,958
+wider_without_interconnector,1162,2022-04-22,2025-09-27,2023-06-02,797
+wider_without_gas,1162,2022-04-22,2025-09-27,2023-06-02,797
+wider,1162,2022-04-22,2025-09-27,2023-06-02,797

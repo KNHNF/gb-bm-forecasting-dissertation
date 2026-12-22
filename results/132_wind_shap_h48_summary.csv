@@ -1,0 +1,14 @@
+feature,mean_abs_shap
+wind_forecast_mean_mw,25622.258
+demand_mw_lag48,15157.619
+hour,12604.574
+approx_cost_gbp_lag48,11965.535
+netImbalanceVolume_lag48,8227.523
+wind_mw_lag48,8112.5776
+day_of_week,7617.522
+systemBuyPrice_lag48,6953.028
+month,6331.6426
+season,3604.8552
+systemSellPrice_lag48,1471.1942
+half_hour,978.0767
+is_weekend,691.52576

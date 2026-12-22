@@ -1,0 +1,3 @@
+model,MAE,n_days
+baseline,2341876.8181799697,332
+embedded,2270279.8717289157,332

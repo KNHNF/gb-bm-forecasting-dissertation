@@ -1,0 +1,9 @@
+forecast,days,mae_gbp_m,mean_signed_error_gbp_m,days_under_forecast,ridge_mae_ratio
+Fixed Ridge,35,10.8445,-9.19968,24,1
+Fixed HGB,35,9.58146,-6.2192,21,1.13182
+B1 calendar,35,14.6817,-12.7017,25,0.738639
+B2 recent costs,35,15.1182,-4.94036,18,0.717316
+B3 wind and demand,35,13.5157,-12.6058,28,0.802365
+B4 Elexon estimate,35,13.8485,-11.1483,23,0.783079
+B4c B4 + weekday,35,13.8832,-11.1673,24,0.781123
+B6 calendar + Elexon,35,14.2058,-11.925,25,0.763386

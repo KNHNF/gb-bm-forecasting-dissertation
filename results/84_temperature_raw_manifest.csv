@@ -1,0 +1,2 @@
+file,sha256,rows,date_min,date_max,retrieved_at_utc,source,lat,lon
+central_england_daily_2019-2026.csv,1ef9d192034543cb4d134a0bdc5bb4878c4ab09e186be62ddc7706f6da6d4cfd,2737,2019-01-01,2026-06-29,2026-09-16T21:48:35+00:00,Open-Meteo Historical Weather API (ERA5/ERA5-Land reanalysis),52.5,-1.5

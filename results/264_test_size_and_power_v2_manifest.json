@@ -1,0 +1,11 @@
+{
+  "script": "264_test_size_and_power_v2.py",
+  "seed": 20261017,
+  "reps": 2000,
+  "fixed_b_critical_values": {
+    "0.25": 2.1529895361385005,
+    "1.0": 3.7923479951270576
+  },
+  "input": "263_dev_baseline_predictions.parquet",
+  "output_sha256": "216652ed229f8c961933d7231b3f0cfba0561e2875f2cc5c00aadc7953329123"
+}

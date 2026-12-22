@@ -1,0 +1,4 @@
+delivery_date,h48_cutoff_utc,returned_rows,target_day_rows,target_day_publish_time,has_indicated_generation,status
+2025-01-03,2025-01-02T00:00:00+00:00,58,10,2025-01-01T23:47:00Z,True,pass h=48
+2025-01-04,2025-01-03T00:00:00+00:00,58,10,2025-01-02T23:46:00Z,True,pass h=48
+2025-01-05,2025-01-04T00:00:00+00:00,58,10,2025-01-03T23:46:00Z,True,pass h=48

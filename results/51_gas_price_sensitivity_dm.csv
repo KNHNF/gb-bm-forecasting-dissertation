@@ -1,0 +1,2 @@
+status,reason
+not_applicable,"The proposed public EEX NBP spot-history URL for GasSpotHistory_NBP_2025.xlsx did not respond to an unauthenticated HTTPS request. No alternate source was substituted because National Gas and ONS public series describe different gas products, not verified NBP day-ahead prices. The NBP feature was not modelled."

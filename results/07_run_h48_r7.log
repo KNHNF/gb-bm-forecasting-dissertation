@@ -1,0 +1,44 @@
+Loaded 124611 rows, calib window 730 days
+Horizon h=48, lookback 48 SPs, 5 channels + 6 calendar
+Test period: 2024-06-30 to 2026-06-29 (679 days), refit every 7 day(s)
+  block 5/97 (7.2 s/fit, ~11 min left)
+  block 10/97 (6.5 s/fit, ~9 min left)
+  block 15/97 (7.3 s/fit, ~10 min left)
+  block 20/97 (7.4 s/fit, ~9 min left)
+  block 25/97 (7.5 s/fit, ~9 min left)
+  block 30/97 (7.5 s/fit, ~8 min left)
+  block 35/97 (7.7 s/fit, ~8 min left)
+  block 40/97 (8.1 s/fit, ~8 min left)
+  block 45/97 (8.0 s/fit, ~7 min left)
+  block 50/97 (8.2 s/fit, ~6 min left)
+  block 55/97 (8.4 s/fit, ~6 min left)
+  block 60/97 (8.2 s/fit, ~5 min left)
+  block 65/97 (8.0 s/fit, ~4 min left)
+  block 70/97 (7.7 s/fit, ~3 min left)
+  block 75/97 (7.5 s/fit, ~3 min left)
+  block 80/97 (7.3 s/fit, ~2 min left)
+  block 85/97 (7.3 s/fit, ~1 min left)
+  block 90/97 (7.1 s/fit, ~1 min left)
+  block 95/97 (7.2 s/fit, ~0 min left)
+
+Saved 32266 predictions to data\processed\predictions_lstm_h48.parquet
+
+--- Spike-conditional MAE (top 10% of SPs, actual >= £349,993) ---
+  lstm         : £346,120
+  naive_lag48  : £281,463
+  naive_lag336 : £310,183
+
+--- Out-of-sample metrics (h=48) ---
+  level        model           MAE          RMSE  rMAE_vs_naive_lag48
+ per_SP         lstm    97,269.636   146,987.514                0.791
+ per_SP  naive_lag48   123,016.972   176,823.333                1.000
+ per_SP naive_lag336   136,640.447   191,093.007                1.111
+per_day         lstm 3,197,033.659 4,580,494.342                0.935
+per_day  naive_lag48 3,417,804.110 4,691,220.329                1.000
+per_day naive_lag336 4,363,853.597 5,845,505.821                1.277
+
+--- Diebold-Mariano, per-SP (NW lag=48, n=32,266, Bonferroni alpha=0.0250) ---
+  negative DM / negative loss-diff = lstm better; p is near-zero at this n, judge on the effect size
+  lstm vs naive_lag48  : DM= -14.46  p=2.1e-47 (sig)  mean loss diff=£-25,747/SP  (lstm better)
+  lstm vs naive_lag336 : DM= -15.00  p=7.6e-51 (sig)  mean loss diff=£-39,371/SP  (lstm better)
+Saved metrics to results\07_lstm_metrics_h48.csv

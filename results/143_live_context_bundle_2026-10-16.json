@@ -1,0 +1,10 @@
+{
+  "delivery_date": "2026-10-16",
+  "wind_forecast_mean_mw": 11203.416666666666,
+  "wind_forecast_peak_mw": 12434.0,
+  "wind_capacity_mean_mw": 26860.0,
+  "settlement_periods": 48,
+  "national_demand_forecast_mw": 33020.0,
+  "operating_margin_forecast_mw": 16069.0,
+  "feature_status": "candidate_context_only_not_yet_model_selected"
+}

@@ -1,0 +1,8 @@
+{
+  "script": "262_prospective_power_analysis.py",
+  "seed": 20261017,
+  "n_boot": 2000,
+  "development_boundary": "2025-09-27",
+  "input": "234_clean_daily_development_predictions.parquet",
+  "output_sha256": "1d0b7c609b7b6b9d8671452e9362a7046365dd39658d3e06bc3bb96439b9222b"
+}

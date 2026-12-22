@@ -1,0 +1,2 @@
+comparison,n_days,baseline_mae_gbp,opmr_mae_gbp,baseline_rmse_gbp,opmr_rmse_gbp,dm_statistic,p_value,mean_absolute_loss_difference_gbp,decision
+opmr_vs_baseline,171,4532591.341653509,4951371.762643275,7028634.229348229,8077453.340588831,1.2212856005138817,0.22197790345774704,418780.42098976613,close after this pre-specified test

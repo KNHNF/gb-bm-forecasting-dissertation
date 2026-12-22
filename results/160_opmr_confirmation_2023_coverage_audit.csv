@@ -1,0 +1,2 @@
+source,development_period,selected_rows,expected_days,missing_days,earliest_publish_date,latest_publish_date,absent_value_columns,value_missing_counts,file_sha256,status
+NESO daily OPMR,2023-01-01 to 2023-12-31,365,365,0,2022-12-30,2023-12-29,,,8fa25f2d834cba98c30baa34eb2a2da59180c940267c66face290e9ef2aa10e5,pass core coverage and schema

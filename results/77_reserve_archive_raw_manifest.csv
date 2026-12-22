@@ -1,0 +1,2 @@
+file,sha256,rows,date_min,date_max,retrieved_at_utc,source_url,resource_id
+reserve_archive_2024-2026.csv,cd29bf62a1b89be7604395b2af1bbb59327eb31cab9d6671c4dde0b926b03435,45406,2024-02-15,2026-09-17,2026-09-16T20:43:13+00:00,https://www.neso.energy/data-portal/balancing-reserve-auction-requirement-forecast/balancing_reserve_requirements_medium_term_forecast_archive,fb2e0eea-b1c0-4ba3-a817-0561182a6e26

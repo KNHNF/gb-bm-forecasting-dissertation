@@ -1,0 +1,3 @@
+window,level,comparison,dm_statistic,p_value,mean_absolute_loss_difference,n,newey_west_horizon
+2023Q4_high_cost_regime,per_SP,naive_vs_xgb,0.8585231672388746,0.3906036435146846,4359.737688442778,4286,48
+2023Q4_high_cost_regime,per_day,naive_vs_xgb,-2.1235218674197247,0.03371014505477552,-629950.0735439403,90,1

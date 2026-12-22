@@ -1,0 +1,7 @@
+fixed holdout starts: 2025-01-29
+development rows: 331, scored days: 151
+   model          MAE         RMSE
+baseline 2,900,487.21 3,928,063.88
+    opmr 2,372,195.60 3,317,597.27
+      comparison  n_days  baseline_mae_gbp  opmr_mae_gbp  baseline_rmse_gbp  opmr_rmse_gbp  dm_statistic    p_value  mean_absolute_loss_difference_gbp                            decision
+opmr_vs_baseline     151       2.90049e+06    2.3722e+06        3.92806e+06     3.3176e+06      -4.33805 1.4375e-05                           -528,292 retain for independent confirmation

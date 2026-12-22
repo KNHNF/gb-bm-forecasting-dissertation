@@ -1,0 +1,3 @@
+level,comparison,dm_statistic,p_value,mean_absolute_loss_difference,n,newey_west_horizon
+per_SP,baseline_vs_holiday,-0.9097029146109951,0.3629792066907943,-150.83530420754454,32456,48
+per_day,baseline_vs_holiday,0.08607053335731503,0.9314103476503282,892.4054092773584,679,1

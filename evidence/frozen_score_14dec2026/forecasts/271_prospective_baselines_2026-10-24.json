@@ -1,0 +1,81 @@
+{
+  "delivery_date": "2026-10-24",
+  "cutoff_utc": "2026-10-23T23:00:00+00:00",
+  "created_at_utc": "2026-10-23T22:49:24.494946+00:00",
+  "arms": {
+    "B1": {
+      "value": 6969576.915196082,
+      "fallback": false
+    },
+    "B2": {
+      "value": 15432638.028857144,
+      "fallback": false
+    },
+    "B3": {
+      "value": 13220002.816300476,
+      "fallback": false
+    },
+    "B4": {
+      "value": 8167974.94658101,
+      "fallback": false
+    },
+    "B4c": {
+      "value": 8179770.771963157,
+      "fallback": false
+    },
+    "B6": {
+      "value": 7568775.930888546,
+      "fallback": false
+    }
+  },
+  "b2_dates_used": [
+    "2026-10-05",
+    "2026-10-06",
+    "2026-10-07",
+    "2026-10-08",
+    "2026-10-09",
+    "2026-10-10",
+    "2026-10-11"
+  ],
+  "errors": {},
+  "inputs": {
+    "elexon_proxy_d3": {
+      "file": "elexon_proxy_d3.json",
+      "sha256": "f4887c5a498b781214d120de44e316e7da0fd753d61d9959a57f9ce84caf416e",
+      "settlement_date": "2026-10-21",
+      "ebocf_max_created_utc": "2026-10-22T23:14:23Z"
+    },
+    "neso_feed": {
+      "file": "neso_daily_cost_feed.csv",
+      "sha256": "df5f45f52dfa8fa887aa5e6212c0e90c07f659540f4314c70abacdc4b1ce3b6f",
+      "rows": 149498,
+      "latest_sett_date": "2026-10-11"
+    }
+  },
+  "provenance": {
+    "git_commit": "26d7b8dd9a8deeaf527ee23eeeb60562f76cc5b8",
+    "git_dirty_files": 6,
+    "pip_freeze_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "python": "3.11.13",
+    "script_sha256": {
+      "240_dc_feature_ablation_development.py": "c3437413346c9688651d12c7330775c2594340d05fd0657648c1333b1070aeba",
+      "241_compare_dc_feature_ablation.py": "9e45292dfb96859bfde7455712e07e9a436776ee87b99b8717b463f02ffb2021",
+      "244_write_prospective_clean_forecast.py": "df0717d21ee3ae56cdb97431b8604e9464ed9b86ee996b8fb28e80862180bccc",
+      "245_capture_clean_snapshot.py": "63de6d542c6e4ff8e5cab8bdbd3cd506439927210e80f3461986dc2a59cacce2",
+      "246_score_prospective_clean_forecast.py": "e60f6a98cdbf6577e2a29fd79c8ccf1280665338202f74429970c2ed7565cd5c",
+      "248_capture_elexon_clean_context.py": "a9752a5e6ed98a22a051306511ae2dce28e10f1aa6197acd4cd73bf0dcc87f33",
+      "249_merge_clean_snapshot_evidence.py": "d30e5d449be5a9f7f2a398fde3ba62b45b67b2229755da6fea960a6e7ff45932",
+      "251_capture_clean_source_manifest.py": "143d157e63ed06b137f31ea60e9b7d424dcb9af510fc2af7d894b4b512076e89",
+      "252_capture_windfor_manifest.py": "f6d9e04d28b7a1d7309f299770cafaa14ca722c5dda56d5a98391bc5e6351fa1",
+      "253_capture_dc_manifest.py": "db6148729a8da862770ffbfee44a3101804803ee59b1a1534958579c11a88ffd",
+      "254_live_manifest_common.py": "419bd470cf5f091fb5c4d9ac02a66ff035623dee31297ade09072fd6123008c1",
+      "255_capture_dc_4day_manifest.py": "f188ad9b519b3e44b03e7037830c90243128493c9dc1b9ded76e606bf761c46a",
+      "256_capture_gas_sap_manifest.py": "8904c440260868c92e3d7f9ffb50e0fa89d77660012e35337132ddfd1ff64105",
+      "257_capture_ic_trades_manifest.py": "250d37e9d394d35e66ceb8a51c8945b6e86c0328ad43b7d53425d47d8eafdacd",
+      "258_capture_school_holiday_manifest.py": "5eece0ee482049341c5c92142bf09508b5c3fac6e029af27d3207681cc3bf838",
+      "271_capture_baselines_and_provenance.py": "3846d84c9107ad64023755537001442c3fabb36a21b6798611645e7972973e58"
+    },
+    "candidate_forecast_sha256": "70381a3dfbd6c23bc67b424846e7a2180fff7dea724282f4096e7671c4d3c28f"
+  },
+  "scope": "baselines saved before delivery; fallback arms use B1"
+}

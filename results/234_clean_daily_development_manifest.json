@@ -1,0 +1,9 @@
+{
+  "protocol_sha256": "12327e31b943d1b4f1b010125707c810eec25eb5da2cc3a90e55a959fc51d9c1",
+  "input_sha256": "407b673d673b9f906ca6bcb212b6016209fb0a7434326f79180612740a536725",
+  "development_end": "2025-09-27",
+  "publication_lag_days": 15,
+  "refit_days": 30,
+  "prediction_rows": 12591,
+  "scope": "development only, not final evaluation"
+}

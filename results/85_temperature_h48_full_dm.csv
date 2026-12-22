@@ -1,0 +1,3 @@
+level,comparison,dm_statistic,p_value,mean_absolute_loss_difference,n,newey_west_horizon
+per_SP,baseline_vs_temperature,-2.7949462904487135,0.005190833831950655,-2518.818281620039,32456,48
+per_day,baseline_vs_temperature,-3.5732268636337867,0.0003526090185704743,-220119.38722017,679,1

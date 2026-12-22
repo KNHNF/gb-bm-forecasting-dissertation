@@ -1,0 +1,13 @@
+horizon_settlement_periods,feature,family,availability_rule,evidence,status
+48,netImbalanceVolume_lag48,realised_lag,"Lag is 48 settlement periods, at least the h=48 horizon.",Lag naming rule enforced by src/05_lear_baseline.py.,PASS
+48,systemBuyPrice_lag48,realised_lag,"Lag is 48 settlement periods, at least the h=48 horizon.",Lag naming rule enforced by src/05_lear_baseline.py.,PASS
+48,systemSellPrice_lag48,realised_lag,"Lag is 48 settlement periods, at least the h=48 horizon.",Lag naming rule enforced by src/05_lear_baseline.py.,PASS
+48,approx_cost_gbp_lag48,realised_lag,"Lag is 48 settlement periods, at least the h=48 horizon.",Lag naming rule enforced by src/05_lear_baseline.py.,PASS
+48,demand_mw_lag48,realised_lag,"Lag is 48 settlement periods, at least the h=48 horizon.",Lag naming rule enforced by src/05_lear_baseline.py.,PASS
+48,wind_mw_lag48,realised_lag,"Lag is 48 settlement periods, at least the h=48 horizon.",Lag naming rule enforced by src/05_lear_baseline.py.,PASS
+48,hour,deterministic_calendar,Known before delivery day from the calendar.,Deterministic date and settlement-period derivation.,PASS
+48,half_hour,deterministic_calendar,Known before delivery day from the calendar.,Deterministic date and settlement-period derivation.,PASS
+48,day_of_week,deterministic_calendar,Known before delivery day from the calendar.,Deterministic date and settlement-period derivation.,PASS
+48,month,deterministic_calendar,Known before delivery day from the calendar.,Deterministic date and settlement-period derivation.,PASS
+48,is_weekend,deterministic_calendar,Known before delivery day from the calendar.,Deterministic date and settlement-period derivation.,PASS
+48,season,deterministic_calendar,Known before delivery day from the calendar.,Deterministic date and settlement-period derivation.,PASS

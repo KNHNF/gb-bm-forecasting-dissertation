@@ -1,0 +1,2 @@
+comparison,dm_statistic,p_value,mean_absolute_loss_difference,n_days
+availability_xgb_vs_factor_prediction,-1.8278568741605303,0.06757103485634702,-125334.44205913671,383

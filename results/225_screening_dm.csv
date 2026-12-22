@@ -1,0 +1,9 @@
+target,model,variant,reference,dm_stat,p_value,p_holm,holdout_start,eval_start,eval_end,remit_coverage_days,cutoff_rule,label
+total,ridge,best_207_209_217,best_207_209,6.646411298807523,3.003252966019254e-11,6.006505932038508e-11,2025-09-28,2022-01-01,2024-12-31,1451,headline_london_D0,screening_development_only_not_headline
+total,ridge,+REMIT,best_207_209_217,-0.11037190496634136,0.9121144335649544,0.9121144335649544,2025-09-28,2022-01-01,2024-12-31,1451,headline_london_D0,screening_development_only_not_headline
+total,hgb,best_207_209_217,best_207_209,4.622283054235152,3.7953965075386946e-06,7.590793015077389e-06,2025-09-28,2022-01-01,2024-12-31,1451,headline_london_D0,screening_development_only_not_headline
+total,hgb,+REMIT,best_207_209_217,-2.23855342908106,0.02518498730879683,0.02518498730879683,2025-09-28,2022-01-01,2024-12-31,1451,headline_london_D0,screening_development_only_not_headline
+constraints,ridge,best_207_209_217,best_207_209,6.58314946942083,4.6058568616195875e-11,9.211713723239175e-11,2025-09-28,2022-01-01,2024-12-31,1451,headline_london_D0,screening_development_only_not_headline
+constraints,ridge,+REMIT,best_207_209_217,-0.510117572556163,0.6099690948415593,0.6099690948415593,2025-09-28,2022-01-01,2024-12-31,1451,headline_london_D0,screening_development_only_not_headline
+constraints,hgb,best_207_209_217,best_207_209,4.705164999233625,2.536607154417948e-06,5.073214308835896e-06,2025-09-28,2022-01-01,2024-12-31,1451,headline_london_D0,screening_development_only_not_headline
+constraints,hgb,+REMIT,best_207_209_217,0.07003812604666372,0.9441633139336881,0.9441633139336881,2025-09-28,2022-01-01,2024-12-31,1451,headline_london_D0,screening_development_only_not_headline

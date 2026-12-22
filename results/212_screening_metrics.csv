@@ -1,0 +1,7 @@
+model,mae_gbp,rmse_gbp,n_days,cutoff_rule,label,holdout_start,eval_start,eval_end
+naive_lag14,4629461.708013085,6044364.470458442,535,headline_london_D0,screening_development_only_not_headline,2025-01-29,2023-01-22,2024-12-31
+F1_lag14,2897355.891157858,3857541.9108546907,535,headline_london_D0,screening_development_only_not_headline,2025-01-29,2023-01-22,2024-12-31
++207,2883709.719096213,3808943.0294714924,535,headline_london_D0,screening_development_only_not_headline,2025-01-29,2023-01-22,2024-12-31
++207+208,2872124.4535141126,3834088.95662986,535,headline_london_D0,screening_development_only_not_headline,2025-01-29,2023-01-22,2024-12-31
++207+208+209,2884343.271710827,3861627.15059039,535,headline_london_D0,screening_development_only_not_headline,2025-01-29,2023-01-22,2024-12-31
++207+208+209+210,2852697.6878486285,3837709.8360322607,535,headline_london_D0,screening_development_only_not_headline,2025-01-29,2023-01-22,2024-12-31

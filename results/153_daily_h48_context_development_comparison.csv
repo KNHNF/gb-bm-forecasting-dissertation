@@ -1,0 +1,2 @@
+comparison,n_days,baseline_mae_gbp,h48_context_mae_gbp,baseline_rmse_gbp,h48_context_rmse_gbp,dm_statistic,p_value,mean_absolute_loss_difference_gbp,better_by_absolute_loss,statistically_significant_at_5pct
+h48_context_vs_baseline,151,2900487.213892384,2712061.640215232,3928063.876707078,3636624.076980294,-1.919618142690281,0.05490615068171893,-188425.5736771523,h48_context,False

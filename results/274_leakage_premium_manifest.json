@@ -1,0 +1,26 @@
+{
+  "label": "Development, post-hoc descriptive",
+  "protocol_234_sha256": "12327e31b943d1b4f1b010125707c810eec25eb5da2cc3a90e55a959fc51d9c1",
+  "clean_input_sha256": "407b673d673b9f906ca6bcb212b6016209fb0a7434326f79180612740a536725",
+  "outturn_cache_sha256": "9593e3605c226e9a27cb8eb0dda5b26586b434fc353164f2a7eba856df9ddef0",
+  "development_end": "2025-09-27",
+  "scored_days": 779,
+  "first_scored": "2023-07-02",
+  "last_scored": "2025-09-27",
+  "arm_a_reproduces_234": {
+    "same_dates": true,
+    "max_abs_diff_gbp": 0.0
+  },
+  "top_decile_threshold_gbp": 12907062.325600006,
+  "bootstrap": {
+    "block": 14,
+    "reps": 10000,
+    "seed": 20261025
+  },
+  "dm": "fixed-b Diebold-Mariano, Bartlett kernel, b = 1.0, one-sided, critical value 3.77, d = |e_A| - |e_arm|",
+  "ndf_latest_median_lead_minutes": 15.0,
+  "ndf_latest_share_sp_published_after_cutoff": 0.979149345462252,
+  "ndf_empty_chunk_files": [],
+  "dgws_share_stored_rows_published_after_cutoff": 0.0011231333839534295,
+  "elexon_dm1_rows_created_after_d0_cutoff": 1162
+}

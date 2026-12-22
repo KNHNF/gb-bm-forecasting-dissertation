@@ -1,0 +1,2 @@
+source,development_period,raw_rows,delivery_days,expected_days,missing_days,minimum_rows_per_day,maximum_rows_per_day,minimum_settlement_periods_per_day,maximum_settlement_periods_per_day,timing_status,coverage_status
+Elexon INDGEN,2024-01-01 to 2024-03-31,908,91,91,0,8,10,8,10,pass,partial settlement-period coverage

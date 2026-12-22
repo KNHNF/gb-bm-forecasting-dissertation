@@ -1,0 +1,2 @@
+file,sha256,rows,source_url,retrieved_at_utc,resolution,note
+monthly_2019-2026.csv,c11d90848b539c2342e5a3d0506e0579057b7a5e737f0d1554109e5a2daac79c,93,https://wastedwind.energy/api/summary,2026-09-16T23:15:06+00:00,monthly,"Third-party site (wastedwind.energy) processing public Elexon settlement data, not an official NESO/Elexon publication. No documented licence page found. Re-verify against Elexon's own data before citing as report evidence."

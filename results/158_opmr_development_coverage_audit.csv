@@ -1,0 +1,2 @@
+source,development_period,selected_rows,expected_days,missing_days,earliest_publish_date,latest_publish_date,absent_value_columns,value_missing_counts,file_sha256,status
+NESO daily OPMR,2024-01-01 to 2024-12-31,366,366,0,2023-12-30,2024-12-29,,Negative Reserve: 1,bfa848f9714caf9294c187b1ec3780a1f5f0eb43837036e8ae3f6a3cd8a40b1b,pass core coverage and schema

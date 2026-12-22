@@ -1,0 +1,4 @@
+model,n_periods,n_spikes,average_precision,alerts,true_positives,false_positives,precision_at_two_alerts_per_day,recall_at_two_alerts_per_day
+seasonal_probability,8588,15,0.007390225587332241,360,3,357,0.008333333333333333,0.2
+calendar_only,8588,15,0.037671000903829646,360,3,357,0.008333333333333333,0.2
+calendar_plus_remit,8588,15,0.005344807300725587,360,2,358,0.005555555555555556,0.13333333333333333

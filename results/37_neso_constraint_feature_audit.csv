@@ -1,0 +1,2 @@
+raw_rows,exact_duplicate_rows_removed,rows_after_exact_dedup,repeated_local_timestamp_rows_retained,repeated_local_timestamp_pairs_retained,daily_rows,date_min,date_max
+704241,1392,702849,88,44,1317,2023-01-01,2026-09-04

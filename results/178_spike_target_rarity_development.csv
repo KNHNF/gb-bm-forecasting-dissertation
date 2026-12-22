@@ -1,0 +1,5 @@
+target,period_events,prevalence,event_days,max_events_on_one_day,development_periods,development_days
+proxy_spike_p90,583,0.009925938537498936,83,32,58735,1233
+proxy_spike_p95,149,0.002536817910955989,30,15,58735,1233
+proxy_spike_p99,18,0.0003064612241423342,4,6,58735,1233
+proxy_top_two_per_day,2460,0.04188303396611901,1232,2,58735,1233

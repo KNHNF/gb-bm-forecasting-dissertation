@@ -1,0 +1,2 @@
+n_days,baseline_mae_gbp,constraint_mae_gbp,baseline_rmse_gbp,constraint_rmse_gbp,dm_statistic,p_value,mean_absolute_loss_difference_gbp
+363,2376903.2068157713,1728951.6848524443,3145696.36579282,2430285.7981603146,-6.866753315074175,6.56794986380047e-12,-647951.5219633264

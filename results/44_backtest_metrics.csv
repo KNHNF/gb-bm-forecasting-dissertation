@@ -1,0 +1,2 @@
+model,prediction_file,start_date,end_date,out_of_sample_days,signal_information_coefficient,illustrative_gbp_per_full_position,transaction_cost_bps,rolling_volatility_days,total_pnl_gbp,sharpe_ratio,max_drawdown_gbp,total_transaction_cost_gbp,spike_days,spike_pnl_gbp,spike_hit_rate
+xgb,data/processed/predictions_xgb_h48.parquet,2024-06-30,2026-06-29,679,0.48011116023703787,2000.0,5.0,28,329456.642077116,8.62054862445312,-6707.586279357929,329.74740738619573,68,-565.3224896981595,0.4852941176470588

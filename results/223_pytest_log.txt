@@ -1,0 +1,13 @@
+============================= test session starts =============================
+platform win32 -- Python 3.11.13, pytest-9.1.1, pluggy-1.6.0 -- venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: 
+configfile: pytest.ini
+plugins: anyio-4.14.2
+collecting ... collected 3 items
+
+tests/test_h48_sp_target_asof.py::test_dst_days_have_46_and_50_periods PASSED [ 33%]
+tests/test_h48_sp_target_asof.py::test_placeholder_quarantined_and_daily_sum_reconciles PASSED [ 66%]
+tests/test_h48_sp_target_asof.py::test_late_vintage_quarantined_and_lag_rule_respects_d0 PASSED [100%]
+
+============================== 3 passed in 0.82s ==============================

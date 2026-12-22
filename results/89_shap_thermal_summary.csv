@@ -1,0 +1,15 @@
+feature,mean_abs_shap,rank
+thermal_constraint_cost_lag1d,29242.29,1
+demand_mw_lag48,27520.242,2
+hour,17149.867,3
+thermal_constraint_cost_lag7d,16259.397,4
+month,13563.449,5
+wind_mw_lag48,7790.3784,6
+approx_cost_gbp_lag48,7680.458,7
+systemBuyPrice_lag48,7502.2446,8
+day_of_week,7314.798,9
+netImbalanceVolume_lag48,4563.706,10
+season,2107.9624,11
+systemSellPrice_lag48,1669.8834,12
+is_weekend,1623.4979,13
+half_hour,141.4632,14

@@ -1,0 +1,2 @@
+n_days,date_min,date_max,mean_predicted_risk,mean_training_rows,alerts_at_50pct
+365,2025-01-29,2026-04-23,0.140379,606.3013698630137,41

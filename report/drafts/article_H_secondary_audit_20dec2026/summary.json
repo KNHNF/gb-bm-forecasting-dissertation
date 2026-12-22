@@ -1,0 +1,38 @@
+{
+  "scope": "descriptive recovery, frozen primary unchanged",
+  "n": 35,
+  "training_rows": 1510,
+  "training_q90_gbp": 14610433.6444,
+  "top_three_ridge_loss_dates": [
+    "2026-11-26",
+    "2026-10-27",
+    "2026-11-27"
+  ],
+  "high_cost_n": 18,
+  "b5_october_only_n": 11,
+  "b5_mae_gbp": 15240991.739653958,
+  "same_11_day_ridge_mae_gbp": 12660283.90749488,
+  "latest_poll": "poll_20261220T120530Z.parquet",
+  "latest_poll_sha256": "181f1a73433c0ca1daf0b24cdb9fbe2b4b7a4ae7135f1efc8071c551ccdc7cfd",
+  "max_absolute_revision_gbp": 0.07400000095367432,
+  "latest_vintage_mae_gbp": {
+    "ridge": 10844496.760877285,
+    "hgb": 9581461.199100342,
+    "B1": 14681730.899528185,
+    "B2": 15118165.575595917,
+    "B3": 13515665.764936564,
+    "B4": 13848543.064103916,
+    "B4c": 13883206.594801746,
+    "B6": 14205784.520179272
+  },
+  "input_sha256": {
+    "results\\277_protocol261_score_dissertation_look.json": "a2f77b945e0072ec998f5bfe4048d069ab0ece88d1b5da2a535bee6a259a474e",
+    "docs\\261_prospective_evaluation_protocol_v6_DRAFT.md": "975897438dc7f0aef81a73efb473b6f4852ad013b3a2fd37b5208f3562275202",
+    "report\\drafts\\scoring_inputs_14dec2026\\outcomes_35_14dec2026.csv": "4d6c40187bb8c25bb6d856162b772f33651895064231ec42efc6def292be1a0e",
+    "results\\277_protocol261_daily_dissertation_look.csv": "67840a5249e63306115018293b90424dc4fa61a5f7afa07f9a52f0b477dc3d1d",
+    "data\\processed\\clean_daily_development_features.parquet": "407b673d673b9f906ca6bcb212b6016209fb0a7434326f79180612740a536725",
+    "src\\244_write_prospective_clean_forecast.py": "df0717d21ee3ae56cdb97431b8604e9464ed9b86ee996b8fb28e80862180bccc",
+    "data\\external\\bsuos_forecast_vintages.parquet": "c6c762c38ab1f9af34c4d552e5998a4cfb91396eb8784952a7eedc7e41c46517",
+    "data\\external\\bsuos_forecast_vintages.meta.json": "782d3e6dd6717d6e651a942cc8f9d799c2e7ca3af19a12ab948b163021e5b28d"
+  }
+}

@@ -1,0 +1,4 @@
+model,raw_break_date,raw_sup_t,raw_bootstrap_p,raw_significant_0.05,deseasonalised_break_date,deseasonalised_sup_t,deseasonalised_bootstrap_p,deseasonalised_significant_0.05,seasonal_amplitude_gbp_m
+lear,2024-10-18,-5.914859634472684,0.0115,True,2026-03-09,-2.9528032125586865,0.234,False,3.3067476889604803
+xgb,2024-10-17,-5.756695110917986,0.0065,True,2026-03-16,-2.925635504958688,0.1555,False,2.429812194702726
+lstm,2024-10-12,-5.842037053344661,0.008,True,2026-03-09,-2.909973337561748,0.213,False,3.175495114144037

@@ -1,0 +1,3 @@
+model,MAE,n_days
+baseline,2376903.2068157713,363
+constraint,1728951.6848524448,363

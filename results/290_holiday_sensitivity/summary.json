@@ -1,0 +1,48 @@
+{
+  "status": "exploratory, run 21 December 2026 after outcomes; does not replace the frozen score",
+  "training_rows": 1510,
+  "days": 35,
+  "training_mean_gbp": 6675486.181297351,
+  "training_october_2026": {
+    "rows": 5,
+    "mean_gbp": 21423443.172399998
+  },
+  "issue_records_with_hash_matched_inputs": 38,
+  "issue_records_reproduced_both_models": 38,
+  "missing_model_inputs_38_dates": 0,
+  "model_inputs_per_date": 22,
+  "ridge_gbp_per_unit_holiday": -442708.001158677,
+  "ridge": {
+    "days": 35,
+    "mae_saved": 10844496.762277283,
+    "mae_consistent": 10955131.03651983,
+    "bias_saved": -9199678.779369777,
+    "bias_consistent": -9366957.27489308,
+    "ratios": {
+      "B6": {
+        "ratio_saved": 0.7633859816614822,
+        "ratio_consistent": 0.7711739552207382
+      },
+      "B4": {
+        "ratio_saved": 0.7830785311481916,
+        "ratio_consistent": 0.791067405769821
+      },
+      "B3": {
+        "ratio_saved": 0.802364970380345,
+        "ratio_consistent": 0.8105506029755297
+      }
+    },
+    "half_term_days": 9,
+    "half_term_mae_saved": 14660227.043174231,
+    "half_term_mae_consistent": 15060521.082947502,
+    "other_mae_saved": 9523667.049659109,
+    "other_mae_consistent": 9534034.48198717
+  },
+  "hgb": {
+    "days": 35,
+    "mae_saved": 9581461.200500341,
+    "mae_consistent": 9563671.430694083,
+    "bias_saved": -6219202.729318455,
+    "bias_consistent": -6224039.850366999
+  }
+}

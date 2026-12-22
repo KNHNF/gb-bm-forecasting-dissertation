@@ -1,0 +1,2 @@
+n_days,date_min,date_max,ridge_mae_gbp,hist_gradient_boosting_mae_gbp,hgb_vs_ridge_mae_change_pct,dm_stat_absolute_error,p_value,provisional_candidate
+779,2023-07-02,2025-09-27,2636000.848032878,2554731.1923678746,-3.0830663702422934,0.8941087139396166,0.3712637274211985,retain_both

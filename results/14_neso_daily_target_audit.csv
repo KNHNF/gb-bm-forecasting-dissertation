@@ -1,0 +1,2 @@
+rows,date_min,date_max,duplicate_dates,total_cost_gbp,component_total_abs_tolerance_gbp,days_with_nonstandard_period_count
+3110,2018-04-01,2026-10-06,0,16237178476.546272,1e-06,27

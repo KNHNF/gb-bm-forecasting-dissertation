@@ -1,0 +1,664 @@
+search_term,title,name,notes,resources,url
+forecast,14 Days Ahead Operational Metered Wind Forecasts,14-days-ahead-operational-metered-wind-forecasts,"The dataset contains national and windfarm-level 0-14 Day Ahead wind forecasts for all the windfarms which provide real-time operational metering (SCADA telemetry) to the NESO. The forecasts are based on evaluated Operational Capacity, which is a deterministic value based on recent actual production levels of that windfarm, captured from SCADA telemetry.",2,https://www.neso.energy/data-portal/14-days-ahead-operational-metered-wind-forecasts
+forecast,14 Days Ahead Wind Forecasts,14-days-ahead-wind-forecasts,"The dataset contains national and BMU-Level 0-14 day ahead wind forecasts for all the windfarms which are used to produce NESO's national day ahead incentive wind forecasts available [here](https://www.neso.energy/data-portal/day-ahead-wind-forecast). The forecasts are based on evaluated Operational Capacity, which is a deterministic value based on recent actual production levels of that BMU, captured from SCADA telemetry (Operational Metering).
+",2,https://www.neso.energy/data-portal/14-days-ahead-wind-forecasts
+forecast,2 Day Ahead Demand Forecast,2-day-ahead-demand-forecast,This dataset contains national electricity demand forecast for 2 days ahead as well as all historic 2 day ahead demand forecasts. The forecast assists the industry to make efficient decisions in balancing their supply and demand positions.                                                          <br/><br/>,3,https://www.neso.energy/data-portal/2-day-ahead-demand-forecast
+forecast,2-14 Days Ahead Demand Forecast,2-14-days-ahead-national-demand-forecast,"This dataset contains national electricity demand forecasts for 2-14 days ahead (medium term) as well as all historic 2-14 days ahead forecasts. These forecasts assist the industry to make efficient decisions in balancing their supply and demand positions. <br/><br/>These files are updated twice daily, at 09:20 and 14:20.",3,https://www.neso.energy/data-portal/2-14-days-ahead-national-demand-forecast
+forecast,24 Months Ahead Constraint Cost Forecast,24-months-ahead-constraint-cost-forecast,"This dataset contains the 24-month ahead constraint costs on a monthly basis for the main boundaries on the transmission system. These costs are the costs of managing constraint boundaries (for thermal, voltage or stability constraints) plus the cost of meeting the voltage requirements. These costs do not include the cost of managing inertia or the largest loss of infeed.<br>
+
+<b> **<span style=""color: rgb(176,74,42)"">NOTE:</span>**  As part of our ongoing efforts to align with data management best practices and improve consistency across datasets, the column ids in the below datafile will be updated on 9th September 2026 as follows:
+
+24 Months Ahead Constraint Cost Forecast:
+</br> Constraint Cost (£m)  →  Constraint Cost
+ </b>",1,https://www.neso.energy/data-portal/24-months-ahead-constraint-cost-forecast
+constraint,24 Months Ahead Constraint Limits,24-months-ahead-constraint-limits,"This dataset contains constraint limits in megawatts for the main boundaries on the transmission system on weekly basis for 24 months ahead. 
+
+<b> **<span style=""color: rgb(176,74,42)"">NOTE:</span>**  As part of our ongoing efforts to align with data management best practices and improve consistency across datasets, the column ids in the below datafile will be updated on 9th September 2026 as follows:
+
+24 Months ahead constraint limits:
+</br> GM+ SNOW5A  → GM_SNOW5A
+</br> SSE+GRM  → SSE_GRM
+</br> SSEN-S → SSEN_S
+</br> SSE-SP2 →  SSE_SP2
+ </b>",3,https://www.neso.energy/data-portal/24-months-ahead-constraint-limits
+forecast,7 Day Ahead Demand Forecast,7-day-ahead-national-forecast,This dataset contains national electricity demand forecast for 7 days ahead as well as all historic 7 day ahead demand forecasts. The forecast assists the industry to make efficient decisions in balancing their supply and demand positions.                                                                <br/><br/>,3,https://www.neso.energy/data-portal/7-day-ahead-national-forecast
+balancing,Aggregated Balancing Services Adjustment Data (BSAD),aggregated-bsad,"Balancing Services Adjustment Data (BSAD) is used to submit balancing actions to the Balancing & Settlement Code (BSC), which defines the rules and governance for the balancing mechanism and imbalance settlement processes of electricity in Great Britain. BSAD covers actions taken outside of the balancing mechanism. This dataset gets updated twice daily.<br/>
+<br/>
+>The BSAD methodology statement can be found here: <span style=""color:blue""> [https://www.nationalgrideso.com/document/110891/download](https://www.nationalgrideso.com/document/110891/download)</span>
+
+
+",13,https://www.neso.energy/data-portal/aggregated-bsad
+reserve,Ancillary Services Important Industry Notifications,ancillary-services-important-industry-notifications,The dataset contains the latest update on important ancillary services procurement changes. Please subscribe to get the latest update.,6,https://www.neso.energy/data-portal/ancillary-services-important-industry-notifications
+forecast,Assistance for Areas of High Electricity Distribution Costs (AAHEDC) Tariffs,aahedc-tariffs,"This dataset contains a breakdown of all the Assistance for Areas of High Electricity Distribution Costs (AAHEDC) Tariffs elements which are forecasted and set by the revenue team at National Grid ESO. These files will be updated on a bi annual  (when tariffs are published), to receive automatic updates please register and subscribe to this dataset.
+
+<b> **<span style=""color: rgb(176,74,42)"">NOTE:</span>**  As part of our ongoing efforts to align with data management best practices and improve consistency across datasets, the column ids in the below datafile will be updated on 15th October 2026 as follows:
+
+Assistance for Areas of High Electricity Distribution Costs (AAHEDC) Tariffs:
+</br> Shetland Tariff in p/kwh  →  Shetland Tariff in p per kwh
+</br>Total Scheme Tariff in p/kwh  →  Total Scheme Tariff in p per kwh
+</br> AAHEDC tariff excluding the Shetland Assistance Amount in p/kwh  →  AAHEDC tariff excluding the Shetland Assistance Amount in p per kwh
+
+ </b>",1,https://www.neso.energy/data-portal/aahedc-tariffs
+forecast,BSUoS Fixed Tariffs,bsuos-fixed-tariffs,"This dataset contains all the Balancing Services Use of System Charges (BSUoS) tariffs which are forecasted and set by the revenue team at National Grid ESO. These files will be updated on a six monthly basis (when tariffs are published), to receive automatic updates please register and subscribe to this dataset.
+
+<b> **<span style=""color: rgb(176,74,42)"">NOTE:</span>**  As part of our ongoing efforts to align with data management best practices and improve consistency across datasets, the column ids in the below datafile will be updated on 5th October 2026 as follows:
+
+Balancing Services Use of System Charges (BSUoS) Tariffs:
+</br> Fixed Tariff £/MWh  →  Fixed Tariff_GBP per MWh
+ </b>",1,https://www.neso.energy/data-portal/bsuos-fixed-tariffs
+forecast,Balancing Reserve Auction Requirement Forecast,balancing-reserve-auction-requirement-forecast,"The Balancing reserve service has been designed to secure firm positive and negative reserve on BM units at the day ahead stage. 
+
+The service is procured via a daily auction at 08:15 for delivery between 23:00 and 23:00 D+1.  
+
+For more details of the service and how to participate see this page: <u><font color=rgb(176,74,42)><a href= ""https://www.nationalgrideso.com/industry-information/balancing-services/reserve-services/balancing-reserve"">Balancing Reserve</a></font></u>
+
+
+This data set contains the daily forecast of requirements for procurement via the Daily Balancing reserve auction.
+
+
+There are two separate datasets, a medium term forecast that gives an approximate requirement without detailed wind and solar forecasts, and the detailed daily forecast that refines the medium term figure with the latest short term features.
+The required volumes for both Positive Balancing Reserve and Negative Balancing reserve are given for each half-hour service window on each service day.
+
+The data sets are overwritten daily and the previous entries archived to the history file. 
+
+>**<span style=""color: rgb(176,74,42)"">NOTE:</span>** All forecasts published on this page after 27th February are Live Demand Forecasts.",4,https://www.neso.energy/data-portal/balancing-reserve-auction-requirement-forecast
+balancing,Balancing Services Adjustment Data (BSAD) Forward Contracts,balancing-services-adjustment-data-forward-contracts,"Balancing Services Adjustment Data (BSAD) is used to submit balancing actions to the Balancing & Settlement Code (BSC), which defines the rules and governance for the balancing mechanism and imbalance settlement processes of electricity in Great Britain. BSAD covers actions taken outside of the balancing mechanism. This dataset gets updated twice daily.<br/>
+<br/>
+>The BSAD methodology statement can be found here: <span style=""color:blue""> [https://www.nationalgrideso.com/document/110891/download](https://www.nationalgrideso.com/document/110891/download)</span>",11,https://www.neso.energy/data-portal/balancing-services-adjustment-data-forward-contracts
+demand,Balancing Services Contract Enactment,balancing-services-contract-enactment,"NESO procures [balancing service contracts](https://www.nationalgrideso.com/industry-information/balancing-services) to balance demand and supply and to ensure the security and quality of electricity supply across Britain's transmission system. For some of the balancing services contracts which fall within trading timescales, (i.e. several days ahead to a couple of hours ahead) the trading team will evaluate all the possible balancing actions including trading and balancing services, and take the most cost-effective actions. If the balancing services contract provides the best solution, the contract will be enacted.  
+
+<br/>
+
+The balancing service contracts come in different shapes and forms. We are grouping some of the contract enactment here which typically has relative similar structure or price are fixed at the time of the decision. For example, it can be for constraint management in Scotland, or deliver reactive power requirement. Usually, the balancing service contract enactment doesn't have the physical exchange of power or energy, the balancing services contracts that are not enacted by trading team are not included here. Live data file is refreshed every ten minutes.  
+",7,https://www.neso.energy/data-portal/balancing-services-contract-enactment
+interconnector,BritNed - NESO's Intraday Trading Limit,brit-ned,"These are the values submitted by NESO to the interconnector capacity calculation processes which restrict the maximum GB import and export interconnector flows. The values are submitted in MW per hourly time period.
+>**<span style=""color: rgb(176,74,42)"">NOTE:</span>** Final interconnector capacity is calculated using these NESO values, values from the connected SO and the interconnector capability. Therefore, the interconnector’s final capacity value may be lower than the NESO values shown here. The final values can be found on each interconnector’s trading facilitator’s website. Values will only be published where a restriction has been applied by NESO . If there are no values, NESO has not applied a restriction.
+
+<b> **<span style=""color: rgb(176,74,42)"">NOTE:</span>**  As part of our ongoing efforts to align with data management best practices and improve consistency across datasets, the below columns id for all new BritNed data files published from 17 September 2026 onwards will use the new column IDs specified below:
+</br> Data Upload Time (GMT) → Data Upload Time GMT
+</br> Operational Period Start Date & Time (GMT) → Operational Period Start Date and Time GMT
+</br> Flow (MW) To GB → Flow in MW To GB
+</br> Flow (MW) From GB → Flow in MW From GB
+</b>",188,https://www.neso.energy/data-portal/brit-ned
+demand,Building Heat Model,building-heat-model,"Heating technology has a strong influence on a household’s energy demand profile. Conventional gas boiler profiles are not representative of how low‑carbon technologies operate, and real‑world data for these technologies remains limited. This Excel-based modelling tool addresses this gap by generating synthetic demand profiles for a range of heating technologies:
+
+- Air-source heat pumps (ASHP: air-to-water and air-to-air)
+- Ground-source heat pumps (GSHP)
+- Electric boilers
+- Gas boilers
+- Domestic hot water (DHW) via combi/on-demand and cylinder/tank systems
+
+The model simulates a building’s heat demand based on heating system type, key operating parameters, building characteristics, external weather conditions, and occupant behaviour (e.g. thermostat settings).
+
+The model operates at a one-minute timestep over a 24-hour period, simulating indoor air temperature, thermal mass temperature, and emitter (e.g. radiator) temperature based on heat transfer dynamics and system response. Outputs are aggregated to half-hourly resolution, producing space heating and DHW demand profiles suitable for further energy system modelling and analysis.
+
+The tool was developed in partnership with the Centre for Sustainable Energy (CSE) as part of the Network Innovation Allowance (NIA)-funded Consumer Building Blocks Phase 2 project.
+
+__Dataset contents__
+
+This dataset includes:
+
+- Example half-hourly demand profiles generated using the modelling tool, alongside the corresponding input assumptions and parameters
+- The macro-enabled Excel modelling tool
+- A user guide describing how to use the tool and containing a brief overview of the underlying theory
+
+_Note: The profiles are synthetic and intended to represent typical behaviour under defined assumptions rather than measured household data. The outputs are suitable for use in energy system modelling and other analysis of low-carbon heating adoption._",4,https://www.neso.energy/data-portal/building-heat-model
+forecast,Capacity Market Register,capacity-market-register,"The EMR Delivery Body (DB) has an obligation to create and maintain Capacity Market Registers (CMR) for all capacity market auctions.
+Each CMR holds a record of all applications made to the Delivery Body ahead of the relevant Capacity Auction as well as details of those who were successful in obtaining a Capacity Agreement and any enduring obligations.
+
+The Clearing Price and  Aggregate volume of Capacity Agreements Awarded for each auction is published on the Capacity Market Portal Knowledge site <u><font color=rgb(176,74,42)><a href=""https://emrdeliverybody.nationalenergyso.com/IG/s/article/Auction-Results-and-De-rating-Factors-Summary-Data-Workbook"">here</a></font></u>
+
+<b> **<span style=""color: rgb(176,74,42)"">NOTE:</span>** From 22 July 2026, all components with a capacity less than 30kW have been aggregated per Generating Technology Class per CMU with additional aggregation for Permitted on-site Generating Units. Components with a capacity of 30 kW or above continue to be reported individually.
+A new column is added to the end of the Components data file called ""Number of Components"". This reflects the number of components that have been aggregated. </b>
+
+<b> The existing ""Component History"" datafile will be renamed to ""Component History - Pre Aggregation"" on 22nd July 2026, and this file will contain the week-on-week changes at Component level prior to component aggregation on 22 July 2026.  No changes are made to this datafile after 22 July 2026. </b>
+
+<b> On 22nd July, a new datafile called ""Component History"" will be created. This datafile will be populated from 29 July 2026 onwards and this data file details the week-on-week changes at Component level following the aggregation of components less than 30kW. </b>",8,https://www.neso.energy/data-portal/capacity-market-register
+carbon,Carbon Intensity of Balancing Actions,carbon-intensity-of-balancing-actions,The carbon intensity of balancing actions measures the difference between the carbon intensity of the combined Final Physical Notice (FPN) of machines in the Balancing Mechanism (BM) and the equivalent profile with balancing actions applied.<br/>,2,https://www.neso.energy/data-portal/carbon-intensity-of-balancing-actions
+constraint,Constraint Breakdown Costs and Volume,constraint-breakdown,"The publication consists of constraint breakdown information to provide additional transparency of why as ESO we are taking actions on the system. Please note that tags applied to actions can occasionally be changed post event and in this instance the information in this dataset would be refreshed to reflect the up to date information.<br/><br/>
+
+The data is applicable to the transmission network only.",10,https://www.neso.energy/data-portal/constraint-breakdown
+constraint,Constraint Management Intertrip Service Information (CMIS),constraint-management-intertrip-service-information-cmis,"This dataset gives information on the arming and disarming of units contracted under Constraint Management Intertrip Service, CMIS (previously known as Constraint Management Pathfinder). The information is provided for each instance of arming. Time values are all given in local time in GB. <hr>
+
+<b> **<span style=""color: rgb(176,74,42)"">NOTE:</span>** 
+As services are paid at least a month in arrears in line with NESO's standard settlement processes e.g. service delivered in January will be paid towards the end of February, this data set will be updated shortly after payments for the relevant month have been made.
+
+<b> **<span style=""color: rgb(176,74,42)"">NOTE:</span>**  Where there is no update to this dataset for a given month, it is due to the service not being utilised in that month.</b>
+",5,https://www.neso.energy/data-portal/constraint-management-intertrip-service-information-cmis
+reserve,Contract Transfer of Obligation,contract-transfer-of-obligation,"The “Contract Transfer of Obligation” will be updated when ESO receives a Market Provider request to transfer a Balancing Service contract from a contracted unit to a non-contracted unit. 
+
+<b> **<span style=""color: rgb(176,74,42)"">NOTE:</span>** This file will be updated to reflect these changes only when a transfer request has been received.  </b>",1,https://www.neso.energy/data-portal/contract-transfer-of-obligation
+forecast,Country Carbon Intensity Forecast,country-carbon-intensity-forecast,This dataset contains country carbon intensity forecast for the GB electricity system.The carbon intensity of electricity is a measure of how much CO2 emissions are produced per kilowatt hour of electricity consumed.<br/><br/>,1,https://www.neso.energy/data-portal/country-carbon-intensity-forecast
+balancing,Current Balancing Services Use of System (BSUoS) Charges,current-balancing-services-use-of-system-bsuos-data,"There is a file for each run type we calculate a BSUoS charge for - Interim Initial (II), Settlement Final (SF) and Reconciliation Final (RF). These are updated daily with the actual Half Hourly BSUoS price. Total costs and volume information by settlement period is also published here.
+
+",18,https://www.neso.energy/data-portal/current-balancing-services-use-of-system-bsuos-data
+forecast,Daily & Weekly NRAPM (Negative Reserve Active Power Margin) Forecast,negative-reserve-active-power-margin-nrapm-forecast,"This dataset contains NRAPM (Negative Reserve Active Power Margin) forecast for Daily 2-14 days ahead and Weekly for 2-52 weeks ahead for both National and Scotland. The purpose of the NRAPM forecast is to indicate to the market a risk of NRAPM situation and therefore risk of Emergency Instructions. 
+<br/><br/>
+The insufficient NRAPM warning (Negative Reserve Active Power Margin) is a request to encourage more flexible parameters from generators, and inform participants of a risk of emergency instructions. A system NRAPM may be issued if there is insufficient flexibility available to ensure that generation matches demand during low demand periods.
+<br/><br/>
+
+<b> **<span style=""color: rgb(176,74,42)"">NOTE:</span>**  As part of our ongoing efforts to align with data management best practices and improve consistency across datasets, the column ids in the below datafiles will be updated on 5 August 2026 as follows:
+
+1. National Daily 2-14 days NRAPM Forecast:
+MW away from risk of System Level NRAPM (Forecast Conditions) → MW away from risk of System Level NRAPM_Forecast Conditions
+
+2. Scotland Daily 2-14 days NRAPM Forecast:
+MW away from risk of Scotland Level NRAPM (Forecast Conditions) → MW away from risk of Scotland Level NRAPM_Forecast Conditions
+
+  </b>",4,https://www.neso.energy/data-portal/negative-reserve-active-power-margin-nrapm-forecast
+generation,Daily Balancing Services Use of System (BSUoS) Cost Data,daily-balancing-costs-balancing-services-use-of-system,"The BSUoS charge recovers the cost of day-to-day operation of the transmission system. Generators and suppliers are liable for these charges, which are calculated daily as a flat tariff for all users. Historical values of these charges, on a daily basis in a annual file, are provided here. There have been 60 settlement periods missing from 01 January 2017 up to today. You can find the complete list in the Missing_Dates_Periods.xlsx file below.",11,https://www.neso.energy/data-portal/daily-balancing-costs-balancing-services-use-of-system
+forecast,Daily Balancing Services Use of System (BSUoS) Forecast,balancing-services-use-of-system-bsuos-daily-forecast,"This file contains the Electricity System Operator's (ESO) half-hourly BSUoS forecast (Balancing Services Use of System charge). The estimated BSUoS charge is calculated by taking the forecast half-hourly balancing costs divided by the forecast BSUoS volume. 
+
+<br/>
+
+**Disclaimer:** This forecast is published without prejudice and whilst every effort has been made to ensure the accuracy it is subject to several estimations and forecasts and may not bear relation to either the indicative or actual tariffs Electricity system Operator will publish at a later date.
+>**<span style=""color: rgb(176,74,42)"">NOTE:</span>**  After an industry modification, CMP361 has came into force from the 1st April 2023, this will mean that this dataset will not be updated from April 2023 onward.",5,https://www.neso.energy/data-portal/balancing-services-use-of-system-bsuos-daily-forecast
+constraint,Daily Balancing Services Use of System (BSUoS) Volume Data,daily-balancing-volume-balancing-services-use-of-system,"The BSUoS charge recovers the cost of day-to-day operation of the transmission system. Generators and suppliers are liable for these charges, which are calculated daily as a flat tariff for all users. Historical values of these charges, on a daily basis in a annual file, are provided here. There have been 60 settlement periods missing from 01 January 2017 up to today. You can find the complete list in the Missing_Dates_Periods.xlsx file below.",11,https://www.neso.energy/data-portal/daily-balancing-volume-balancing-services-use-of-system
+wind,Daily Wind Availability,daily-wind-availability,"This publication displays the Electricity System Operator’s (ESO) wind generator availability in megawatts (MW) at a daily resolution for 2-14 days ahead.                                                                                                                                                
+<br/>",1,https://www.neso.energy/data-portal/daily-wind-availability
+forecast,Daily operational planning margin requirement (OPMR),daily-opmr,"OPMR is the amount of generation exceeding the demand forecast needed to meet our reserve requirement.<br>
+When assessing and publishing generation availability information against system requirements, the ESO includes an OPMR above demand forecast for 2-13 days ahead.<br/><br/>
+
+<b> **<span style=""color: rgb(176,74,42)"">NOTE:</span>**  As part of our ongoing efforts to align with data management best practices and improve consistency across datasets, the column ids in the below datafile will be updated on 17th September 2026 as follows:
+
+1. Daily Operational Planning Margin Requirement:
+</br> Maximum I/C Import  →  Maximum IC Import
+</br> Maximum I/C Export → Maximum IC Export
+</br> Operating Reserve provided by I/Cs → Operating Reserve provided by ICs
+
+ </b>",1,https://www.neso.energy/data-portal/daily-opmr
+forecast,Day Ahead Constraint Flows and Limits,day-ahead-constraint-flows-and-limits,"A snapshot of the limits and flows at relevant boundaries at day ahead stage. These flow values are true for when the measurement was taken and will not reflect any changes in the flows following the publication of this data. The network diagrams show the constraint boundaries and arrows indicating the positive direction of power flow across each boundary.
+ <br/><br/>
+Note: To optimize processing time and file size, data is limited to the past three years plus the current year. e.g., if the current year is 2026, the data file will contain records from 2023 through 2026 inclusive. Should you require access to earlier data, such as from 2019 when storage began, please contact the OpenData team, who will provide it upon request.
+ <br/><br/>",3,https://www.neso.energy/data-portal/day-ahead-constraint-flows-and-limits
+forecast,Day Ahead Demand Forecast,1-day-ahead-demand-forecast,This dataset contains national electricity demand forecast for day ahead as well as all historic day ahead demand forecasts. The forecast assists the industry to make efficient decisions in balancing their supply and demand positions.                                                                  <br/><br/>,3,https://www.neso.energy/data-portal/1-day-ahead-demand-forecast
+forecast,Day Ahead Half Hourly Demand Forecast Performance,day-ahead-half-hourly-demand-forecast-performance,"The historic half hourly day ahead national demand forecast as published via BMRS, alongside the outturn values, adjustments for TRIAD avoidance estimates and Absolute Percentage Error (APE) for each half hour from April 2021 onwards. TRIAD avoidance estimates may be revised after publication if required. For data further back in time, please see the data submitted to OFGEM for the 1B metric here: https://www.ofgem.gov.uk/publications/decisions-eso-guidance-documents-2021-23
+",1,https://www.neso.energy/data-portal/day-ahead-half-hourly-demand-forecast-performance
+forecast,Day Ahead Wind Forecast,day-ahead-wind-forecast,The dataset contains national and BMU wind forecast over a day ahead timescale as well as all historic day ahead wind forecasts to assist the industry to make efficient decisions in balancing their supply and demand positions.,11,https://www.neso.energy/data-portal/day-ahead-wind-forecast
+demand,Day-Ahead Power Exchange prices (Nord Pool),day-ahead-power-exchange-prices-nordpool,"Day-Ahead Power Exchange prices are the wholesale electricity rates for delivery the following day, available from exchanges such as Nord Pool. These are published in £/MWh and can vary due to supply and demand.",1,https://www.neso.energy/data-portal/day-ahead-power-exchange-prices-nordpool
+forecast,Demand Data Update,daily-demand-update,"This publication is similar to ""Historic Demand Data"" dataset but updated on a daily basis with approximately ten days lag in receiving settlement data. In the dataset, embedded forecast for the upcoming next 7 days is also made available. 
+
+<b> **<span style=""color: rgb(176,74,42)"">NOTE:</span>** NESO have moved the data source to its new forecast system. </b>",2,https://www.neso.energy/data-portal/daily-demand-update
+demand,Demand Flexibility Service,demand-flexibility,"Demand Flexibility Service (DFS) allows the NESO to access additional flexibility. Email alerts are available for this dataset once subscribed, triggered by any modification to the files. 
+
+The auction results will now be published below. The <u><font color=rgb(176,74,42)><a href=""https://www.nationalgrideso.com/data-portal/demand-flexibility-service"">previous results page</a></font></u> will no longer be updated, but will be retained to share historical data. 
+
+",7,https://www.neso.energy/data-portal/demand-flexibility
+demand,Demand Flexibility Service 2022/23: Live Events,demand-flexibility-service-live-events,"**Winter 2022/23 Data** <br> <br>
+
+The Demand Flexibility Service (DFS) has been developed to allow the NESO to access additional flexibility when the national demand is at its highest – during peak winter days – which is not currently accessible to the NESO in real time. This new innovative service will allow consumers, as well as some industrial and commercial users (through suppliers/aggregators), to be incentivised for voluntarily flexing the time when they use their electricity. <br> <br>
+
+This dataset will contain updates regarding the use of the <b>live</b> service (not test events), to view data on test events please visit the following dataset: <br><br>https://www.neso.energy/data-portal/demand-flexibility-service-test-events <br><br>
+
+This dataset will contain the following files: <br><br>
+
+- <b>Utilisation Report Summary - LIVE:</b>  This file will provide a summary of the utilisation report, it will be updated at around 16:30 GMT (only on days where there was a published requirement). <br><br>
+- <b>DFS Utilisation Report - LIVE:</b> This file will provide details of accepted and rejected bids for DFS and includes a breakdown by GSP, it will be updated at around 16:30 GMT (only on days where there was a published requirement) and at around 10:00 GMT on the day the service is required<br><br>
+- <b>Service Update Industry Notifications - LIVE:</b> This file will provide notice of  <b>live</b> service updates related to the publication of requirements<br><br>
+- <b>DFS Service Requirement - LIVE:</b> This file will contain details of  <b>live</b> service requirements.",4,https://www.neso.energy/data-portal/demand-flexibility-service-live-events
+demand,Demand Flexibility Service 2022/23: Test Events,demand-flexibility-service-test-events,"**Winter 2022/23 Data** <br> <br>
+
+The Demand Flexibility Service (DFS) has been developed to allow the NESO to access additional flexibility when the national demand is at its highest – during peak winter days –  which is not currently accessible to the NESO in real time. This new innovative service will allow consumers, as well as some industrial and commercial users (through suppliers/aggregators), to be incentivised for voluntarily flexing the time when they use their electricity. <br> <br>
+
+This dataset will contain updates regarding the use of the <b>test</b> service (not live events), to view data on live events please visit the following dataset: <br><br>https://www.neso.energy/data-portal/demand-flexibility-service-live-events <br><br>
+
+This dataset will contain the following files: <br><br>
+
+- <b>Utilisation Report Summary- TEST:</b>  This file will provide a summary of the utilisation report, it will be updated at around 16:30 GMT (only on days where there was a published requirement). <br><br>
+- <b>DFS Utilisation Report- TEST:</b> This file will provide details of accepted and rejected bids for DFS and includes a breakdown by GSP, it will be updated at around 16:30 GMT (only on days where there was a published requirement) and at around 10:00 GMT on the day the service is required<br><br>
+- <b>Service Update Industry Notifications - TEST:</b> This file will provide notice of  <b>test</b> service updates related to the publication of requirements<br><br>
+- <b>DFS Service Requirement - TEST:</b> This file will contain details of  <b>test</b> service requirements.
+",4,https://www.neso.energy/data-portal/demand-flexibility-service-test-events
+demand,Demand Flexibility Service 2023/24,demand-flexibility-service,"Please visit <u><font color=rgb(176,74,42)><a href=""https://www.neso.energy/data-portal/demand-flexibility"">https://www.neso.energy/data-portal/demand-flexibility</a></font></u> for the latest auction results.
+This dataset will no longer be updated.
+
+NESO are again launching the Demand Flexibility Service (DFS) for Winter 2023/24. The service allows the NESO to access additional flexibility when the national demand is at its highest – during peak winter days – which is not currently accessible to the NESO in real time. The service will allow consumers – both domestic and I&C – to be incentivised for voluntarily flexing the time during which they use their electricity. <br>
+
+This dataset contains updates and information relating to both **live** and **test** DFS events.<br>
+
+NESO have launched the Demand Flexibility Service (DFS) for winter 2023/24. The service allows the NESO to access additional flexibility when the national demand is at its highest – during peak winter days – which is not currently accessible to the NESO in real time. The service will allow consumers – both domestic and I&C – to be incentivised for voluntarily flexing the time during which they use their electricity.<br>
+
+This dataset will contain the following files:<br>
+
+- **DFS Utilisation Report**: this file will provide details of accepted and rejected bids for both **live** and **test** events, and includes a breakdown by GSP. The NESO will endeavour to update this file within one hour of bid submission gate closure – which occurs one hour after the DFS service requirements are issued. Note: this file will only be updated on days with a corresponding DFS service requirement.<br>
+- **DFS Utilisation Report Summary**: this file will provide a summary of the demand flexibility volumes procured and delivered for both **live** and **test** events. The file will be updated after the DFS utilisation report has been updated, and/or when the relevant settlements data has been processed.<br>
+- **DFS Industry Notifications**: this file will indicate when the NESO anticipates publishing a DFS service requirement for a **live** or **test** event, and will provide additional information pertaining to issuing a DFS service requirement.<br>
+- **DFS Service Requirement**: this file will contain details of service requirements for both **live** and **test** events.”<br><br>",4,https://www.neso.energy/data-portal/demand-flexibility-service
+forecast,Demand Profile Dates,demand-profile-dates,"This dataset contains the historical and forecast profile dates used to convert our Cardinal Point forecasts into half hourly demand forecasts between the start of 2018 up to 14 Days Ahead. 
+
+The profile dates are NESO's estimate at the historic date which will most closely match the forecast date in terms of weather, embedded generation, time of year, recurring calendar activities and special events. These dates can change as we get closer to real time as our weather forecasts are updated and certainty improves.",1,https://www.neso.energy/data-portal/demand-profile-dates
+balancing,Disaggregated Balancing Services Adjustment Data (BSAD),disaggregated-bsad,"Balancing Services Adjustment Data (BSAD) is used to submit balancing actions to the Balancing & Settlement Code (BSC), which defines the rules and governance for the balancing mechanism and imbalance settlement processes of electricity in Great Britain. BSAD covers actions taken outside of the balancing mechanism. This dataset gets updated twice daily.<br/>
+<br/>
+>The BSAD methodology statement can be found here: <span style=""color:blue""> [https://www.nationalgrideso.com/document/110891/download](https://www.nationalgrideso.com/document/110891/download)
+",14,https://www.neso.energy/data-portal/disaggregated-bsad
+forecast,Dynamic Containment 4 Day Forecast,dynamic-containment-4-day-forecast,"The dataset contains forecasts of our Dynamic Containment Low and High requirements for the next 4-days. The methodology uses forecasted demand, inertia, and response volumes as well as a view of the largest losses on the system to estimate the DC requirements.
+<br/><br/>
+The actual requirements day-ahead are likely to change based on optimisation carried out closer to real-time coupled with greater visibility of inertia, demand, and loss sizes. For example, changes to interconnector flows from our forecasted position can lead to either an increase or decrease in our requirements if the change impacts the largest loss we need to secure.
+<br/><br>",2,https://www.neso.energy/data-portal/dynamic-containment-4-day-forecast
+forecast,Dynamic Moderation Requirements,dynamic-moderation-requirements,This dataset will contain our forecasted requirements for Dynamic Moderation.,1,https://www.neso.energy/data-portal/dynamic-moderation-requirements
+forecast,Dynamic Regulation Requirements,dynamic-regulation-requirements,"This dataset will contain our forecasted requirements for Dynamic Regulation. 
+",1,https://www.neso.energy/data-portal/dynamic-regulation-requirements
+availability,EAC mock auction results,eac-mock-auction-results,"Mock auction results will be available only for a temporary period.<br>
+These are a set of auction results views which present the outcome of the weekly mock EAC auction runs. Results are updated once weekly and divided into the four datasets shown.<br>
+Live EAC results will be available on a new page called “EAC auction results.<br>
+Updates from live EAC will be daily on successful conclusion of each daily auction run.<br>
+Namely: Results by Unit, Buy Orders, Sell Orders and Results Summary.<br>
+Mock Auction Results scheduled to upload on the below dates:<br>
+27 September 2023 by 15:00 BST<br>
+4 October 2023 by 15:00 BST<br>
+11 October 2023 by 15:00 BST
+<br>",8,https://www.neso.energy/data-portal/eac-mock-auction-results
+availability,EAC-BR Auction Results,eac-br-auction-results,"A set of auction result views which present the outcome of daily Balancing Reserve (BR) auction runs. The EAC-BR Auction Results are updated daily in the morning and are available in the listed resources below.
+<br>
+
+<hr><br>
+<iframe width=""100%"" height=""450px"" src=""https://app.powerbi.com/view?r=eyJrIjoiZWI3ZmY5ZTMtYzU3Zi00MTQ1LTk4ZWEtZTAxY2RkM2Q0MzRhIiwidCI6ImE2M2M5ZTllLWI0ZGItNDQyYS1hOTRmLTA4NzE4ZDc4OGU4YyJ9"" frameborder=""0"" allowFullScreen=""true""></iframe>",4,https://www.neso.energy/data-portal/eac-br-auction-results
+availability,EAC-BR Mock Auction Results,eac-br-mock-auction-results,"A set of auction results views which present the outcome of daily Enduring Auction Capability (EAC) - Balancing Reserve (BR) mock auction runs. The EAC-BR Mock Auction Results are updated daily in the morning and are available in the listed resources below.
+>**<span style=""color: rgb(176,74,42)"">NOTE:</span>** EAC-BR Mock Auction Results are scheduled to be published on this page from 14th-23rd February 2024 only.",4,https://www.neso.energy/data-portal/eac-br-mock-auction-results
+interconnector,ElecLink - NESO's Net Transfer Capacity,eleclink,"These are the values submitted by NESO  to the interconnector capacity calculation processes which restrict the maximum GB import and export interconnector flows. The values are submitted in MW per hourly time period. 
+>**<span style=""color: rgb(176,74,42)"">NOTE:</span>** Final interconnector capacity is calculated using these NESO  values, values from the connected SO and the interconnector capability. Therefore, the interconnector’s final capacity value may be lower than the NESO  values shown here. The final values can be found on each interconnector’s trading facilitator’s website. Values will only be published where a restriction has been applied by NESO . If there are no values, NESO has not applied a restriction.",2,https://www.neso.energy/data-portal/eleclink
+generation,Embedded Register,embedded-register,"A list of connected or contracted to connect embedded generation projects in Scotland. <br/>
+
+<b> **<span style=""color: rgb(176,74,42)"">NOTE:</span>** Following updates to CUSC paragraphs 6.30.3.2 and 6.35.2, the Embedded Registers will include an additional column called “Gate” from 21st November,2025 indicating whether agreements are classified as Gate 1 or Gate 2.  This column will be populated once agreements have been countersigned.  Until that point, the field will remain blank.
+Please note:
+<br/> 1) Capacity across stages and technology types is currently presented in aggregate, which may result in duplicate entries.  This will be refined as the register process evolves, with future updates aiming to split capacity by stage and technology to improve clarity and accuracy.
+<br/> 2) This approach ensures transparency while reflecting the current status of agreements under the Connections Reform process.  </b><br>
+
+NESO is aware that some data correction updates may take longer than usual while a temporary data change governance process is in place to support Connections Reform and protect queue integrity.  We continue to progress identified data corrections as swiftly as possible within this governance framework.  For any queries or feedback please contact opendata@neso.energy
+",1,https://www.neso.energy/data-portal/embedded-register
+forecast,Embedded Wind and Solar Forecasts,embedded-wind-and-solar-forecasts,"National Energy System Operator (NESO) publishes at a half-hourly resolution the embedded (refer to embedded document for definition) wind and solar forecast from within day up to 14 days ahead. This forecast gets updated on an hourly basis. <br/><br/>
+
+<b> **<span style=""color: rgb(176,74,42)"">NOTE:</span>** NESO have moved the data source to its new forecast system. </b>
+",10,https://www.neso.energy/data-portal/embedded-wind-and-solar-forecasts
+reserve,Enduring Auction Capability (EAC) auction results,eac-auction-results,"The current suite of response services (DC, DM, and DR) and reserve services (BR, QR and SR) are now being procured via the EAC platform.<br>The daily auction results will now be published below. Datetime values (for example, deliveryStart and deliveryEnd) are provided in UTC rather than local time.
+
+BR results pre September 2025 can be found here <u><font color=rgb(176,74,42)><a href=""https://www.neso.energy/data-portal/eac-br-auction-results"">EAC BR Results</a></font></u> 
+
+Response results pre November 2023 can be found here <u><font color=rgb(176,74,42)><a href=""https://www.neso.energy/data-portal/dynamic-containment-data"">Dynamic Containment Data</a></font></u> 
+
+<b> **<span style=""color: rgb(176,74,42)"">Please Note:</span>** Some datasets may contain more rows than Excel can display (Excel supports up to 1,048,576 rows). If a file does not fully open in Excel, consider using Power BI, Power Query, or a database for analysis; Notepad may be used for basic viewing only. Selecting the right tool before downloading will help ensure full access to the data. </b>
+
+<b> **<span style=""color: rgb(176,74,42)"">NOTE:</span>** Four additional daily results files have been added to this dataset and will be populated from 5 May 2026: NESO Response Reserve Daily Results Summary, NESO Response Reserve Daily Buy Orders, NESO Response Reserve Daily Results by Unit, and NESO Response Reserve Daily Sell Orders. These resources will be updated daily and will contain the results for the latest auction only, enabling data users to access the latest auction results more easily.  </b>
+<hr><br>
+<iframe title=""Power BI containing the EAC Auction Results Data"" width=""100%"" height=""450px"" src=""https://app.powerbi.com/view?r=eyJrIjoiMDdiYzQ4MzktMGMwMy00NjkwLTljYzAtMjRlM2U5ZTBiMTE2IiwidCI6ImE2M2M5ZTllLWI0ZGItNDQyYS1hOTRmLTA4NzE4ZDc4OGU4YyJ9"" frameborder=""0"" allowFullScreen=""true""></iframe>",52,https://www.neso.energy/data-portal/eac-auction-results
+demand,FES: Pathways to Net Zero Building Block Data,future-energy-scenario-fes-building-block-data,"The GB FES Building Blocks represent a top-down breakdown of the national level FES pathway results to a smaller Grid Supply Point level which was developed as part of the Energy Networks Association (ENA) Open Networks project. One of the outputs is an agreed set of common building blocks, of which the GB FES values are included here. Common building blocks ensure that the results are published to a consistent template making comparison easier as we can now directly compare like for like components between the outputs from different organisations and from different processes. 
+
+These are intended to provide additional clarity for stakeholders on alignment of FES and Regional Distribution Future Energy Scenarios (DFES's) produced by Distribution Network Operators. They are not intended to be used for the creation of regional pathways.
+
+The first RESPs are expected to be published in late 2027. However, to support the upcoming electricity distribution price control (ED3), a transitional RESP output will be consulted on in September 2025 and published in January 2026. The tRESP output will include regional conditions and priorities, identified areas of strategic need, modelled short-term and long-term pathways and consistent planning assumptions. The baseline for the tRESP pathways outputs is a new bottom-up disaggregation of FES 2025 at a very local level which is then reaggregated to Grid Supply Point (GSP) feeding area.
+
+The RESPs will develop bottom-up regional plans at distribution level that span across all energy vectors. NESO will be producing RESPs across the 11 nations and regions defined by Ofgem. These are set out in Ofgem’s RESP Framework Policy decision (April 2025). The RESP boundaries have been developed through consideration of cross-vector planning potential, sufficiency of scale, fullness of Great Britain’s coverage and, critically, being deliverable at pace. ",13,https://www.neso.energy/data-portal/future-energy-scenario-fes-building-block-data
+forecast,FES: Pathways to Net Zero – Electricity Demand Summary Data table (ED1),fes-electricity-demand-summary-data-table-ed1,"The FES: Pathways to Net Zero represent a range of different, credible ways to decarbonise our energy system as we strive towards the 2050 target. One of the FES outputs is an agreed set of data tables containing the GB FES values for electricity demand which are included in this dataset.",7,https://www.neso.energy/data-portal/fes-electricity-demand-summary-data-table-ed1
+interconnector,FES: Pathways to Net Zero – Electricity Supply Data Table (ES1),future-energy-scenario-electricity-supply-data-table-es1,"The FES: Pathways to Net Zero represent a range of different, credible ways to decarbonise our energy system as we strive towards the 2050 target.  
+
+<br/>
+
+One of the FES outputs is an agreed set of data tables containing the GB FES values for electricity Supply which are included in this dataset. <br/><br/>
+                                                                                                                                                                                                                             ",7,https://www.neso.energy/data-portal/future-energy-scenario-electricity-supply-data-table-es1
+forecast,FES: Pathways to Net Zero – European Electricity Supply Data Table (ES2),fes-european-electricity-supply-data-table-es2,"The FES: Pathways to Net Zero represent a range of different, credible ways to decarbonise our energy system as we strive towards the 2050 target. One of the FES outputs is an agreed set of data tables containing the European electricity supply values which are included in this dataset.",4,https://www.neso.energy/data-portal/fes-european-electricity-supply-data-table-es2
+forecast,FES: Pathways to Net Zero – Flexibility Data table (FLX1),fes-flexibility-data-table-data-table-flx1,"The FES: Pathways to Net Zero represent a range of different, credible ways to decarbonise our energy system as we strive towards the 2050 target. One of the FES outputs is an agreed set of data tables containing the GB FES values for the electricity system flexibility which are included in this dataset.",4,https://www.neso.energy/data-portal/fes-flexibility-data-table-data-table-flx1
+forecast,FES: Pathways to Net Zero – Natural Gas demand definitions Data table (ED4),fes-natural-gas-demand-definitions-ed4,"The FES: Pathways to Net Zero represent a range of different, credible ways to decarbonise our energy system as we strive towards the 2050 target. One of the FES outputs is an agreed set of data tables containing the GB FES values for natural gas and residential heat demand for which this file contains the definitions.",4,https://www.neso.energy/data-portal/fes-natural-gas-demand-definitions-ed4
+forecast,"FES: Pathways to Net Zero – Natural Gas, Residential and non-domestic (I&C) Heat Demand Summary Data table (ED3)",fes-natural-gas-residential-and-non-domestic-i-c-heat-demand-summary-data-table-ed3,"The FES: Pathways to Net Zero represent a range of different, credible ways to decarbonise our energy system as we strive towards the 2050 target. One of the FES outputs is an agreed set of data tables containing the GB FES values for natural gas and residential heat demand which are included in this dataset.",6,https://www.neso.energy/data-portal/fes-natural-gas-residential-and-non-domestic-i-c-heat-demand-summary-data-table-ed3
+forecast,FES: Pathways to Net Zero – Road Transport Notes Data Table (ED6),fes-road-transport-notes-data-table-ed6,"This dataset is a FES output of data tables containing the GB FES values for road transport.<br>
+The FES represent a range of different, credible ways to decarbonise our energy system as we strive towards the 2050 target.<br><br>",4,https://www.neso.energy/data-portal/fes-road-transport-notes-data-table-ed6
+forecast,FES: Pathways to Net Zero – Road Transport Summary Data table (ED5),fes-road-transport-summary-data-table-ed5,"The FES: Pathways to Net Zero represent a range of different, credible ways to decarbonise our energy system as we strive towards the 2050 target. One of the FES outputs is an agreed set of data tables containing the GB FES values for road transport which are included in this dataset.",4,https://www.neso.energy/data-portal/fes-road-transport-summary-data-table-ed5
+forecast,FES: Pathways to Net Zero – Whole System & Gas Supply - Emissions Data table (WS2),fes-whole-system-gas-supply-emissions-data-table-ws2,"The FES: Pathways to Net Zero represent a range of different, credible ways to decarbonise our energy system as we strive towards the 2050 target. One of the FES outputs is an agreed set of data tables containing the GB FES values for emissions from whole system and gas supply which are included in this dataset.",4,https://www.neso.energy/data-portal/fes-whole-system-gas-supply-emissions-data-table-ws2
+demand,FES: Pathways to Net Zero – Whole System & Gas Supply Data table (WS1),fes-whole-system-gas-supply-data-table-ws1,"The FES: Pathways to Net Zero represent a range of different, credible ways to decarbonise our energy system as we strive towards the 2050 target. One of the FES outputs is an agreed set of data tables containing the GB FES values for whole system and gas supply which are included in this dataset.",4,https://www.neso.energy/data-portal/fes-whole-system-gas-supply-data-table-ws1
+balancing,Firm Frequency Response (FFR) Post Tender Reports,firm-frequency-response-post-tender-reports,"The Firm Frequency Response (FFR) post tender reports are published following each monthly tender. They indicate which tenders were accepted and rejected and the information submitted for these tenders. Reason codes, which explain why a given tender was rejected, can be found below the table in the data files, or in the FFR market information reports.
+<br/><br/>",89,https://www.neso.energy/data-portal/firm-frequency-response-post-tender-reports
+demand,GIS Boundaries for GB DNO Licence Areas,gis-boundaries-for-gb-dno-license-areas,"This dataset contains approximate GIS (geographic information system) geospatial boundaries for each of the DNO Licence Areas in Great Britain. There are 14 licensed Distribution Network Operators (DNOs) in Britain and each is responsible for a regional distribution services area. DNO Licence Areas are sometimes referred to as GSP Groups and historically have also been known as Public Electricity Supplier (PES) regions, though the latter name is no longer widely used. 
+
+<br/>
+
+The DNO Licence Area boundaries are unusual because they are only well defined when tested. The boundaries tend to run through rural areas and change over time whenever a new connection is added close to a boundary. For example, a new connection close to an existing boundary can approach the DNO responsible for both neighbouring Licence Areas to ask for a connection, and is free to choose either depending on how much they will charge - once the new connection is made the boundary is, theoretically, re-drawn to ensure that the new connection falls into the correct Licence Area. The boundaries in this dataset were originally shared by Western Power Distribution, now National Grid Electricity Distribution (the DNO responsible for 4 of the 14 Licence Areas) and come with the disclaimer that they are probably a little outdated and not 100% accurate. That said, they are a good indication of the geography of DNO Licence Areas.
+
+<br/>
+
+DNO Licence Areas are widely used as an aggregation entity when reporting electricity network data, for example, in Elexon's publication of electricity settlement data. As such, they are also useful for regional modelling of the GB electricity transmission network, for example to aggregate distributed embedded generator energy flows onto the transmission network. A good example of this is the Regional PV_Live outturn estimates published by The University of Sheffield (https://www.solar.sheffield.ac.uk/pvlive/regional/). <br/><br/>",6,https://www.neso.energy/data-portal/gis-boundaries-for-gb-dno-license-areas
+demand,GIS Boundaries for GB Generation Charging Zones,gis-boundaries-for-gb-generation-charging-zones,"This dataset contains approximate GIS (geographic information system) geospatial boundaries for each of the TNUoS generation zones in Great Britain. There are 27 TNUoS generation zones, and each is associated with a set of generation zonal tariffs. 
+
+The total number of TNUoS generation zones may change over time. In addition, the boundaries tend to flex over time when a new substation is added close to a boundary. Once we identify an existing substation that is the closest neighbour to the new substation (the “distance” is measured by site-specific incremental MWkm), the boundary is, theoretically, re-drawn to ensure that the new substation falls into the same generation zone that contains its nearest neighbouring substation. The boundaries are indicative and come with the disclaimer that they are not 100% accurate. That said, they are a good indication of the geography of TNUoS generation zones.
+
+In the event of any inconsistencies between the shapefiles and the CUSC, the TNUoS tariff reports or the NGESO Use of System Charging Statements, then the CUSC, the TNUoS tariff reports or the NGESO Use of System Charging Statements will take precedence.
+
+For the TNUoS demand zones shapefiles, please refer to https://api.nationalgrideso.com/dataset/gis-boundaries-for-gb-dno-license-areas",2,https://www.neso.energy/data-portal/gis-boundaries-for-gb-generation-charging-zones
+demand,GIS Boundaries for GB Grid Supply Points,gis-boundaries-for-gb-grid-supply-points,"This dataset contains approximate GIS (Geographic Information System) geospatial boundaries associated with each of the Grid Supply Points (GSPs) on the GB transmission network. GSPs are points of connection between the Transmission System and a Distribution System. This includes Offshore Transmission; a GSP exists for when an offshore wind farm connects to a Distribution System.
+
+The files include the GSP ID as registered with Elexon. This enables the end user to link the regions to the GSP Period Data available on  <u><font color=rgb(176,74,42)><a href=""https://www.elexon.co.uk/data/open-settlement-data/""> Elexon’s Open Settlement Data webpage</a></font></u>.
+
+The GSP boundaries are used for regional modelling of the GB electricity transmission network, for example to aggregate distributed embedded generator energy flows onto the transmission network. This includes the <u><font color=rgb(176,74,42)><a href=""https://www.neso.energy/publications/future-energy-scenarios-fes/regionalisation-fes""> regional FES analysis</a></font></u>  and the <u><font color=rgb(176,74,42)><a href=""https://www.solar.sheffield.ac.uk/pvlive/regional/""> Regional PV_Live outturn estimates </a></font></u> published by The University of Sheffield.
+
+There are multiple versions of the GIS boundaries, with older versions maintained here for posterity. A changelog explains the major differences between recent versions.
+
+In early versions the boundaries have been derived by generating Thiessen polygons around the lowest level grid asset for which we have a topological lookup back to GSP. In some cases, this means Thiessen polygons have been generated around Distribution Network Operator (DNO) assets (e.g. Bulk Supply Points, Primary Substations etc) and these Thiessen polygons have been aggregated up to GSP level using topological lookups provided by the DNOs, in other cases no DNO asset GIS data was available in time for the dataset release and the GSP boundary is a single Thiessen polygon. Over the years we have improved the resolution of the boundaries as more data has become available. In places we have incorporated the GSP boundaries produced by the DNOs (who follow similar processes to generate these) now that the DNOs are producing and publishing these themselves.
+
+The GSP boundaries have been clipped to the DNO Licence Area boundaries, except where GIS data from DNOs provided evidence of a DNO serving demand in a neighbouring DNO Licence Area through an Inter-GSP-Group Connection point with the neighbouring DNO. Some GSPs have been grouped together because it was either not possible to discern which geographical regions they each serve or the area is geographic region is served by a GSP connecting to the onshore Transmission System and a GSP connecting to an offshore wind farm (Offshore Transmission).
+
+The 20181031 version of the dataset includes a lookup between GSPs and so-called Gnodes and Direct Connects. Gnodes are an entity used by teams within NESO for the purposes of modelling and monitoring the transmission network. In most cases there is a “ONE : ONE” relationship between “GSP : Gnode”, but occasionally a Gnode can represent several GSPs (“ONE Gnode : MANY GSPs”) and in some cases a Gnode represents an asset on the distribution network. In general, the relationship between GSPs and Gnodes is “MANY : MANY”. A Direct Connect represents demand connected directly to the transmission network. They are included in this dataset because they may theoretically host embedded generation and/or may form part of a MANY : MANY relationship with a Gnode.",10,https://www.neso.energy/data-portal/gis-boundaries-for-gb-grid-supply-points
+wind,Great Britain System Inertia Bid and Offer Costs,gb-system-inertia-bid-and-offer-costs,"This dataset provides indicative values for the average daily price (in £ per GVAs) for BM accepted offers tagged as being for System Inertia. It also includes the cost of bid actions required to offer on inertia. There are three variations of costs included in this dataset. Method A: The cost of the inertia based on the average bid price, Method B: The cost of inertia assuming the units replace energy taken off at the average wind bid price, Method C: The cost of inertia assuming the units replace energy taken off at the highest bid price. These prices represent all bid prices in each category and not necessarily the accepted bid price.",1,https://www.neso.energy/data-portal/gb-system-inertia-bid-and-offer-costs
+forecast,Historic Demand Data,historic-demand-data,"This section contains historic electricity demand, interconnector, hydro storage pumping, Non-BM Short Term Operating Reserve (STOR), wind and solar outturn data.
+
+This dataset is populated 21 days in arrears.  It also undergoes retrospective corrections to Solar Capacity and Outturn, once new data becomes available.  These corrections may occur several months after the first publication.  Retrospective edits to Demand may occur, which make adjustments for Balancing Services undertaken by NESO.
+
+<b> **<span style=""color: rgb(176,74,42)"">NOTE:</span>** NESO is aware of some data quality issues with this dataset and are working to resolve them as soon as possible. </b>",27,https://www.neso.energy/data-portal/historic-demand-data
+solar,Historic generation mix and carbon intensity,historic-generation-mix,"The carbon intensity of electricity measures how much carbon dioxide emissions are produced per kilowatt hour.<br>
+This dataset contains data from 1 January 2009. It has seasonal decomposition applied to correct missing or irregular data points. The data is subject to change due to a data cleansing process taking place to provide the most accurate figures.<br>
+Batteries (NET discharge) are currently included in the OTHER category.  Transmission-connected solar farms are currently included in the OTHER category.  Pumped Storage units (NET) are represented in the STORAGE category.  All Net-Negative values are curtailed at zero. <br>
+Updates will be released later in 2026, to highlight BESS (Battery Energy Storage System) and Transmission Solar values.",1,https://www.neso.energy/data-portal/historic-generation-mix
+interconnector,IFA - NESO's Intraday Transfer Limit,ifa,"These are the values submitted by NESO to the interconnector capacity calculation processes which restrict the maximum GB import and export interconnector flows. The values are submitted in MW per hourly time period.
+>**<span style=""color: rgb(176,74,42)"">NOTE:</span>** Final interconnector capacity is calculated using these NESO values, values from the connected SO and the interconnector capability. Therefore, the interconnector’s final capacity value may be lower than the NESO values shown here. The final values can be found on each interconnector’s trading facilitator’s website. Values will only be published where a restriction has been applied by NESO. If there are no values, NESO has not applied a restriction.
+",2,https://www.neso.energy/data-portal/ifa
+interconnector,IFA2 - NESO's Intraday Transfer Limit,ifa2,"These are the values submitted by NESO to the interconnector capacity calculation processes which restrict the maximum GB import and export interconnector flows. The values are submitted in MW per hourly time period.
+>**<span style=""color: rgb(176,74,42)"">NOTE:</span>** Final interconnector capacity is calculated using these NESO  values, values from the connected SO and the interconnector capability. Therefore, the interconnector’s final capacity value may be lower than the NESO values shown here. The final values can be found on each interconnector’s trading facilitator’s website. Values will only be published where a restriction has been applied by NESO . If there are no values, NESO has not applied a restriction.
+
+",2,https://www.neso.energy/data-portal/ifa2
+constraint,Index Linked Contracted Energy Volume,index-linked-contract-volume,"Index Linked Contract can be used by National Grid ESO to meet the [voltage requirement](https://www.nationalgrideso.com/transmission-constraint-management?market-information ""voltage""). The contract is normally enacted in the morning ahead of the power exchange auction. The generator will get paid based on the agreed strike price. The generator will also be compensated if the generation spread is negative, if positive, the positive spread will be deducted from the strike price. As the generation spread is calculated based on the outturn market indices, so the name of index linked contract. ",5,https://www.neso.energy/data-portal/index-linked-contract-volume
+constraint,Interconnector Register,interconnector-register,"A list of interconnector projects that hold connection contracts with NESO. These include active interconnectors and future interconnector projects.                                                                                                                                                        
+
+**Note**: The Mega Watt (MW) Total MW Import figures represent firm Transmission Entry Capacity (TEC).  Moyle holds a total of 500MW TEC which is subject to operational restrictions
+
+<br/>
+
+**CUSC Definitions**
+
+Connection and Use of System Code (CUSC) Definition paragraph 9.4 *EXPORT OF POWER FROM THE INTERCONNECTOR CONNECTION SITE*
+* MW Import: Subject to the other provisions of the CUSC, the relevant Bilateral Connection Agreement and the Grid Code and any Operating Agreement, The Company shall accept into the National Electricity Transmission System at the connection site of an Interconnector power up to the Transmission Entry Capacity and (if any) Short-Term Transmission Entry Capacity (STTEC) and\or Limited Duration Transmission Entry Capacity (LDTEC) and\or any Temporary Received TEC less any Temporary Donated TEC for the relevant Period as specified in Appendix C to the relevant Bilateral Connection Agreement except to the extent (if any) that The Company is prevented from doing so by transmission constraints which could not be avoided by the exercise of Good Industry Practice.
+
+CUSC Definition paragraph *9.5 IMPORT OF POWER TO THE INTERCONNECTOR CONNECTION SITE*
+* MW Export: Subject to the other provisions of the CUSC, the relevant Bilateral Connection Agreement, the Grid Code and any Operating Agreement, The Company shall transport a supply of power to a Connection Site of an Interconnector through the National Electricity Transmission System up to the amount specified in the Bilateral Connection Agreement except to the extent (if any) that The Company is prevented from doing so by transmission constraints which could not be avoided by the exercise of Good Industry Practice by The Company. <br/><br/>
+
+<b> **<span style=""color: rgb(176,74,42)"">NOTE:</span>** Following updates to CUSC paragraphs 6.30.3.2 and 6.35.2, the Interconnector Registers will include an additional column called “Gate” from 21st November,2025 indicating whether agreements are classified as Gate 1 or Gate 2.  This column will be populated once agreements have been countersigned.  Until that point, the field will remain blank.
+Please note:
+<br/> 1) Capacity across stages and technology types is currently presented in aggregate, which may result in duplicate entries.  This will be refined as the register process evolves, with future updates aiming to split capacity by stage and technology to improve clarity and accuracy.
+<br/> 2) This approach ensures transparency while reflecting the current status of agreements under the Connections Reform process.  </b><br>
+
+NESO is aware that some data correction updates may take longer than usual while a temporary data change governance process is in place to support Connections Reform and protect queue integrity.  We continue to progress identified data corrections as swiftly as possible within this governance framework.  For any queries or feedback please contact opendata@neso.energy",1,https://www.neso.energy/data-portal/interconnector-register
+constraint,Interconnector Requirement and Auction Summary Data,interconnector-requirement-and-auction-summary-data,"<b> **<span style=""color: rgb(176,74,42)"">NOTE:</span>**  Interconnector trading restriction for NESO - please download the full <a href=""https://api.neso.energy/dataset/fdcb1853-4279-4fc9-acb2-d603965eab12/resource/74b56acb-e1ea-4c40-9f8a-2f4226630b2a/download/neso-trade-restriction-market-notice-14may26.pdf"">market notice</a> </b>
+
+National Energy System Operator (NESO) trades on interconnectors to adjust the flow of electricity into or out of Great Britain to help manage system issues such as thermal, voltage or stability constraints or to manage energy requirements such as upwards and downwards margin. Trades can take place on IFA1, BritNed, NEMO, IFA2, ElecLink and Viking Link interconnectors.
+
+<br/>
+
+We invite qualified counterparties into NESO Interconnector (IC) auctions which run ad hoc across the day. The counterparties, who hold respective interconnector capacity or be able to secure the capacity later on, can bid in the auction based on the requirement.  Requirements are not firm and are subject to change depending on prevailing system conditions. When the auction has been concluded, the information for a given requirement (lot) will be updated to include the volumes secured on each interconnector, the best price, the volume-weighted average price (VWA), and the clearing price. The requirement may not be completely filled.
+
+<br/> 
+
+To participate in this market, a counterparty is required to have a Grid Trade Master Agreement (GTMA) in place with NESO and to have access to capacity on channel interconnectors, along with being registered with the BSC party.
+
+<br/>
+The OTF material which contains current and achieved Interconnector trading topics can be accessed here  <u><font color=#b04a2a><a href=""https://www.neso.energy/what-we-do/systems-operations/operational-transparency-forum"">Operational Transparency Forum</a></font></u> 
+
+<br/>
+Documentation relating to interconnector trading, including the procurement framework and supporting materials: <u><font color=#b04a2a><a href=""https://www.nationalgrideso.com/industry-information/connections/reports-and-registers"">Interconnector Trading Procurement Framework</a></font></u>
+
+
+
+",2,https://www.neso.energy/data-portal/interconnector-requirement-and-auction-summary-data
+forecast,Levelised cost of green hydrogen,levelised-cost-of-green-hydrogen,"The levelised cost of hydrogen (LCOH) will be a key factor in the extent to which green hydrogen can be cost-effectively deployed for heat and industrial decarbonisation. This Power BI dashboard and associated dataset provide a means by which the levelised cost of green hydrogen can be determined and analysed across a range of possible operating scenarios and capital cost curves over time. 
+
+<iframe title=""Power BI dashboard containing Levelised cost of green hydrogen data"" width=""100%"" height=""450px"" src=""https://app.powerbi.com/view?r=eyJrIjoiZGFiYjUxMGEtMGE0My00NzA4LTljMTEtMDVmN2RmYzg5ZDkzIiwidCI6ImE2M2M5ZTllLWI0ZGItNDQyYS1hOTRmLTA4NzE4ZDc4OGU4YyJ9"" frameborder=""0"" allowFullScreen=""true""></iframe>
+
+We have carried out analysis of recent sources on hydrogen electrolyser capex and developed a range of benchmarks of potential electrolyser costs out to 2050. These feed the modelling of the levelised cost under a range of assumptions for the electolyser capacity factor, electricity price, and financing cost. The levelised cost of green hydrogen is also compared with modelled costs for blue hydrogen production assuming autothermal reforming with carbon capture and storage technology. 
+
+The levelised cost of hydrogen is calculated by dividing the sum of the net present value (NPV) of total costs of building and operating a hydrogen producing plant, by the sum of the net present value of expected hydrogen production over the lifetime of a project. The levelised cost calculation broadly follows the methodology detailed in _Electricity generation costs 2023, Department for Energy Security and Net Zero_. 
+
+The higher heating value (HHV) is used to express the hydrogen equivalent in terms of kW, kWh, MW and MWh. For example, capital costs for electrolysers are presented in both £/kWe (i.e., input electricity) and £/kW H2 HHV (i.e., hydrogen output yield). The levelised costs are presented in both £/MWh and £/kg of hydrogen produced, where 1 MWh H2 HHV = 25.4 kg H2. 
+
+The dataset contains the following files: 
+
+__Capex and opex input assumptions for PEM and Alkaline electrolyser systems__: This data is based on analysis conducted by the Strategic Futures team. The benchmark capex figures are presented for 3 scenarios for proton-exchange membrane (PEM) and Alkaline electrolysis and are derived from a combination of NESO's own analysis, and aggregation of available public and third party data (see list of sources below). 
+
+Sources:
+
+- Bloomberg NEF
+- Aurora Energy Research
+- IEA (2025), _Global Hydrogen Review 2025_, International Energy Agency
+- Danish Energy Agency (2024), _Renewable Fuels - Technology Data_, Danish Energy Agency
+- TNO (2024), _Evaluation of the levelised cost of hydrogen based on proposed electrolyser projects in the Netherlands_, TNO Public
+- European Hydrogen Observatory
+
+__Levelised cost of green hydrogen modelling, 2025 to 2050__: This data represents the cost of producing green hydrogen under varying assumptions. It takes as input the capex and opex assumptions contained in the data file described above.
+
+__Levelised cost of blue hydrogen modelling, 2025 to 2050__: This data represents calculations of the levelised cost of blue hydrogen production assuming autothermal reforming plus carbon capture and storage technology.
+
+Please refer to the individual data file descriptions for more information.
+
+Note: This dataset is not currently used in any other NESO publications.",3,https://www.neso.energy/data-portal/levelised-cost-of-green-hydrogen
+generation,Local Authority Level Spatial Heat Model Outputs (FES),local-authority-level-spatial-heat-model-outputs-fes,"This dataset represents the regional results from the Spatial Heat model used as part of the Future Energy Scenarios. 
+
+The 2021 data was generated to support a thought piece to explore the findings from our new spatial heat model in more depth. The data varies from the data published alongside our FES 2021 analysis due to our analysis and modelling being updated. This includes an enhanced representation of how technology stock varies on a regional basis. This was in readiness for our FES 2022 analysis.<br>
+The data includes the number of buildings per Local Authority on each heating technology, for each scenario between 2020 and 2035, in five year increments as well as the proportion of buildings in each LA on each technology. 
+
+The 2022 data is an output from our FES 2022 analysis and includes data for each scenario between 2020 and 2050. ",20,https://www.neso.energy/data-portal/local-authority-level-spatial-heat-model-outputs-fes
+forecast,Long Term (2-52 weeks ahead) National Demand Forecast,long-term-2-52-weeks-ahead-national-demand-forecast,This dataset contains incremental updates for 2-52 weeks ahead demand forecast. The forecast assist the industry to make efficient decisions in balancing their supply and demand positions.,1,https://www.neso.energy/data-portal/long-term-2-52-weeks-ahead-national-demand-forecast
+forecast,"Long-Term Forecasts for DC, DM and DR Requirements",long-term-forecasts-for-dc-dm-dr-requirements,"The dataset contains forecasts of our Dynamic Containment/Dynamic Moderation/Dynamic Regulation's Low and High requirements for the next 12 months. The methodology uses forecasted demand, inertia, and response volumes as well as a view of the largest losses on the system to estimate the DC requirements.
+
+The actual requirements day-ahead are likely to change based on optimisation carried out closer to real-time coupled with greater visibility of inertia, demand, and loss sizes.
+",1,https://www.neso.energy/data-portal/long-term-forecasts-for-dc-dm-dr-requirements
+forecast,Monthly Balancing Services Use of System (BSUoS) Forecast Data,bsuos-monthly-forecast,"The Balancing Services Use of System (BSUoS) costs are reported on a monthly basis with a forecast for the next month and a rolling 24 month period. Here you can find the data for the 24 month ahead forecast. <br/><br/>
+
+**Disclaimer**: This forecast is published without prejudice and whilst every effort has been made to ensure the accuracy based on the assumptions and models used, it is subject to several estimations and forecasts and may not bear relation to either the indicative or actual tariffs Electricity system Operator will publish at a later date.
+<br/>",144,https://www.neso.energy/data-portal/bsuos-monthly-forecast
+forecast,Monthly operational metered wind output,monthly-operational-metered-wind-output,"Metered wind output in MW for Scotland, England, and Wales.<br>
+Output is provided per date per settlement period. Please note that this data is from operational metering and is therefore expected to be different to the data published as part of the wind forecasting metrics, as that data uses settlement metering which will be subject to reconciliation.<br><br>",9,https://www.neso.energy/data-portal/monthly-operational-metered-wind-output
+forecast,National Carbon Intensity Forecast,national-carbon-intensity-forecast,"This dataset contains national carbon intensity forecast for the GB electricity system. The carbon intensity of electricity is a measure of how much CO2 emissions are produced per kilowatt hour of electricity consumed. <br/><br/>
+",2,https://www.neso.energy/data-portal/national-carbon-intensity-forecast
+demand,National Demand Balancing Mechanism Units,national-demand-balancing-mechanism-units,"This dataset contains a preliminary list of Balancing Mechanism units that make up National Demand.
+
+This is related to the Historic Demand Data published <u><font color=rgb(176,74,42)><a href=""https://www.neso.energy/data-portal/historic-demand-data""> here</a></font></u>",1,https://www.neso.energy/data-portal/national-demand-balancing-mechanism-units
+interconnector,NemoLink - NESO's Net Transfer Capacity,nemolink,"These are the values submitted by NESO to the interconnector capacity calculation processes which restrict the maximum GB import and export interconnector flows. The values are submitted in MW per hourly time period.
+>**<span style=""color: rgb(176,74,42)"">NOTE:</span>** Final interconnector capacity is calculated using these NESO  values, values from the connected SO and the interconnector capability. Therefore, the interconnector’s final capacity value may be lower than the NESO values shown here. The final values can be found on each interconnector’s trading facilitator’s website. Values will only be published where a restriction has been applied by NESO. If there are no values, NESO has not applied a restriction.",4,https://www.neso.energy/data-portal/nemolink
+availability,Non-BM Ancillary Service Dispatch Platform (ASDP) Window Prices,non-bm-ancillary-service-dispatch-platform-asdp-window-prices,"This dataset contains Non-BM Window Price change on ASDP sent by Service Provider and published on National Energy Data portal website.
+
+<b> **<span style=""color: rgb(176,74,42)"">NOTE:</span>**  </b> The NBM services that used to be published on this page have now migrated to the OBP system and information can be found on the following pages: 
+</br> <u><font color=rgb(176,74,42)><a href=""https://www.neso.energy/data-portal/obp-non-bm-reserve-instructions"">Non-BM Instructions</a></font></u>
+</br> <u><font color=rgb(176,74,42)><a href=""https://www.neso.energy/data-portal/obp-non-bm-physical-notifications"">Non-BM Physical Notifications</a></font></u>
+</br> <u><font color=rgb(176,74,42)><a href=""https://www.neso.energy/data-portal/obp-reserve-availability-utilisation-price"">Reserve Availability and Utilisation Price</a></font></u>",2,https://www.neso.energy/data-portal/non-bm-ancillary-service-dispatch-platform-asdp-window-prices
+constraint,Non-BM ancillary service dispatch platform (ASDP) instructions,non-bm-ancillary-service-dispatch-platform-asdp-instructions,"The NG ESO publishes non-BM instruction data from our ASDP system once instructions have been confirmed by Service Providers.<br>
+This information is then continuously published throughout the day on this platform.<br> 
+A new monthly file is only created when a new set of instructions are dispatched for non-BM Fast Reserve (FR), Short Term Operating Reserve (STOR), and Regional Development Programme (RDP) MegaWatt (MW) Dispatch services.<br><br>
+<b> **<span style=""color: rgb(176,74,42)"">NOTE:</span>**  </b> The NBM services that used to be published on this page have now migrated to the OBP system and information can be found on the following pages: 
+</br> <u><font color=rgb(176,74,42)><a href=""https://www.neso.energy/data-portal/obp-non-bm-reserve-instructions"">Non-BM Instructions</a></font></u>
+</br> <u><font color=rgb(176,74,42)><a href=""https://www.neso.energy/data-portal/obp-non-bm-physical-notifications"">Non-BM Physical Notifications</a></font></u>
+</br> <u><font color=rgb(176,74,42)><a href=""https://www.neso.energy/data-portal/obp-reserve-availability-utilisation-price"">Reserve Availability and Utilisation Price</a></font></u>",70,https://www.neso.energy/data-portal/non-bm-ancillary-service-dispatch-platform-asdp-instructions
+interconnector,North Sea Link - NESO's Net Transfer Capacity,nsl,"These are the values submitted by NESO to the interconnector capacity calculation processes which restrict the maximum GB import and export interconnector flows. The values are submitted in MW per hourly time period.
+>**<span style=""color: rgb(176,74,42)"">NOTE:</span>** Final interconnector capacity is calculated using these NESO values, values from the connected SO and the interconnector capability. Therefore, the interconnector’s final capacity value may be lower than the NESO values shown here. The final values can be found on each interconnector’s trading facilitator’s website. Values will only be published where a restriction has been applied by NESO. If there are no values, NESO has not applied a restriction.",2,https://www.neso.energy/data-portal/nsl
+generation,Obligatory Reactive Power Service (ORPS),obligatory-reactive-power-service-orps-utilisation,"The obligatory reactive power service (ORPS) is the provision of varying reactive power output. At any given output generators may be requested to produce or absorb reactive power to help manage system voltages close to its point of connection. All generators covered by the requirements of the Grid Code are required to have the capability to provide reactive power. Provided here is data on utilisation (in MVARh) of this service per balancing mechanism unit and per month.
+<br/><br/>
+
+>**<span style=""color: rgb(176,74,42)"">NOTE:</span>** We are pleased to inform you that a new version of the Reactive Utilisation Data will be released soon. Moving forward, this file will have a fixed number of columns, with the number of rows increasing with each update. This will enhance the look and feel of the data, aimed at providing an improved customer experience in terms of both data consumption and storage.",7,https://www.neso.energy/data-portal/obligatory-reactive-power-service-orps-utilisation
+availability,Open Balancing Platform (OBP) - Non-BM Instructions,obp-non-bm-reserve-instructions,"NESO publishes non-BM instructions data from Open Balancing Platform (OBP) system. This information is continuously published throughout the day on this platform. As of today, this page hosts Non-BM Quick Reserve, Non-BM Slow Reserve Service and Non-BM MW Dispatch Service Instructions data. 
+
+Additional transparency data for Non-BM Reserve services mastered by OBP can be found in <u><font color=rgb(176,74,42)><a href=""https://www.neso.energy/data-portal/obp-non-bm-physical-notifications"">Non-BM Physical Notifications</a></font></u> and <u><font color=rgb(176,74,42)><a href=""https://www.neso.energy/data-portal/obp-reserve-availability-utilisation-price"">Non-BM Reserve Availability and Utilisation price</a></font></u>.
+
+As part of system migration, OBP will incrementally master more non-BM services, and less will be mastered by ASDP. As services are migrated, more non-BM data will be populated on this OBP page, and less on the <u><font color=rgb(176,74,42)><a href=""https://www.neso.energy/data-portal/non-bm-ancillary-service-dispatch-platform-asdp-instructions"">ASDP page</a></font></u>.
+
+<b> **<span style=""color: rgb(176,74,42)"">NOTE:</span>** From March 16th onwards, the title of the dataset ""Open Balancing Platform (OBP) - Non-BM Reserve Instructions"" will be changed to ""Open Balancing Platform (OBP) - Non-BM Instructions"".
+This dataset currently contains Non-BM Quick Reserve Service Instructions data. Non-BM Slow Reserve Service and Non-BM MW Dispatch Service Instructions data will be added here when the service goes live in OBP/migrates from ASDP.    </b>",1,https://www.neso.energy/data-portal/obp-non-bm-reserve-instructions
+availability,Open Balancing Platform (OBP) - Non-BM Physical Notifications (PN),obp-non-bm-physical-notifications,"NESO publishes Non-BM Physical Notifications (PN) data declared by Service Providers to Open Balancing Platform (OBP) system. This information is continuously published throughout the day on this platform. 
+
+Additional transparency data for Non-BM Reserve services mastered by OBP can be found in <u><font color=rgb(176,74,42)><a href=""https://www.neso.energy/data-portal/obp-non-bm-reserve-instructions"">Non-BM Instructions</a></font></u> and <u><font color=rgb(176,74,42)><a href=""https://www.neso.energy/data-portal/obp-reserve-availability-utilisation-price"">Non-BM Reserve Availability and Utilisation price</a></font></u>.
+",1,https://www.neso.energy/data-portal/obp-non-bm-physical-notifications
+availability,Open Balancing Platform (OBP) - Non-BM Reserve Availability MW and Utilisation Price,obp-reserve-availability-utilisation-price,"NESO publishes non-BM Reserve Availability MW and Utilisation Price data declared by Service Providers to Open Balancing Platform (OBP) system. This information is continuously published throughout the day on this platform. As of today, this page hosts Availability MW and Utilisation Price datasets for Non-BM Quick Reserve and Non-BM Slow Reserve services.
+
+Additional transparency data for Non-BM Reserve services mastered by OBP can be found in <u><font color=rgb(176,74,42)><a href=""https://www.neso.energy/data-portal/obp-non-bm-reserve-instructions"">Non-BM Instructions</a></font></u> and <u><font color=rgb(176,74,42)><a href=""https://www.neso.energy/data-portal/obp-non-bm-physical-notifications"">Non-BM Physical Notifications</a></font></u>.
+",1,https://www.neso.energy/data-portal/obp-reserve-availability-utilisation-price
+forecast,Operational Transparency Forum - Network congestion data,operational-transparency-forum-network-congestion-data,"This dataset presents weekly constraint limits (MW) for major transmission boundaries, spanning a rolling six-month window forward and backward as presented in OTF.",1,https://www.neso.energy/data-portal/operational-transparency-forum-network-congestion-data
+forecast,Optional Downward Flexibility Management (ODFM) Market Information,optional-downward-flexibility-management-odfm-market-information,"In our role as Electricity System Operator (ESO), we balance generation and demand in real time. When demand is low, there may be a requirement for additional flexibility to balance generation and demand, as well as to achieve sufficient negative reserve and high frequency response. <br><br>
+During 2020-22, there was a risk that restrictions associated with COVID-19 could present lower demand periods for longer durations than we had seen in the past. <br><br>
+To help manage these changing system conditions we implemented an Optional Downward Flexibility Management (ODFM) Service across the summer periods in 2020 and 2021. The service is no longer live. <br><br>
+Optional Downward Flexibility Management (ODFM) is a service which allows the ESO to access downward flexibility that is not currently accessible in real time and expand our ability to control output from providers we cannot currently access through the Balancing Mechanism and the Platform for Ancillary Services.<br><br>
+",13,https://www.neso.energy/data-portal/optional-downward-flexibility-management-odfm-market-information
+availability,Phase 2: FFR Auction Results Summary,phase-2-ffr-auction-results-summary,"As part of our work on developing our balancing services we ran a weekly trial auction for Firm Frequency Response. The weekly auction trial results and order hash data are available here.
+<br/><br/><b>Note:</b> The 2 year trial of the procurement platform ended with the last LFS and DLH auctions being run on the 26th November 2021. After this date we have ceased procuring LFS and DLH services.      ",20,https://www.neso.energy/data-portal/phase-2-ffr-auction-results-summary
+forecast,Quick Reserve Auction Requirement Forecast,quick-reserve-auction-requirement-forecast,"Quick Reserve, separated into Negative Quick Reserve (NQR) and Positive Quick Reserve (PQR), is aimed primarily for reacting to pre-fault disturbances to restore the energy imbalance quickly and return the frequency close to 50.0 Hz. 
+
+The service is procured via a daily auction at 14:00  for delivery between 23:00 and 23:00 D+1.
+
+For more details of the service and how to participate see this page: <u><font color=rgb(176,74,42)><a href=""https://www.nationalgrideso.com/industry-information/balancing-services/reserve-services/quick-reserve"">Quick Reserve</a></font></u>
+
+This data set contains the daily forecast of requirements for procurement via the Daily Quick Reserve auction.
+
+The data set is updated monthly.",1,https://www.neso.energy/data-portal/quick-reserve-auction-requirement-forecast
+forecast,Regional Carbon Intensity Forecast,regional-carbon-intensity-forecast,This dataset contains regional carbon intensity forecast for the GB electricity system.The carbon intensity of electricity is a measure of how much CO2 emissions are produced per kilowatt hour of electricity consumed.<br/><br/>,2,https://www.neso.energy/data-portal/regional-carbon-intensity-forecast
+forecast,Regional breakdown of FES data (Electricity),regional-breakdown-of-fes-data-electricity,"Long term electricity forecasts per region covering demand, demand side response and distributed generation based on our Future Energy Scenarios. Regions presented are Grid Supply Points (GSPs) and large sites connected directly to the transmission system.
+
+<b> **<span style=""color: rgb(176,74,42)"">NOTE:</span>** Our Regional Energy Strategic Planning teams are developing tailored, local pathways that show how the energy system may evolve within an area. An initial view of these pathways will be available later in 2025. </b>",27,https://www.neso.energy/data-portal/regional-breakdown-of-fes-data-electricity
+demand,Resource Adequacy in the 2030s,resource-adequacy-in-2030s,"This dataset contains all the input and output data for the Resource Adequacy in 2030s study. <br>
+
+
+<iframe width=""1280px"" height=""720px"" src=""https://app.powerbi.com/view?r=eyJrIjoiODhmNDQ3YWMtMmI2MC00Yjk1LWFjZmItNmI1NWViM2M1MjgwIiwidCI6ImE2M2M5ZTllLWI0ZGItNDQyYS1hOTRmLTA4NzE4ZDc4OGU4YyJ9"" frameborder=""0"" allowFullScreen=""true""></iframe>",3,https://www.neso.energy/data-portal/resource-adequacy-in-2030s
+demand,School Holiday Percentages,school-holiday-percentages,"This resource contains the population weighted percentage of Public schools on holiday across GB and for each Local Authority as well as the population multipliers given to each Local Authority. This dataset currently does not include private schools as they manage their holidays separately from the Local Authorities.
+
+The start date for each year is the first date for which any GB local authority is on its summer holiday for the first year and the end date is the final date for which any GB local authority is on its holiday before the summer holiday of the second year. Any gap between years is has no public school holidays during it.
+
+This data is used as an input into our demand models.",6,https://www.neso.energy/data-portal/school-holiday-percentages
+availability,Short Term Operating Reserve (STOR) Day Ahead Auction Results,short-term-operating-reserve-stor-day-ahead-auction-results,As part of Clean Energy Package (CEP) 6.9 we will be running daily auction for procurement of Short Term Operating Reserve (STOR). The daily results from the auction are available here.,1,https://www.neso.energy/data-portal/short-term-operating-reserve-stor-day-ahead-auction-results
+reserve,Short Term Operating Reserve (STOR) Windows,stor-windows,This dataset sets out the Short Term Operating Reserve (STOR) committed windows from Season 15 to Season 19 applicable from 1 April 2021 to 1 April 2026. These seasons define the committed windows for each STOR Service Day where STOR is required to be provided in accordance with the STOR Day Ahead Service Terms. ,1,https://www.neso.energy/data-portal/stor-windows
+availability,Short Term Operating Reserve (STOR) day ahead buy curve,short-term-operating-reserve-stor-day-ahead-buy-curve,"As part of Clean Energy Package (CEP) 6.9, we will be running daily auction for procurement of STOR. <br>
+The buy curve used in the daily assessment process is available here.<br>
+
+<b> **<span style=""color: rgb(176,74,42)"">NOTE:</span>** STOR DA has been officially decommissioned following the launch of the new Slow Reserve service in EAC. The final STOR DA tender was run on 30th March, marking the end of its operations. Additionally, the last hash file was uploaded on 29th March, which was the final file submitted to the data portal. </b>",2,https://www.neso.energy/data-portal/short-term-operating-reserve-stor-day-ahead-buy-curve
+demand,Skip Rates,skip-rates,"A new dataset to calculate Skip Rates using the methodology developed with LCP Delta. For more information on this methodology see the <a href=""https://www.neso.energy/industry-information/balancing-services/skip-rates"" style=""color: #7A3864"">Skip Rate section</a>  of the website. This dataset provides the skip rates per 30mins of each day following each stage of exclusions as set out in the methodology on the website. <br>
+
+For more insights into the data see <a href=""https://www.neso.energy/industry-information/balancing-services/skip-rates"" style=""color: #7A3864"">Skip Rates Dashboard</a> on the website.",77,https://www.neso.energy/data-portal/skip-rates
+forecast,Slow Reserve Requirement Forecast,slow-reserve-requirement-forecast," Slow Reserve, separated into Negative Slow Reserve (NSR) and Positive Slow Reserve (PSR), is primarily aimed at reacting to post-fault disturbances to restore energy imbalances to +/- 0.2Hz within 15 minutes of a loss event (generation or demand). 
+The service is procured via a daily auction at 14:00  for delivery between 23:00 and 23:00 D+1.
+
+This data set contains the daily forecast of requirements for procurement of Positive Slow Reserve and Negative Slow Reserve.
+
+The dataset is updated monthly.",1,https://www.neso.energy/data-portal/slow-reserve-requirement-forecast
+availability,Stability Pathfinder service information,stability-pathfinder-service-information,"This dataset gives indicative information on the availability and utilisation of Stability Pathfinder contracts. <br> 
+The information is provided at a settlement period resolution for all contracted units. Time values are all given in local time in .<br>
+
+<b> **<span style=""color: rgb(176,74,42)"">NOTE:</span>** 
+
+For long term stability services, there is no utilisation payment made, and therefore the dataset is updated approximately a week after delivery.
+
+The dataset does not include data for Grid Forming Batteries. This is because the NESO Control room is not required to send instructions to utilise this technology type for Stability purposes, as this is delivered continuously when the sites are connected to the system.
+. </b>",8,https://www.neso.energy/data-portal/stability-pathfinder-service-information
+forecast,Static Firm Frequency Response Requirement,static-firm-frequency-response-requirement,This dataset will contain our forecasted requirements for Static Firm Frequency Response.,1,https://www.neso.energy/data-portal/static-firm-frequency-response-requirement
+generation,Super Stable Export Limit Contract Enactment,super-stable-export-limit-contract-enactment,"Super Stable Export Limit (SEL) is utilised to directly decrease the sum of the minimum MW level or SEL of generators synchronized to the system by lowering the minimum generating level at a generator synchronised. The service is open to Balancing Mechanism participants who can meet the minimum technical requirement. Super SEL service does not require a change in the energy output of the generation, it is to give access to a reduced minimum active power level. Super SEL contract enactment will be through a trading instruction. Dispatch will be via the Balancing Mechanism to reduce output to the new lower SEL if required. Live data is refreshed every 10 minutes, and if there are no changes to the data, then there will be no updates.
+",6,https://www.neso.energy/data-portal/super-stable-export-limit-contract-enactment
+availability,System Inertia,system-inertia,"This dataset contains an estimate of the outturn inertia and market provided inertia for Great Britain Transmission System. 
+
+It does not include the contribution from Stability pathfinder units
+
+<b> **<span style=""color: rgb(176,74,42)"">NOTE:</span>**  Updates to the System Inertia dataset have been temporarily paused while we review and validate the most appropriate data available.   </b>",10,https://www.neso.energy/data-portal/system-inertia
+balancing,System Inertia Cost,system-inertia-cost,"This data set gives indicative values for the average daily price (in £ per GVAs) for BM accepted offers tagged as being for System Inertia. The tagging process identifies the most likely main reason for a Balancing Mechanism action, and is a best endeavours process, as individual actions can be taken for a combination reasons. The data is published at daily resolution, and is calculated by summing the total cost of all offers tagged in each day as System Inertia actions and dividing by the sum of estimates of the inertia provided. Worked examples are provided below.
+
+1. ESO sum up the total cost of actions instructed in the BM which are tagged as system inertia for a given day.
+2. ESO sum up the total volume of inertia shortfall (GVA.s) in each settlement period of the day.
+3. ESO divide the total cost of inertia actions per day by the total volume of inertia shortfall (GVA.s) to give the average daily cost per GVA.s.
+
+Example 1:
+- Settlement Periods 4-7 (inclusive) = 1 GVA.s shortfall in each period replaced at total cost of £5,000.
+- Settlement Periods 8-11 (inclusive) = 4 GVA.s shortfall in each period replaced at total cost of £40,000.
+Total cost for the day = £5,000 + £40,000 = £45,000
+Total inertia volume instructed for the day (on SP basis) = (1 x 4 SPs) + (4 x 4 SPs) = 20 GVAs
+Average daily inertia cost = (45,000 / 20) = £2,250/GVA.s
+ 
+Example 2:
+- SP 4-8 = 1 GVA.s shortfall in each period replaced at total cost of £5,000.
+- SP 8-16 = 4 GVA.s shortfall in each period replaced at total cost of £80,000.
+Total cost for the day = £5,000 + £80,000 = £85,000
+Total inertia volume instructed for the day (on SP basis) = (1 x 4) + (4 x8) = 36 GVAs
+Average daily inertia cost = (85,000 / 36) = £2,361/GVA.s
+ 
+These examples represent the average daily inertia cost (£/GVA.s) using the actions we take on a SP basis where system inertia is below our minimum operating level.
+",10,https://www.neso.energy/data-portal/system-inertia-cost
+demand,System Operating Plan (SOP),system-operating-plan-sop,"As part of our daily planning processes within the ESO control room, the control room strategy team produces a System Operating Plan (SOP) at key demand peaks or troughs throughout the day, at what we call a Cardinal Point (CP). Prior to each CP the Strategy team hand over the relevant SOP to the real-time Energy team, who then use this plan to take real-time operational decisions to balance the electricity system. 
+<br/><br/>
+The SOP is a snapshot of key information that is available to the ENCC at that time of its creation and based on this information provides a flexible strategic plan to ensure the ESO fulfills all its obligations to balance the system. 
+<br/><br/>
+The information within the SOP ensures that the most economic, secure, and flexible plan is developed for that moment in time at the time of handover.
+<br/><br/>
+The real-time energy team constantly reviews the information within the SOP to ensure it is still relevant as they approach the CP, so that to ensure the operational plan is still valid, and if required modify as needed.
+<br/><br/>
+On this page, we aim to publish the following SOPs every day ahead of the respective cardinal point: 1A, 1B, 2F/A/B (whichever is the peak of the morning), 3B, 3C & 4B.
+<br/><br/>
+For further background on the SOP please view our  [Introduction to SOPs document](https://www.nationalgrideso.com/data-portal/system-operating-plan-sop/an_introduction_to_system_operator_plans), additionally, you can find explanations of the terms used in the SOP in our [SOP Glossary document](https://www.nationalgrideso.com/data-portal/system-operating-plan-sop/glossary_of_terms_used_in_system_operating_plan). 
+
+>**<span style=""color: rgb(176,74,42)"">NOTE:</span>** <b>We are currently experiencing issues with the quality of the published SOP data in the Data Portal. Our team is actively investigating the matter and working towards a resolution. We apologize for any inconvenience this may have caused.</b>
+
+<b> **<span style=""color: rgb(176,74,42)"">NOTE:</span>** We are currently experiencing technical difficulties in publishing the SOP data in the Data Portal. Our team is actively investigating it and the updates to this dataset will resume as soon as the issue is resolved. </b>
+",3,https://www.neso.energy/data-portal/system-operating-plan-sop
+constraint,Thermal Constraint Costs,thermal-constraint-costs,"Thermal constraints are taken when the amount of energy that would flow naturally from one region to another exceeds the capacity of the circuits connecting the two regions. This dataset provides outturn system costs for thermal constraints across a number of significant constraint boundaries. 
+",11,https://www.neso.energy/data-portal/thermal-constraint-costs
+forecast,Transitional Regional Energy Strategic Plan (tRESP) - Demand Pathways,tresp-demand-pathways,"The transitional RESP (tRESP) is the first output from NESO's Regional Energy Strategic Plan (RESP) team. It is designed as a bridge between the current approach to energy distribution network planning, and the full RESP approach which will be in place from 2028. The electricity distribution network operators (DNOs) will use the tRESP alongside Ofgem’s business planning guidance, to develop their plans for the third electricity distribution price control period, known as ED3, which covers 2028-33.
+ 
+The tRESP Pathways are structured in a similar way to the building block outputs from NESO's Future Energy Scenarios (FES) 2025: Pathways to Net Zero. Each of the 35 building blocks represent an individual component of demand or generation/storage. When combined, this provides a view of the changing energy landscape out to 2050. 
+
+Here we present Pathways per tRESP Grid Supply Point (GSP) feeding area (or by GSP group in Scotland), across 12 tRESP demand building blocks, per year. The demand Pathways are also provided per RESP nation and region, as well as on an indicative basis per local authority across Great Britain. 
+
+FES 2025 describes three pathways to net zero – Holistic Transition, Electric Engagement and Hydrogen Evolution. Ofgem asked NESO to create a single Short-Term tRESP pathway (from 2025 to 2035). The purpose of a single pathway is to provide a strategic view to enable investment decisions over multiple regulatory periods. The tRESP Short-Term Pathway is informed by the DNOs’ Holistic Transition pathway, adjusted by NESO for consistency and alignment. Holistic Transition is a pathway with high renewables and high consumer engagement, and it was the pathway that Ofgem previously advised should be used for planning transmission networks. The single pathway branches into multiple long-term pathways to account for greater uncertainty between 2035-2050. These are tRESP versions of Holistic Transition, Electric Engagement and Hydrogen Evolution.
+ 
+This dataset also contains a list of overall tRESP building blocks and of GSP areas with names, as well as Geographic Information System (GIS) files of the tRESP GSP areas and of the RESP nations and regions areas. 
+
+Additionally, the tRESP Generation Pathways databooks can be found <u><font color=rgb(176,74,42)><a href=""https://neso.energy/data-portal/tresp-generation-pathways"">here</a></font></u>. ",8,https://www.neso.energy/data-portal/tresp-demand-pathways
+forecast,Transitional Regional Energy Strategic Plan (tRESP) - Generation Pathways,tresp-generation-pathways,"The transitional RESP (tRESP) is the first output from NESO's Regional Energy Strategic Plan (RESP) team. It is designed as a bridge between the current approach to energy distribution network planning, and the full RESP approach which will be in place from 2028. The electricity distribution network operators (DNOs) will use the tRESP alongside Ofgem’s business planning guidance, to develop their plans for the third electricity distribution price control period, known as ED3, which covers 2028-33.
+
+The tRESP Pathways are structured in a similar way to the building block outputs from NESO's Future Energy Scenarios (FES) 2025: Pathways to Net Zero. Each of the 35 building blocks represent an individual component of demand or generation/storage. When combined, this provides a view of the changing energy landscape out to 2050. 
+
+Here we present Pathways per tRESP Grid Supply Point (GSP) feeding area (or by GSP group in Scotland), across 23 tRESP generation building blocks, per year. The generation Pathways are also provided per RESP nation and region, as well as on an indicative basis per local authority across Great Britain. 
+
+FES describes three pathways to net zero – Holistic Transition, Electric Engagement and Hydrogen Evolution. Ofgem asked NESO to create a single tRESP Short-Term Pathway (from 2025 to 2035). The purpose of a single pathway is to provide a strategic view to enable investment decisions over multiple regulatory periods. The tRESP Short-Term Pathway is informed by the DNOs’ Holistic Transition pathway, adjusted by NESO for consistency and alignment. Holistic Transition is a pathway with high renewables and high consumer engagement, and it was the pathway that Ofgem previously advised should be used for planning transmission networks. The single pathway branches into multiple long-term pathways to account for greater uncertainty between 2035-2050. These are tRESP versions of Holistic Transition, Electric Engagement and Hydrogen Evolution.
+
+Additionally, the tRESP Demand Pathways databooks and supporting files can be found <u><font color=rgb(176,74,42)><a href=""https://www.neso.energy/data-portal/tresp-demand-pathways"">here</a></font></u>. 
+The demand  dataset also contains lists of all tRESP building blocks and of tRESP GSP areas with names, as well as Geographic Information System (GIS) files of both the tRESP GSP areas and the RESP nations and regions areas.
+",5,https://www.neso.energy/data-portal/tresp-generation-pathways
+generation,Transmission Entry Capacity (TEC) register,transmission-entry-capacity-tec-register,"A list of projects that hold contracts for Transmission Entry Capacity (TEC) with us.<br>
+These include existing and future connection projects and projects that can be directly connected to the National Electricity Transmission System (NETS), or make use of it.<br>
+
+<b> **<span style=""color: rgb(176,74,42)"">NOTE:</span>** Following updates to CUSC paragraphs 6.30.3.2 and 6.35.2, the Transmission Entry Capacity (TEC) Registers will include an additional column called “Gate” from 21st November,2025 indicating whether agreements are classified as Gate 1 or Gate 2.  This column will be populated once agreements have been countersigned.  Until that point, the field will remain blank.
+Please note:
+<br/> 1) Capacity across stages and technology types is currently presented in aggregate, which may result in duplicate entries.  This will be refined as the register process evolves, with future updates aiming to split capacity by stage and technology to improve clarity and accuracy.
+<br/> 2) This approach ensures transparency while reflecting the current status of agreements under the Connections Reform process.  </b><br>
+
+<b>NESO is aware that some data correction updates may take longer than usual while a temporary data change governance process is in place to support Connections Reform and protect queue integrity.  We continue to progress identified data corrections as swiftly as possible within this governance framework.  For any queries or feedback please contact opendata@neso.energy",1,https://www.neso.energy/data-portal/transmission-entry-capacity-tec-register
+forecast,Transmission Losses,transmission-losses,"There are a number of factors which influence transmission losses.  These include variations in zonal generation patterns, growth in northern vs southern generation, level of Scottish exports to England and Wales, changes in interconnector flows, level of partly loaded plant, reduced flows directly out of concentrations of generation (e.g. Drax, South Humber Bank, Killingholme), the degree of geographic dispersal of plant and also levels of demand growth.
+<br/><br/>
+
+The configuration of the Transmission System, the geographic profile of operating voltages, and the characteristics of individual items of transmission equipment also influence losses. 
+<br/><br/>
+
+It is difficult for NESO to forecast future losses because many of the above factors are outside its control.  Generally losses are very sensitive to the geographic generation pattern, and small changes in the north / south balance can have a significant impact on the overall transmission loss volumes from day to day and year to year.
+<br/><br/>
+
+Post event, NESO monitors transmission losses incurred as a result of operating the transmission system.  Normally network configuration and voltage profile are dictated by security, quality and safety considerations and the resulting configuration may or may not act to reduce losses.  
+<br/><br/>
+
+We always aim to operate the GB transmission system as efficiently and economically as possible in accordance with our licence conditions.  Wherever possible we will despatch plant to minimise the overall cost of operating the system.  Decisions taken to achieve this in the optimal manner overall may also indirectly result in lower transmission losses, but generally, the optimisation of transmission losses will not result in the system being operated in the most economic way, and would be likely to increase costs significantly.  An example of this would be dispatching more expensive out of merit plant in the south to back off high north to south flows and reduce loadings on heavily loaded circuits which are contributing to higher transmission losses.
+<br/><br/>",2,https://www.neso.energy/data-portal/transmission-losses
+forecast,Transmission Network Use of System (TNUoS) Tariffs,transmission-network-use-of-system-tnuos-tariffs,"This dataset contains a breakdown of all the Transmission Network Use of System (TNUoS) tariff elements of which are forecasted and set by the revenue team at National Grid ESO. These files will be updated on a quarterly basis (when tariffs are published), to receive automatic updates please register and subscribe to this dataset.
+<br/><br/>",8,https://www.neso.energy/data-portal/transmission-network-use-of-system-tnuos-tariffs
+forecast,Upcoming trades,upcoming-trades,"This dataset displays all upcoming electricity trades due to be delivered.<br>
+To meet our forecast balancing requirements at minimum cost, we trade energy-related products. The data is refreshed every ten minutes.<br>
+The trade details should be considered provisional and subject to correction in particular following the usual trade confirmation process with the counterparty, and should not therefore be relied upon. We draw your attention to the disclaimers in our <u><font color=rgb(176,74,42)><a href=""https://trades.nationalgrid.co.uk/terms-and-conditions"">terms and conditions</a></font></u>.<br>",1,https://www.neso.energy/data-portal/upcoming-trades
+interconnector,Viking Link - NESO's Net Transfer Capacity,viking,"These are the values submitted by NESO to the interconnector capacity calculation processes which restrict the maximum GB import and export interconnector flows. The values are submitted in MW per hourly time period.
+>**<span style=""color: rgb(176,74,42)"">NOTE:</span>** Final interconnector capacity is calculated using these NESO values, values from the connected SO and the interconnector capability. Therefore, the interconnector’s final capacity value may be lower than the NESO values shown here. The final values can be found on each interconnector’s trading facilitator’s website. Values will only be published where a restriction has been applied by NESO. If there are no values, NESO has not applied a restriction.",2,https://www.neso.energy/data-portal/viking
+constraint,Voltage System Costs,outturn-voltage-costs,"To give greater insight on balancing decisions, this post monthly report provides outturn system costs for maintaining voltage levels on the network. Maintaining the electricity system at the correct voltages enables safe and efficient power transfer across the network. This requires the right balance of reactive power injection and absorption to be maintained in real time.
+
+<br/>
+
+> **Note:** Please note the utilisation costs presented here are only the ORPS payments, allocated per voltage constraint group. 
+<br/>
+
+<b> **<span style=""color: rgb(176,74,42)"">NOTE:</span>** The dataset update is currently paused whilst we work on improvements. We’re aware that the data is not displaying in full at present, but once the update is complete, data for all months will be available.Thank you for your patience during this time.  </b>
+",13,https://www.neso.energy/data-portal/outturn-voltage-costs
+demand,Week Ahead Overnight Voltage Requirement,voltage-requirement,"The number of voltage machine required for a given voltage group for upcoming weekend and following Monday to Friday. Given the complexity and locational nature of the voltage requirement, the actual requirement is likely to change, also further optimisation can be carried out towards real time based on the market condition, unit running pattern, demand and supply fundamentals.",4,https://www.neso.energy/data-portal/voltage-requirement
+wind,Weekly Wind Availability,weekly-wind-availability,"This publication displays the Electricity System Operator’s (ESO) wind generator availability in megawatt (MW) at a generator level at a weekly resolution for 2-52 weeks ahead.                                                                 
+<br/>",1,https://www.neso.energy/data-portal/weekly-wind-availability
+forecast,Weekly operational planning margin requirement (OPMR),weekly-opmr,"OPMR is the amount of generation exceeding the demand forecast needed to meet our reserve requirement.<br>
+When assessing and publishing generation availability information against system requirements, the ESO includes an OPMR above demand forecast for 2-52 weeks ahead.<br><br>
+
+<b> **<span style=""color: rgb(176,74,42)"">NOTE:</span>**  As part of our ongoing efforts to align with data management best practices and improve consistency across datasets, the column ids in the below datafile will be updated on 17th September 2026 as follows:
+
+1. Weekly Operational Planning Margin Requirement (OPMR):
+</br> ENG.Week → ENG_Week
+</br> ENG.Year → ENG_Year
+</br> Maximum I/C Import → Maximum IC Import
+</br> Maximum I/C Export →  Maximum IC Export
+</br> Operating Reserve provided by I/Cs →  Operating Reserve provided by ICs
+ </b>",1,https://www.neso.energy/data-portal/weekly-opmr
+forecast,Wind BOA Volumes,wind-bmu-boa-volumes,This dataset contains the volumes of all BOAs taken on wind BMUs that are used in our incentive wind forecasts.,9,https://www.neso.energy/data-portal/wind-bmu-boa-volumes

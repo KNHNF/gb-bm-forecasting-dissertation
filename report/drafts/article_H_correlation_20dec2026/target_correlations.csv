@@ -1,0 +1,23 @@
+feature,label,pearson,spearman
+day_of_week,Weekday,0.0866747903,0.0823156696
+dow_sin,Weekday sin,-0.0759350540,-0.0768989638
+dow_cos,Weekday cos,0.0178332162,0.0192657291
+month_sin,Month sin,-0.0908075708,-0.0802804950
+month_cos,Month cos,0.1286084585,0.1340466858
+school_holiday_share,School holiday,0.0177301547,0.0174721356
+wind_da_earliest_mw,Early wind,0.6074213227,0.6381390244
+da_solar_mean_mw,Solar mean,-0.0982576761,-0.1175644284
+da_solar_peak_mw,Solar peak,-0.0870126198,-0.0970724968
+da_wind_dgws_mean_mw,Wind mean,0.7457182398,0.7705795523
+da_wind_dgws_peak_mw,Wind peak,0.7110708581,0.7498050085
+ndf_mean_mw,Demand mean,-0.1507506414,-0.1371571276
+ndf_peak_mw,Demand peak,-0.0778623654,-0.0608435524
+ndf_min_mw,Demand min,-0.2744380929,-0.2860023270
+dc_dch_efa_sum,DC high sum,0.2657408784,0.3589255392
+dc_dcl_efa_sum,DC low sum,0.2103139222,0.2200348940
+dc_dch_efa_max,DC high max,0.2132446150,0.3157093324
+dc_dcl_efa_max,DC low max,0.1822278013,0.1942726509
+ic_trades_dm1_count,IC trade count,0.1122351247,0.1534664953
+ic_trades_dm1_buy_mw,IC buy MW,0.0977676539,0.0657451034
+ic_trades_dm1_sell_mw,IC sell MW,0.0376857010,0.1182812596
+sap_latest_p_kwh,Gas SAP,0.1626200711,0.1404816411

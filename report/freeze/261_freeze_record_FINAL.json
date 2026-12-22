@@ -1,0 +1,307 @@
+{
+  "kind": "FINAL",
+  "prepared_at_utc": "2026-10-25T09:08:32.778254+00:00",
+  "protocol": {
+    "file": "docs/261_prospective_evaluation_protocol_v6_DRAFT.md",
+    "sha256": "975897438dc7f0aef81a73efb473b6f4852ad013b3a2fd37b5208f3562275202"
+  },
+  "git": {
+    "head": "fb2a76eff4722cdc3c877541ab78a161636c568c",
+    "branch": "main",
+    "upstream_status": "## main...origin/main [ahead 1]",
+    "dirty_src_tests_docs": [
+      "M docs/261_prospective_evaluation_protocol_v6_DRAFT.md",
+      "?? docs/274_leakage_premium_note.md",
+      "?? docs/275_component_predictability_note.md",
+      "?? src/274_leakage_premium_dev.py",
+      "?? src/275_component_predictability_dev.py"
+    ]
+  },
+  "script_sha256_now": {
+    "240_dc_feature_ablation_development.py": "c3437413346c9688651d12c7330775c2594340d05fd0657648c1333b1070aeba",
+    "241_compare_dc_feature_ablation.py": "9e45292dfb96859bfde7455712e07e9a436776ee87b99b8717b463f02ffb2021",
+    "244_write_prospective_clean_forecast.py": "df0717d21ee3ae56cdb97431b8604e9464ed9b86ee996b8fb28e80862180bccc",
+    "245_capture_clean_snapshot.py": "63de6d542c6e4ff8e5cab8bdbd3cd506439927210e80f3461986dc2a59cacce2",
+    "246_score_prospective_clean_forecast.py": "e60f6a98cdbf6577e2a29fd79c8ccf1280665338202f74429970c2ed7565cd5c",
+    "248_capture_elexon_clean_context.py": "a9752a5e6ed98a22a051306511ae2dce28e10f1aa6197acd4cd73bf0dcc87f33",
+    "249_merge_clean_snapshot_evidence.py": "d30e5d449be5a9f7f2a398fde3ba62b45b67b2229755da6fea960a6e7ff45932",
+    "251_capture_clean_source_manifest.py": "143d157e63ed06b137f31ea60e9b7d424dcb9af510fc2af7d894b4b512076e89",
+    "252_capture_windfor_manifest.py": "f6d9e04d28b7a1d7309f299770cafaa14ca722c5dda56d5a98391bc5e6351fa1",
+    "253_capture_dc_manifest.py": "db6148729a8da862770ffbfee44a3101804803ee59b1a1534958579c11a88ffd",
+    "254_live_manifest_common.py": "419bd470cf5f091fb5c4d9ac02a66ff035623dee31297ade09072fd6123008c1",
+    "255_capture_dc_4day_manifest.py": "f188ad9b519b3e44b03e7037830c90243128493c9dc1b9ded76e606bf761c46a",
+    "256_capture_gas_sap_manifest.py": "8904c440260868c92e3d7f9ffb50e0fa89d77660012e35337132ddfd1ff64105",
+    "257_capture_ic_trades_manifest.py": "250d37e9d394d35e66ceb8a51c8945b6e86c0328ad43b7d53425d47d8eafdacd",
+    "258_capture_school_holiday_manifest.py": "5eece0ee482049341c5c92142bf09508b5c3fac6e029af27d3207681cc3bf838",
+    "271_capture_baselines_and_provenance.py": "3846d84c9107ad64023755537001442c3fabb36a21b6798611645e7972973e58"
+  },
+  "days_matching_current_scripts": {
+    "2026-10-19": false,
+    "2026-10-21": true,
+    "2026-10-22": true,
+    "2026-10-23": true,
+    "2026-10-24": true,
+    "2026-10-25": true
+  },
+  "provenance_by_day": {
+    "2026-10-19": {
+      "git_commit": "9017585fd71e24c3d0350c1b72f7fa742c5620b3",
+      "pip_freeze_sha256": "c579c7d9c80323d2e48a568902fcad5913a66af5e00919248ea8bcf78cd5d596",
+      "python": "3.11.13"
+    },
+    "2026-10-21": {
+      "git_commit": "e2286ce58d2d9f3a0bc5323479e9a2d9cad39398",
+      "pip_freeze_sha256": "c579c7d9c80323d2e48a568902fcad5913a66af5e00919248ea8bcf78cd5d596",
+      "python": "3.11.13"
+    },
+    "2026-10-22": {
+      "git_commit": "26d7b8dd9a8deeaf527ee23eeeb60562f76cc5b8",
+      "pip_freeze_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "python": "3.11.13"
+    },
+    "2026-10-23": {
+      "git_commit": "26d7b8dd9a8deeaf527ee23eeeb60562f76cc5b8",
+      "pip_freeze_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "python": "3.11.13"
+    },
+    "2026-10-24": {
+      "git_commit": "1f8161ce81792848822c58bc1a12894708300984",
+      "pip_freeze_sha256": "c579c7d9c80323d2e48a568902fcad5913a66af5e00919248ea8bcf78cd5d596",
+      "python": "3.11.13"
+    },
+    "2026-10-25": {
+      "git_commit": "b9cf4f59fcc6092ea0d612def3db67a887ce4299",
+      "pip_freeze_sha256": "c579c7d9c80323d2e48a568902fcad5913a66af5e00919248ea8bcf78cd5d596",
+      "python": "3.11.13"
+    }
+  },
+  "environment_now": {
+    "python": "3.11.13",
+    "executable": "E:\\Coding\\public-projects\\in-progress\\0 Uni Projects\\0 - GB - MSc\\Dissertation \u2014 GB BM Forecasting\\gb-bm-forecasting\\venv\\Scripts\\python.exe",
+    "pip_freeze_sha256": "c579c7d9c80323d2e48a568902fcad5913a66af5e00919248ea8bcf78cd5d596",
+    "numpy_show_config_sha256": "dc8982d28c25bd00baa8b03b8f504cdacf0d422ccfd62dc0b2b955978c76fcb6"
+  },
+  "pip_freeze_matches_days": {
+    "2026-10-19": true,
+    "2026-10-21": true,
+    "2026-10-22": false,
+    "2026-10-23": false,
+    "2026-10-24": true,
+    "2026-10-25": true
+  },
+  "forecast_files": [
+    {
+      "delivery_date": "2026-10-18",
+      "file": "results/244_prospective_clean_forecast_2026-10-18.json",
+      "sha256": "fae67a7c3164ea7a88ab4f891e9cfd6d4d12a90c245505fe3a2b8ec175004ebc",
+      "bytes": 507,
+      "added_in_commit": "91ea3df",
+      "commit_time": "2026-10-18T00:00:41+01:00",
+      "commit_message": "Add prospective evidence verifier, late-capture refusal tests, backup script and the first saved forecast"
+    },
+    {
+      "delivery_date": "2026-10-19",
+      "file": "results/244_prospective_clean_forecast_2026-10-19.json",
+      "sha256": "d91f43c0ad33384188344a2702564844229ed1eee65e346eac7b1a1a135e058e",
+      "bytes": 508,
+      "added_in_commit": "d5e5580",
+      "commit_time": "2026-10-18T23:51:12+01:00",
+      "commit_message": "Save the forecast and baselines for delivery 2026-10-19 before the cut-off"
+    },
+    {
+      "delivery_date": "2026-10-21",
+      "file": "results/244_prospective_clean_forecast_2026-10-21.json",
+      "sha256": "23a4e04b2ed57b176dfbc0c019b1a981dbdb64406877374ad4fbabd1a70ee0da",
+      "bytes": 509,
+      "added_in_commit": "1223cfe",
+      "commit_time": "2026-10-20T23:49:32+01:00",
+      "commit_message": "Save the forecast and baselines for delivery 2026-10-21 before the cut-off"
+    },
+    {
+      "delivery_date": "2026-10-22",
+      "file": "results/244_prospective_clean_forecast_2026-10-22.json",
+      "sha256": "49ab39bfcdcd2ab03631235f25f0765255fdac238deb9b1d1d73189f8351198d",
+      "bytes": 496,
+      "added_in_commit": "b9cf4f5",
+      "commit_time": "2026-10-24T14:03:34+01:00",
+      "commit_message": "Add the forecasts and baselines for deliveries 2026-10-22 and 2026-10-23 captured by the server"
+    },
+    {
+      "delivery_date": "2026-10-23",
+      "file": "results/244_prospective_clean_forecast_2026-10-23.json",
+      "sha256": "1188f7caacefa48cb64b390711668f25b3060ae2cac5072feaa393b447e08a11",
+      "bytes": 496,
+      "added_in_commit": "b9cf4f5",
+      "commit_time": "2026-10-24T14:03:34+01:00",
+      "commit_message": "Add the forecasts and baselines for deliveries 2026-10-22 and 2026-10-23 captured by the server"
+    },
+    {
+      "delivery_date": "2026-10-24",
+      "file": "results/244_prospective_clean_forecast_2026-10-24.json",
+      "sha256": "9a803e764b619dfa82f8043fd3f25888550e369e65a92782c9d394a716dd0034",
+      "bytes": 510,
+      "added_in_commit": "2bbf24c",
+      "commit_time": "2026-10-23T23:49:28+01:00",
+      "commit_message": "Save the forecast and baselines for delivery 2026-10-24 before the cut-off"
+    },
+    {
+      "delivery_date": "2026-10-25",
+      "file": "results/244_prospective_clean_forecast_2026-10-25.json",
+      "sha256": "c04b59a4630883e38308adecf31f42e6ede86beeeff96d807d3775e98e3f29df",
+      "bytes": 508,
+      "added_in_commit": "c93bbd9",
+      "commit_time": "2026-10-24T23:49:26+01:00",
+      "commit_message": "Save the forecast and baselines for delivery 2026-10-25 before the cut-off"
+    },
+    {
+      "delivery_date": "2026-10-19",
+      "file": "results/271_prospective_baselines_2026-10-19.json",
+      "sha256": "9698a20c11b1e7dd40ef1d88033d28647228fceb9b283ffa11a703526aa5bff5",
+      "bytes": 3478,
+      "added_in_commit": "d5e5580",
+      "commit_time": "2026-10-18T23:51:12+01:00",
+      "commit_message": "Save the forecast and baselines for delivery 2026-10-19 before the cut-off"
+    },
+    {
+      "delivery_date": "2026-10-21",
+      "file": "results/271_prospective_baselines_2026-10-21.json",
+      "sha256": "2559add53d09198bb725160dba87b6bb8a9022fae376955cd3a9f7f7e3168f54",
+      "bytes": 3476,
+      "added_in_commit": "1223cfe",
+      "commit_time": "2026-10-20T23:49:32+01:00",
+      "commit_message": "Save the forecast and baselines for delivery 2026-10-21 before the cut-off"
+    },
+    {
+      "delivery_date": "2026-10-22",
+      "file": "results/271_prospective_baselines_2026-10-22.json",
+      "sha256": "d38c976b7aec85fb05c087bf6785c010b537c65751501cedbc3360d6700a02ee",
+      "bytes": 3477,
+      "added_in_commit": "b9cf4f5",
+      "commit_time": "2026-10-24T14:03:34+01:00",
+      "commit_message": "Add the forecasts and baselines for deliveries 2026-10-22 and 2026-10-23 captured by the server"
+    },
+    {
+      "delivery_date": "2026-10-23",
+      "file": "results/271_prospective_baselines_2026-10-23.json",
+      "sha256": "c44c4b847523469fbfe19371d90a782f47ec36891315c98658a26efbc1ce9276",
+      "bytes": 3480,
+      "added_in_commit": "b9cf4f5",
+      "commit_time": "2026-10-24T14:03:34+01:00",
+      "commit_message": "Add the forecasts and baselines for deliveries 2026-10-22 and 2026-10-23 captured by the server"
+    },
+    {
+      "delivery_date": "2026-10-24",
+      "file": "results/271_prospective_baselines_2026-10-24.json",
+      "sha256": "7ab2524d1f84136d3118a28e65d5a9445c12b41c79213123bcf6a943ec218382",
+      "bytes": 3478,
+      "added_in_commit": "2bbf24c",
+      "commit_time": "2026-10-23T23:49:28+01:00",
+      "commit_message": "Save the forecast and baselines for delivery 2026-10-24 before the cut-off"
+    },
+    {
+      "delivery_date": "2026-10-25",
+      "file": "results/271_prospective_baselines_2026-10-25.json",
+      "sha256": "d8076f3ef14563ce23d01e50fb02a35599f471ab6eeed1153694e8db5c7d8ff1",
+      "bytes": 3479,
+      "added_in_commit": "c93bbd9",
+      "commit_time": "2026-10-24T23:49:26+01:00",
+      "commit_message": "Save the forecast and baselines for delivery 2026-10-25 before the cut-off"
+    }
+  ],
+  "evidence_by_day": {
+    "2026-10-18": {
+      "snapshot_sha256": "c5843b33d3a5d52a344209b8534f523da606f4612973ff1f57da489340103c99",
+      "payload_manifests": [
+        "dc_4day",
+        "dgws_ndf",
+        "gas_sap",
+        "ic_trades",
+        "school_holidays",
+        "windfor"
+      ]
+    },
+    "2026-10-19": {
+      "snapshot_sha256": "4a985de3de3a80b870d69fe98b1be9b09afd68feb699910533ff7ad8de69a6be",
+      "payload_manifests": [
+        "dc_4day",
+        "dgws_ndf",
+        "gas_sap",
+        "ic_trades",
+        "school_holidays",
+        "windfor"
+      ]
+    },
+    "2026-10-21": {
+      "snapshot_sha256": "ea1fdd1bcfd527b8adc1d576b221efc3e5b2538474d17fa1d72d2ee101a08122",
+      "payload_manifests": [
+        "dc_4day",
+        "dgws_ndf",
+        "gas_sap",
+        "ic_trades",
+        "school_holidays",
+        "windfor"
+      ]
+    },
+    "2026-10-22": {
+      "snapshot_sha256": "b36efb7f9dcb3ea365225b4cf92f742ec291400db342da1f6cc5850879095643",
+      "payload_manifests": [
+        "dc_4day",
+        "gas_sap",
+        "school_holidays",
+        "windfor"
+      ]
+    },
+    "2026-10-23": {
+      "snapshot_sha256": "a3f026d0f36a645d7d6bfbe291e4427ac2f72d2127ab3f94fc4bdad7c7ab9d6a",
+      "payload_manifests": [
+        "dc_4day",
+        "gas_sap",
+        "school_holidays",
+        "windfor"
+      ]
+    },
+    "2026-10-24": {
+      "snapshot_sha256": "d268e5ef7075d3ea7be328c16f95eada9f575f470757826e640fa3181cbbe346",
+      "payload_manifests": [
+        "dc_4day",
+        "dgws_ndf",
+        "gas_sap",
+        "ic_trades",
+        "school_holidays",
+        "windfor"
+      ]
+    },
+    "2026-10-25": {
+      "snapshot_sha256": "31633a3096a514910127f5deb52e85fe907ea19a15a51a2c5ded9f87734083e6",
+      "payload_manifests": [
+        "dc_4day",
+        "dgws_ndf",
+        "gas_sap",
+        "ic_trades",
+        "school_holidays",
+        "windfor"
+      ]
+    }
+  },
+  "poll_log_tail": [
+    "2026-10-22T11:10:04.186765+00:00,poll_20261022T111004Z.parquet,149498,2026-10-11,11,fd18f4a8a5d9f0b43c14891574722fb6d8d5cfaae584c68e111b56e8b3417e29",
+    "2026-10-23T11:10:04.378656+00:00,poll_20261023T111004Z.parquet,149498,2026-10-11,12,fd18f4a8a5d9f0b43c14891574722fb6d8d5cfaae584c68e111b56e8b3417e29",
+    "2026-10-24T13:07:13.388567+00:00,poll_20261024T130713Z.parquet,149498,2026-10-11,13,fd18f4a8a5d9f0b43c14891574722fb6d8d5cfaae584c68e111b56e8b3417e29"
+  ],
+  "neso_ckan": {
+    "resource_id": "1d040751-f77f-4641-9130-d49f8cbfe54f",
+    "name": "Daily Balancing Costs 2026-2027",
+    "last_modified": "2026-10-25T08:05:36.053280",
+    "metadata_modified": "2026-10-25T08:05:35.121046",
+    "read_at_utc": "2026-10-25T09:08:33.656451+00:00",
+    "records_read": 0
+  },
+  "empty_pip_freeze_days": [
+    "2026-10-22",
+    "2026-10-23"
+  ],
+  "forecast_manifest_sha256": "aab09f795a6359dfa72baed446c0f6f0975aa2d3f9ed5025d6ba61d0e31ac525",
+  "freeze_time_utc": "2026-10-25T09:08:18Z",
+  "freeze_commit": "fb2a76eff4722cdc3c877541ab78a161636c568c",
+  "freeze_tag": "protocol-261-v6-frozen"
+}

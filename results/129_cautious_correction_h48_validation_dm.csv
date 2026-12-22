@@ -1,0 +1,7 @@
+level,comparison,dm_statistic,p_value,mean_absolute_loss_difference,n,newey_west_horizon
+per_SP,no_adjustment_vs_fixed_upward_10pct,-3.2233372147003,0.001267062935641724,-1243.664644254376,7197,48
+per_day,no_adjustment_vs_fixed_upward_10pct,-0.15491072357461647,0.8768916995149542,-5867.772321452093,150,1
+per_SP,no_adjustment_vs_rolling_period_bias,-4.67617449148638,2.9227593842991206e-06,-2854.1134208143762,7197,48
+per_day,no_adjustment_vs_rolling_period_bias,-0.566021288903261,0.5713793085915881,-29213.642338780737,150,1
+per_SP,no_adjustment_vs_learned_shrunk_residual,-0.856643550752379,0.3916419092500605,-262.7033117808216,7197,48
+per_day,no_adjustment_vs_learned_shrunk_residual,1.398467903729313,0.16197260446456274,40133.16185642261,150,1

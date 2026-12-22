@@ -1,0 +1,13 @@
+target,model,variant,mae_gbp,rmse_gbp,n_days,holdout_start,eval_start,eval_end,remit_coverage_days,cutoff_rule,label
+total,ridge,best_207_209,3305502.8450060985,4725402.985273367,1085,2025-09-28,2022-01-01,2024-12-31,1451,headline_london_D0,screening_development_only_not_headline
+total,ridge,best_207_209_217,3037475.2835873202,4407308.101527659,1085,2025-09-28,2022-01-01,2024-12-31,1451,headline_london_D0,screening_development_only_not_headline
+total,ridge,+REMIT,3017510.4064036664,4410414.476543668,1085,2025-09-28,2022-01-01,2024-12-31,1451,headline_london_D0,screening_development_only_not_headline
+total,hgb,best_207_209,3427317.5648401435,4934709.782698271,1085,2025-09-28,2022-01-01,2024-12-31,1451,headline_london_D0,screening_development_only_not_headline
+total,hgb,best_207_209_217,3063299.280665626,4544881.020741798,1085,2025-09-28,2022-01-01,2024-12-31,1451,headline_london_D0,screening_development_only_not_headline
+total,hgb,+REMIT,3275499.255352812,4757899.916252591,1085,2025-09-28,2022-01-01,2024-12-31,1451,headline_london_D0,screening_development_only_not_headline
+constraints,ridge,best_207_209,2899843.996197055,4174499.4261909756,1085,2025-09-28,2022-01-01,2024-12-31,1451,headline_london_D0,screening_development_only_not_headline
+constraints,ridge,best_207_209_217,2556612.960665228,3761423.3991073063,1085,2025-09-28,2022-01-01,2024-12-31,1451,headline_london_D0,screening_development_only_not_headline
+constraints,ridge,+REMIT,2480273.070864226,3773019.5629893667,1085,2025-09-28,2022-01-01,2024-12-31,1451,headline_london_D0,screening_development_only_not_headline
+constraints,hgb,best_207_209,2982488.3006672063,4464347.029125844,1085,2025-09-28,2022-01-01,2024-12-31,1451,headline_london_D0,screening_development_only_not_headline
+constraints,hgb,best_207_209_217,2623087.0774682676,4064921.007445357,1085,2025-09-28,2022-01-01,2024-12-31,1451,headline_london_D0,screening_development_only_not_headline
+constraints,hgb,+REMIT,2694115.2839044705,4060966.0799948545,1085,2025-09-28,2022-01-01,2024-12-31,1451,headline_london_D0,screening_development_only_not_headline

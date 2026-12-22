@@ -1,0 +1,5 @@
+settlement_date,settlement_period,evidence_status,summary,source_url
+2023-03-07,38,tier_a_date_specific,"High demand, generally low wind, greater than 1GW wind forecast error, and poor unit availability are documented for the date. No period-level causal attribution.",https://www.neso.energy/document/318431/download
+2023-01-25,36,unresolved,"Action-ledger market evidence is available but no dated official incident record was identified in the first targeted search.",
+2023-04-11,45,tier_a_date_level_only,"Elexon reports 1223MWh of arbitrage-tagged activity on the date. This does not explain the selected period or establish a root cause.",https://assets.elexon.co.uk/wp-content/uploads/sites/11/2023/06/28165107/System-Prices-Analysis-Report_-April-2023-Elexon-BSC.pdf
+2023-04-12,14,unresolved,"Action-ledger market evidence is available but no dated official incident record was identified in the first targeted search.",

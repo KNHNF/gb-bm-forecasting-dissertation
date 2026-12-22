@@ -1,0 +1,3 @@
+level,comparison,dm_statistic,p_value,mean_absolute_loss_difference,n,newey_west_horizon
+per_SP,baseline_vs_gated,-1.3068670459761815,0.19125786979883175,-579.369624455856,32454,48
+per_day,baseline_vs_gated,-0.8711498176179234,0.38367235600824046,-27344.278298641875,677,1
