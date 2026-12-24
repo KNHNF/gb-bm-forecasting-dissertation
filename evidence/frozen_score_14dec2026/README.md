@@ -8,6 +8,9 @@ Read-only evidence for the Protocol 261 score in Chapter 6.3. Nothing here is re
 | `poll_selection.csv` | Which archived poll supplied each outcome |
 | `forecasts/` | The 38 saved forecast (244) and baseline (271) files issued before each cut-off |
 | `277_protocol261_score_dissertation_look.json` | The frozen score, including the outcomes hash |
+| `push_times.csv` | For each forecast, the first GitHub push before the deadline that held the same forecast and baselines |
+
+`push_times.csv` was copied from the activity log of the private repository on 23 December 2026. It has 38 rows, of which 34 have a push time. 22 to 25 October have none. `branch` and `pushed_commit` refer to the private repository, so this copy cannot confirm the times against GitHub. The two SHA-256 columns are for the files in `forecasts/` as committed (LF line endings).
 
 Check from a clean clone:
 

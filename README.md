@@ -35,7 +35,25 @@ The MIT licence covers code. Check third-party terms before reusing data. Suppor
 
 ## About this copy
 
-This repository is a clean export of the dissertation repository. It has no earlier history, and some working files are left out. The dated commit history is in a private repository and is available on request.
+This repository is a clean export of the dissertation repository. It has no earlier history, and some working files are left out. The dated commit history is in a private repository. I can give the module markers access to it on request.
+
+## What you can and cannot check here
+
+You can check two things from this repository:
+
+- The protocol file matches the SHA-256 in the [freeze record](report/freeze/261_freeze_record_FINAL.md), which starts `97589743`. Run the command below.
+- The saved forecasts and outcomes reproduce the 14 December score. Run `python evidence/frozen_score_14dec2026/verify.py`.
+
+```console
+python -c "import hashlib; print(hashlib.sha256(open('docs/261_prospective_evaluation_protocol_v6_DRAFT.md','rb').read()).hexdigest())"
+```
+
+You cannot check these things from this repository:
+
+- **When the protocol was frozen.** A matching hash shows the content, not the date. The tag `protocol-261-v6-frozen` is in the private repository.
+- **When the scoring script was committed.** Commit `26180c2` is in the private repository.
+- **When each forecast was issued.** The GitHub push records belong to the private repository. They cover 34 of the 38 scored forecasts before the London midnight deadline. They do not cover 22 to 25 October. [The push times](evidence/frozen_score_14dec2026/push_times.csv) are copied here.
+- **The raw source files behind a forecast.** They are not included, so `src/269_verify_prospective_evidence.py --delivery-date 2026-10-21` reports 0 of 2 checks passed here. On 23 December 2026 the same command passed 39 of 39 checks in the private repository.
 
 ## Start here
 
