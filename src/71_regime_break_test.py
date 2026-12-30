@@ -12,8 +12,7 @@ See results/74_regime_break_deseasonalised.csv and the corrected entry in
 the vault's Report-Evidence-Map.md.
 
 Why this exists:
-  private-projects/in-progress/1-Income-Ventures/05-gb-power-trading-research-desk/
-  REGIME_SHIFT_NOTE.md (26 Aug 2026) found MAE rose 17-18% for all three
+  An earlier exploratory regime-shift note (26 Aug 2026) found MAE rose 17-18% for all three
   models in the second half of the common out-of-sample period, timed
   against an imposed midpoint (2 Jul 2025), not an estimated break date.
   That is a real finding but not a formal test: an equal-half split does

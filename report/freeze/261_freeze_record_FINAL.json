@@ -77,7 +77,7 @@
   },
   "environment_now": {
     "python": "3.11.13",
-    "executable": "E:\\Coding\\public-projects\\in-progress\\0 Uni Projects\\0 - GB - MSc\\Dissertation \u2014 GB BM Forecasting\\gb-bm-forecasting\\venv\\Scripts\\python.exe",
+    "executable": "venv/Scripts/python.exe",
     "pip_freeze_sha256": "c579c7d9c80323d2e48a568902fcad5913a66af5e00919248ea8bcf78cd5d596",
     "numpy_show_config_sha256": "dc8982d28c25bd00baa8b03b8f504cdacf0d422ccfd62dc0b2b955978c76fcb6"
   },

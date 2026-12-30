@@ -31,7 +31,7 @@ python scripts/viva_demo.py tamper
 
 The [verifier](evidence/frozen_score_14dec2026/verify.py) checks the outcome hash and recomputes eight errors and biases. The tamper example changes a temporary copy. A matching hash cannot confirm training freshness. The [partial update](results/291_fresh_label_sensitivity/README.md) reduced the mean shortfall from GBP 9.95m to GBP 8.73m on 20 affected days. This exploratory check leaves the frozen score unchanged.
 
-The MIT licence covers code. Check third-party terms before reusing data. Supported by [National Energy SO Open Data](https://www.neso.energy/data-portal/neso-open-licence). Contains BMRS data © Elexon Limited copyright and database right 2026. See the [BMRS licence](https://www.elexon.co.uk/bsc/data/balancing-mechanism-reporting-agent/copyright-licence-bmrs-data/). Gas price source, National Gas Transmission. The original training table is excluded.
+The MIT licence covers code. Check third-party terms before reusing data. Supported by [National Energy SO Open Data](https://www.neso.energy/data-portal/neso-open-licence) (NESO Open Data Licence v1.0). Contains BMRS data (c) Elexon Limited copyright and database right 2026. See the [BMRS licence](https://www.elexon.co.uk/bsc/data/balancing-mechanism-reporting-agent/copyright-licence-bmrs-data/). Gas price source: National Gas Transmission. Renewable energy planning metadata (`results/114_repd_raw_manifest.csv`) uses DESNZ Renewable Energy Planning Database (REPD) data under the Open Government Licence v3.0. The GB station map (`results/figures/gb_station_map.png`) uses Natural Earth and OpenStreetMap base layers. The original training table is excluded.
 
 ## About this copy
 
@@ -87,7 +87,7 @@ python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
 ```
 
-`data/raw/` and `data/processed/` are gitignored. A clean checkout therefore needs the project's cached raw inputs, or a separately authorised run of scripts 01-04. Those fetch scripts call external APIs and are intentionally not invoked by the reproduction entry point. The commands below reproduce the earlier settlement-period proxy study, not the current dissertation's frozen prospective comparison.
+`data/raw/` and `data/processed/` are gitignored. A clean checkout therefore needs the project's cached raw inputs, or a separately authorised run of scripts 01-04. Those fetch scripts call external APIs and are intentionally not invoked by the reproduction entry point. Note that `Dockerfile` also expects a local `data/processed/features.parquet`, which is not included in this public repository. The commands below reproduce the earlier settlement-period proxy study, not the current dissertation's frozen prospective comparison.
 
 With `data/processed/features.parquet` available, run:
 
